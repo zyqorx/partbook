@@ -154,17 +154,15 @@
       "key": "driver_win11",
       "label_en": "Latest driver, Windows 11",
       "label_ar": "أحدث تعريف، ويندوز 11",
-      "value": null,
-      "gap_en": "ASUS's download page only lists drivers after an operating system is chosen in a script-driven selector; that list has not been read yet, so no version is claimed.",
-      "gap_ar": "صفحة التنزيل على موقع ASUS لا تعرض التعريفات إلا بعد اختيار نظام التشغيل من قائمة تعمل بالسكربت؛ ولم تُقرأ تلك القائمة بعد، لذلك لا يُذكر أي إصدار."
+      "value": "Chipset: AMD Chipset Driver 8.09.10.2141 (2026-12-11); LAN: Intel I225/I226 LAN driver 2.1.5.7 (2025-12-31); Wi-Fi: MediaTek MT7922 WiFi driver 3.6.0.1425 (2026-08-04); Audio: Realtek Audio Driver 6.4.0.2422 (2025-12-18); Graphics: AMD Graphics Driver 2026.11.23 (2026-12-11)",
+      "source": "asus-b650e-f-support"
     },
     {
       "key": "driver_win10",
       "label_en": "Latest driver, Windows 10",
       "label_ar": "أحدث تعريف، ويندوز 10",
-      "value": null,
-      "gap_en": "ASUS's download page only lists drivers after an operating system is chosen in a script-driven selector; that list has not been read yet, so no version is claimed.",
-      "gap_ar": "صفحة التنزيل على موقع ASUS لا تعرض التعريفات إلا بعد اختيار نظام التشغيل من قائمة تعمل بالسكربت؛ ولم تُقرأ تلك القائمة بعد، لذلك لا يُذكر أي إصدار."
+      "value": "Chipset: AMD Chipset Driver 8.09.10.2141 (2026-12-11); LAN: Intel I225/I226 LAN Driver 1.1.4.43 (2024-09-24); Wi-Fi: MediaTek MT7922 WiFi driver 3.6.0.1425 (2026-08-04); Audio: Realtek Audio Driver 6.4.0.2406 (2025-03-11); Graphics: AMD Graphics Driver 2026.11.23 (2026-12-11)",
+      "source": "asus-b650e-f-support"
     },
     {
       "key": "box_photo",
