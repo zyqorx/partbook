@@ -147,9 +147,8 @@
       "key": "driver_win10",
       "label_en": "Latest driver, Windows 10",
       "label_ar": "أحدث تعريف، ويندوز 10",
-      "value": null,
-      "gap_en": "The Windows 10 driver list on MSI's support page has not been read yet, so no version is claimed.",
-      "gap_ar": "لم تُقرأ قائمة تعريفات ويندوز 10 على صفحة دعم MSI بعد، لذلك لا يُذكر أي إصدار."
+      "value": "Chipset: AMD Chipset Driver 8.03.25.247 (2026-09-18); Wi-Fi: AMD WIFI Drivers 3.05.00.1415 (2026-09-18); Bluetooth: AMD BlueTooth Drivers 1.1146.0.602 (2026-09-18); Audio: Realtek HD Universal Driver 6.4.0.2443 (2026-05-18)",
+      "source": "msi-b650-tomahawk-support"
     },
     {
       "key": "box_photo",

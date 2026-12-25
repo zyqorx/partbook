@@ -161,9 +161,8 @@
       "key": "driver_win10",
       "label_en": "Latest driver, Windows 10",
       "label_ar": "أحدث تعريف، ويندوز 10",
-      "value": null,
-      "gap_en": "The Windows 10 list on MSI's support page has not been read yet, so no version is claimed.",
-      "gap_ar": "لم تُقرأ قائمة ويندوز 10 على صفحة دعم MSI بعد، لذلك لا يُذكر أي إصدار."
+      "value": "Chipset: Intel Chipset Driver 10.1.20062.8627 (2026-04-15); LAN: Realtek PCI-E Ethernet Drivers 10.79.50.1003 (2025-12-10); Wi-Fi: Intel WIFI Driver 24.30.1.1 (2026-04-14); Bluetooth: BlueTooth Driver 24.40.0.3 (2026-04-15); Audio: Realtek HD Universal Driver 6.0.10007.1 (2026-07-28)",
+      "source": "msi-b760-tomahawk-support"
     },
     {
       "key": "box_photo",

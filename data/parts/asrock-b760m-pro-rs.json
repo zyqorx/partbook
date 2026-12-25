@@ -33,6 +33,14 @@
       "url": "https://www.asrock.com/mb/Intel/B760M%20Pro%20RS/index.asp#Specification",
       "kind": "vendor",
       "accessed": "2026-12-25"
+    },
+    {
+      "id": "asrock-b760m-pro-rs-downloads",
+      "title": "B760M Pro RS driver downloads",
+      "publisher": "ASRock",
+      "url": "https://www.asrock.com/mb/Intel/B760M%20Pro%20RS/index.asp#Download",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
     }
   ],
   "specs": [
@@ -145,25 +153,22 @@
       "key": "driver_page",
       "label_en": "Driver download page",
       "label_ar": "صفحة تحميل التعريفات",
-      "value": null,
-      "gap_en": "Not read yet: the ASRock download table for this board has not been opened.",
-      "gap_ar": "لم يُقرأ بعد: لم يُفتح جدول التنزيل لهذه اللوحة على موقع ASRock."
+      "value": "https://www.asrock.com/mb/Intel/B760M%20Pro%20RS/index.asp#Download",
+      "source": "asrock-b760m-pro-rs-downloads"
     },
     {
       "key": "driver_win11",
       "label_en": "Latest driver, Windows 11",
       "label_ar": "أحدث تعريف، ويندوز 11",
-      "value": null,
-      "gap_en": "Not read yet from ASRock's download table.",
-      "gap_ar": "لم يُقرأ بعد من جدول التنزيل على موقع ASRock."
+      "value": "Realtek high definition audio driver 10007.1_UAD_WHQL (2026-09-09); INF driver 10.1.20398.8776 (2026-09-09); Intel Management Engine driver 2541.8.41.0_CONS (2026-09-09); Intel Serial IO driver 30.100.2531.31 (2026-09-09); Realtek Lan driver 10.080.0525.2026 (2026-09-09); RAID Preinstall driver 20.2.6.1025.3 (2026-09-09); VGA driver 32.0.101.7079 (2026-09-09)",
+      "source": "asrock-b760m-pro-rs-downloads"
     },
     {
       "key": "driver_win10",
       "label_en": "Latest driver, Windows 10",
       "label_ar": "أحدث تعريف، ويندوز 10",
-      "value": null,
-      "gap_en": "Not read yet from ASRock's download table.",
-      "gap_ar": "لم يُقرأ بعد من جدول التنزيل على موقع ASRock."
+      "value": "Realtek high definition audio driver 10007.1_UAD_WHQL (2026-09-09); INF driver 10.1.20398.8776 (2026-09-09); Intel Management Engine driver 2541.8.41.0_CONS (2026-09-09); Intel Serial IO driver 30.100.2531.31 (2026-09-09); Realtek Lan driver 10.080.0525.2026 (2026-09-09); RAID Preinstall driver 20.2.6.1025.3 (2026-09-09); VGA driver 32.0.101.7079 (2026-09-09)",
+      "source": "asrock-b760m-pro-rs-downloads"
     }
   ]
 }

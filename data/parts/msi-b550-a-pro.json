@@ -33,6 +33,14 @@
       "url": "https://www.msi.com/Motherboard/B550-A-PRO/Specification",
       "kind": "vendor",
       "accessed": "2026-12-25"
+    },
+    {
+      "id": "msi-b550-a-pro-support",
+      "title": "B550-A PRO drivers and downloads",
+      "publisher": "MSI",
+      "url": "https://www.msi.com/Motherboard/B550-A-PRO/support",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
     }
   ],
   "specs": [
@@ -138,25 +146,22 @@
       "key": "driver_page",
       "label_en": "Driver download page",
       "label_ar": "صفحة تحميل التعريفات",
-      "value": null,
-      "gap_en": "Not read yet: MSI's support page for this board has not been opened.",
-      "gap_ar": "لم يُقرأ بعد: لم تُفتح صفحة الدعم لهذه اللوحة على موقع MSI."
+      "value": "https://www.msi.com/Motherboard/B550-A-PRO/support",
+      "source": "msi-b550-a-pro-support"
     },
     {
       "key": "driver_win11",
       "label_en": "Latest driver, Windows 11",
       "label_ar": "أحدث تعريف، ويندوز 11",
-      "value": null,
-      "gap_en": "Not read yet from MSI's download table.",
-      "gap_ar": "لم يُقرأ بعد من جدول التنزيل على موقع MSI."
+      "value": "Chipset: AMD Chipset Driver 8.03.25.247 (2026-09-18); LAN: Realtek PCI-E Ethernet Drivers 10.79.50.1003 (2025-12-10); Audio: Realtek HD Universal Driver 6.0.10007.1 (2026-07-28)",
+      "source": "msi-b550-a-pro-support"
     },
     {
       "key": "driver_win10",
       "label_en": "Latest driver, Windows 10",
       "label_ar": "أحدث تعريف، ويندوز 10",
-      "value": null,
-      "gap_en": "Not read yet from MSI's download table.",
-      "gap_ar": "لم يُقرأ بعد من جدول التنزيل على موقع MSI."
+      "value": "Chipset: AMD Chipset Driver 8.03.25.247 (2026-09-18); LAN: Realtek PCI-E Ethernet Drivers 10.79.50.1003 (2025-12-10); Audio: Realtek HD Universal Driver 6.0.10007.1 (2026-07-28)",
+      "source": "msi-b550-a-pro-support"
     },
     {
       "key": "box_photo",
