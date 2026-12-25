@@ -43,6 +43,9 @@ export function getPart(db, slug) {
     WHERE s.part_id = ? ORDER BY s.position, s.id`).all(part.id);
   part.sources = db.prepare(`SELECT src.* FROM sources src JOIN part_sources ps ON ps.source_id = src.id
     WHERE ps.part_id = ? ORDER BY ps.position`).all(part.id);
+  part.drivers = db.prepare(`SELECT d.*, src.publisher AS source_publisher, src.url AS source_page
+    FROM part_drivers d LEFT JOIN sources src ON src.id = d.source_id
+    WHERE d.part_id = ? ORDER BY d.position, d.id`).all(part.id);
   return part;
 }
 
@@ -90,6 +93,12 @@ function writeParts(db, part, { slug, isNew }) {
   for (const v of part.voltages) insV.run(partId, v);
   const insI = db.prepare('INSERT OR IGNORE INTO part_interfaces (part_id, interface) VALUES (?,?)');
   for (const i of part.interfaces) insI.run(partId, i);
+  if (Array.isArray(part.drivers)) {
+    db.prepare('DELETE FROM part_drivers WHERE part_id = ?').run(partId);
+    const insD = db.prepare(`INSERT INTO part_drivers (part_id, position, component, os, name, version, released, url, source_id)
+      VALUES (?,?,?,?,?,?,?,?,?)`);
+    part.drivers.forEach((d, i) => insD.run(partId, i, d.component, d.os, d.name, d.version ?? null, d.released ?? null, d.url ?? null, d.source_id || null));
+  }
   const link = db.prepare('INSERT OR IGNORE INTO part_sources (part_id, source_id, position) VALUES (?,?,?)');
   part.sourceIds.forEach((id, i) => link.run(partId, id, i));
   return partId;
