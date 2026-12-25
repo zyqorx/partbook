@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "server.vercel.js",
+      "use": "@vercel/node",
+      "config": { "includeFiles": ["data/parts/**", "src/views/**", "src/public/**"] }
+    }
+  ],
+  "routes": [{ "src": "/(.*)", "dest": "server.vercel.js" }]
+}
