@@ -150,6 +150,13 @@
       "source": "asrock-b650m-pro-rs-downloads"
     },
     {
+      "key": "driver_win10",
+      "label_en": "Latest driver, Windows 10",
+      "label_ar": "أحدث تعريف، ويندوز 10",
+      "value": "AMD chipset driver 8.09.10.2141 (2026-11-04); Realtek Lan driver 10.080.0525.2026 (2026-10-13); Realtek high definition audio driver 10007.1_UAD_WHQL (2026-10-13); AMD graphics driver 25.10.44 (2026-11-04); Intel Wireless Lan driver 22.250.0.4G (2026-10-13); Intel Bluetooth driver 22.250.0.2G (2026-10-13); AMD AI NPU driver 10.1109.0008.128 (2024-04-19); RAID Preinstall driver 9.3.3.245 (2026-01-07)",
+      "source": "asrock-b650m-pro-rs-downloads"
+    },
+    {
       "key": "box_photo",
       "label_en": "Retail box photo",
       "label_ar": "صورة علبة البيع",

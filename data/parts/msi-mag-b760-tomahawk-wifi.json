@@ -34,6 +34,14 @@
       "url": "https://www.msi.com/Motherboard/MAG-B760-TOMAHAWK-WIFI/Specification",
       "kind": "vendor",
       "accessed": "2026-12-25"
+    },
+    {
+      "id": "msi-b760-tomahawk-support",
+      "title": "MAG B760 TOMAHAWK WIFI drivers and downloads",
+      "publisher": "MSI",
+      "url": "https://www.msi.com/Motherboard/MAG-B760-TOMAHAWK-WIFI/support",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
     }
   ],
   "specs": [
@@ -139,25 +147,23 @@
       "key": "driver_page",
       "label_en": "Driver download page",
       "label_ar": "صفحة تحميل التعريفات",
-      "value": null,
-      "gap_en": "Not read yet: MSI's support page for this board has not been opened, so no link is given.",
-      "gap_ar": "لم يُقرأ بعد: لم تُفتح صفحة الدعم لهذه اللوحة على موقع MSI، لذلك لا يوجد رابط."
+      "value": "https://www.msi.com/Motherboard/MAG-B760-TOMAHAWK-WIFI/support",
+      "source": "msi-b760-tomahawk-support"
     },
     {
       "key": "driver_win11",
       "label_en": "Latest driver, Windows 11",
       "label_ar": "أحدث تعريف، ويندوز 11",
-      "value": null,
-      "gap_en": "Not read yet from MSI's download table.",
-      "gap_ar": "لم يُقرأ بعد من جدول التنزيل على موقع MSI."
+      "value": "Chipset: Intel Chipset Driver 10.1.20062.8627 (2026-04-15); LAN: Realtek PCI-E Ethernet Drivers 10.79.50.1003 (2025-12-10); Wi-Fi: Intel WIFI Driver 24.30.1.1 (2026-04-14); Bluetooth: BlueTooth Driver 24.40.0.3 (2026-04-15)",
+      "source": "msi-b760-tomahawk-support"
     },
     {
       "key": "driver_win10",
       "label_en": "Latest driver, Windows 10",
       "label_ar": "أحدث تعريف، ويندوز 10",
       "value": null,
-      "gap_en": "Not read yet from MSI's download table.",
-      "gap_ar": "لم يُقرأ بعد من جدول التنزيل على موقع MSI."
+      "gap_en": "The Windows 10 list on MSI's support page has not been read yet, so no version is claimed.",
+      "gap_ar": "لم تُقرأ قائمة ويندوز 10 على صفحة دعم MSI بعد، لذلك لا يُذكر أي إصدار."
     },
     {
       "key": "box_photo",
