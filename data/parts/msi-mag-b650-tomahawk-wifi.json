@@ -42,6 +42,14 @@
       "url": "https://www.msi.com/Motherboard/MAG-B650-TOMAHAWK-WIFI/support",
       "kind": "vendor",
       "accessed": "2026-12-25"
+    },
+    {
+      "id": "msi-mag-b650-tomahawk-wifi-gallery",
+      "title": "MAG-B650-TOMAHAWK-WIFI product gallery",
+      "publisher": "MSI",
+      "url": "https://www.msi.com/Motherboard/MAG-B650-TOMAHAWK-WIFI/Gallery",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
     }
   ],
   "specs": [
@@ -126,8 +134,8 @@
       "key": "board_photo",
       "label_en": "Board photo",
       "label_ar": "صورة اللوحة",
-      "value": "https://storage-asset.msi.com/global/picture/product/product_166478620721bbeb5fac5e7800fc1614cf6e023720.webp",
-      "source": "msi-b650-tomahawk-spec"
+      "value": "https://storage-asset.msi.com/global/picture/product/product_16647862076483c5f134837db9cec7b126c4168d6a.webp",
+      "source": "msi-mag-b650-tomahawk-wifi-gallery"
     },
     {
       "key": "driver_page",
@@ -154,9 +162,10 @@
       "key": "box_photo",
       "label_en": "Retail box photo",
       "label_ar": "صورة علبة البيع",
-      "value": null,
-      "gap_en": "MSI's product and specification pages for this board carry no photograph of the retail box.",
-      "gap_ar": "صفحتا المنتج والمواصفات على موقع MSI لهذه اللوحة لا تتضمنان صورة لعلبة البيع."
+      "value": "https://storage-asset.msi.com/global/picture/product/product_166478620721bbeb5fac5e7800fc1614cf6e023720.webp",
+      "gap_en": null,
+      "gap_ar": null,
+      "source": "msi-mag-b650-tomahawk-wifi-gallery"
     }
   ]
 }

@@ -41,6 +41,14 @@
       "url": "https://www.msi.com/Motherboard/B550-A-PRO/support",
       "kind": "vendor",
       "accessed": "2026-12-25"
+    },
+    {
+      "id": "msi-b550-a-pro-gallery",
+      "title": "B550-A-PRO product gallery",
+      "publisher": "MSI",
+      "url": "https://www.msi.com/Motherboard/B550-A-PRO/Gallery",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
     }
   ],
   "specs": [
@@ -139,8 +147,8 @@
       "key": "board_photo",
       "label_en": "Board photo",
       "label_ar": "صورة اللوحة",
-      "value": "https://storage-asset.msi.com/global/picture/product/product_3_20200525104027_5ecb301b380d4.webp",
-      "source": "msi-b550-a-pro-spec"
+      "value": "https://storage-asset.msi.com/global/picture/product/product_1_20200520134631_5ec4c43790e3b.webp",
+      "source": "msi-b550-a-pro-gallery"
     },
     {
       "key": "driver_page",
@@ -167,9 +175,10 @@
       "key": "box_photo",
       "label_en": "Retail box photo",
       "label_ar": "صورة علبة البيع",
-      "value": null,
-      "gap_en": "MSI's specifications page carries no photograph of the retail box.",
-      "gap_ar": "صفحة المواصفات على موقع MSI لا تتضمن صورة لعلبة البيع."
+      "value": "https://storage-asset.msi.com/global/picture/product/product_3_20200525104027_5ecb301b380d4.webp",
+      "gap_en": null,
+      "gap_ar": null,
+      "source": "msi-b550-a-pro-gallery"
     }
   ]
 }

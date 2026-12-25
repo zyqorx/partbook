@@ -33,6 +33,14 @@
       "url": "https://www.gigabyte.com/Motherboard/B760M-DS3H-rev-10/sp",
       "kind": "vendor",
       "accessed": "2026-12-25"
+    },
+    {
+      "id": "gigabyte-b760m-ds3h-product",
+      "title": "B760M-DS3H-rev-10 product page (product gallery)",
+      "publisher": "GIGABYTE",
+      "url": "https://www.gigabyte.com/Motherboard/B760M-DS3H-rev-10",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
     }
   ],
   "specs": [
@@ -131,8 +139,8 @@
       "key": "board_photo",
       "label_en": "Board photo",
       "label_ar": "صورة اللوحة",
-      "value": "https://static.gigabyte.com/StaticFile/Image/Global/74a19f09cebd58831e913703ba3e065c/ProductRemoveBg/33481",
-      "source": "gigabyte-b760m-ds3h-spec"
+      "value": "https://static.gigabyte.com/StaticFile/Image/Global/99151cef60d5e40a0256d00161dc20e5/ProductRemoveBg/33482",
+      "source": "gigabyte-b760m-ds3h-product"
     },
     {
       "key": "driver_page",
@@ -159,9 +167,10 @@
       "key": "box_photo",
       "label_en": "Retail box photo",
       "label_ar": "صورة علبة البيع",
-      "value": null,
-      "gap_en": "GIGABYTE's specification page shows the board only, not the retail box.",
-      "gap_ar": "صفحة المواصفات على موقع GIGABYTE تعرض اللوحة فقط، وليس علبة البيع."
+      "value": "https://static.gigabyte.com/StaticFile/Image/Global/74a19f09cebd58831e913703ba3e065c/ProductRemoveBg/33481",
+      "gap_en": null,
+      "gap_ar": null,
+      "source": "gigabyte-b760m-ds3h-product"
     }
   ]
 }

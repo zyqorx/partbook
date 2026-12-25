@@ -1,0 +1,175 @@
+{
+  "slug": "asus-prime-h510m-e",
+  "category": "motherboards",
+  "manufacturer": "ASUS",
+  "partNumber": "PRIME H510M-E",
+  "name": {
+    "en": "ASUS PRIME H510M-E",
+    "ar": "ASUS PRIME H510M-E"
+  },
+  "summary": {
+    "en": "A micro-ATX LGA1200 board on Intel H510 with two DDR4 slots up to 64 GB, a PCIe 4.0 x16 slot, one M.2 connector, four SATA ports, Intel Gigabit LAN and three display outputs.",
+    "ar": "لوحة micro-ATX بمقبس LGA1200 على شريحة Intel H510، بمنفذَي DDR4 حتى 64 جيجابايت، ومنفذ PCIe 4.0 x16، ومنفذ M.2 واحد، وأربعة منافذ SATA، وشبكة جيجابت من Intel، وثلاثة مخارج عرض."
+  },
+  "notes": {
+    "en": "PCIe 4.0 on the x16 slot needs an 11th Gen processor; 10th Gen chips run it at PCIe 3.0. The M.2 slot shares bandwidth with SATA6G_2. The support page publishes Windows 11 builds for most components, so the Windows 10 column lists only what ASUS publishes for that OS.",
+    "ar": "يتطلب PCIe 4.0 في منفذ x16 معالجًا من الجيل الحادي عشر؛ أما معالجات الجيل العاشر فتعمل بـ PCIe 3.0. ويتقاسم منفذ M.2 عرض النطاق مع SATA6G_2. وتنشر صفحة الدعم إصدارات ويندوز 11 لمعظم المكوّنات، لذا يعرض عمود ويندوز 10 ما تنشره ASUS لذلك النظام فقط."
+  },
+  "filters": {
+    "voltages": [],
+    "interfaces": [
+      "PCIe",
+      "M.2",
+      "SATA",
+      "USB",
+      "LAN"
+    ]
+  },
+  "sources": [
+    {
+      "id": "asus-prime-h510m-e-spec",
+      "title": "PRIME H510M-E tech specs",
+      "publisher": "ASUS",
+      "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-h510m-e/techspec/",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "asus-prime-h510m-e-support",
+      "title": "PRIME H510M-E driver and tools downloads",
+      "publisher": "ASUS",
+      "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-h510m-e/helpdesk_download/",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "specs": [
+    {
+      "key": "socket",
+      "label_en": "Socket",
+      "label_ar": "المقبس",
+      "value": "LGA1200",
+      "source": "asus-prime-h510m-e-spec"
+    },
+    {
+      "key": "chipset",
+      "label_en": "Chipset",
+      "label_ar": "الشريحة",
+      "value": "Intel H510",
+      "source": "asus-prime-h510m-e-spec"
+    },
+    {
+      "key": "cpu_support",
+      "label_en": "Supported processors",
+      "label_ar": "المعالجات المدعومة",
+      "value": "Intel Core 11th and 10th Gen, Pentium Gold and Celeron",
+      "source": "asus-prime-h510m-e-spec"
+    },
+    {
+      "key": "memory",
+      "label_en": "Memory",
+      "label_ar": "الذاكرة",
+      "value": "2x DDR4 DIMM, dual channel, max 64 GB, 2133 MHz native up to 3200 MHz (OC), XMP, non-ECC un-buffered",
+      "source": "asus-prime-h510m-e-spec"
+    },
+    {
+      "key": "pcie",
+      "label_en": "PCIe slots",
+      "label_ar": "منافذ PCIe",
+      "value": "1x PCIe 4.0 x16 (11th Gen) or PCIe 3.0 x16 (10th Gen), 2x PCIe 3.0 x1 (chipset)",
+      "source": "asus-prime-h510m-e-spec"
+    },
+    {
+      "key": "m2",
+      "label_en": "M.2 slots",
+      "label_ar": "منافذ M.2",
+      "value": "1x M.2 Key M, 2242/2260/2280, PCIe 3.0 x4 or SATA; shares bandwidth with SATA6G_2",
+      "source": "asus-prime-h510m-e-spec"
+    },
+    {
+      "key": "sata",
+      "label_en": "SATA",
+      "label_ar": "منافذ SATA",
+      "value": "4x SATA 6 Gb/s",
+      "source": "asus-prime-h510m-e-spec"
+    },
+    {
+      "key": "usb",
+      "label_en": "USB",
+      "label_ar": "منافذ USB",
+      "value": "Rear: 2x USB 3.2 Gen 1 Type-A, 2x USB 2.0. Front: 2x USB 3.2 Gen 1, 4x USB 2.0",
+      "source": "asus-prime-h510m-e-spec"
+    },
+    {
+      "key": "lan",
+      "label_en": "Networking",
+      "label_ar": "الشبكة",
+      "value": "Intel I219-V 1 GbE",
+      "source": "asus-prime-h510m-e-spec"
+    },
+    {
+      "key": "audio",
+      "label_en": "Audio",
+      "label_ar": "الصوت",
+      "value": "Realtek ALC897/887 7.1-channel HD audio, up to 24-bit/192 kHz",
+      "source": "asus-prime-h510m-e-spec"
+    },
+    {
+      "key": "video_out",
+      "label_en": "Display outputs",
+      "label_ar": "مخارج العرض",
+      "value": "1x DisplayPort 1.4, 1x D-Sub, 1x HDMI 2.0 (HDMI 1.4 with 10th Gen)",
+      "source": "asus-prime-h510m-e-spec"
+    },
+    {
+      "key": "form_factor",
+      "label_en": "Form factor",
+      "label_ar": "حجم اللوحة",
+      "value": "Micro ATX, 22.6 x 21.1 cm",
+      "source": "asus-prime-h510m-e-spec"
+    },
+    {
+      "key": "os",
+      "label_en": "Operating system support",
+      "label_ar": "أنظمة التشغيل المدعومة",
+      "value": "Windows 11 64-bit, Windows 10 64-bit",
+      "source": "asus-prime-h510m-e-spec"
+    },
+    {
+      "key": "board_photo",
+      "label_en": "Board photo",
+      "label_ar": "صورة اللوحة",
+      "value": "https://dlcdnwebimgs.asus.com/gain/dd1db03e-a6a6-4129-819d-6150ae380797//w184",
+      "source": "asus-prime-h510m-e-spec"
+    },
+    {
+      "key": "driver_page",
+      "label_en": "Driver download page",
+      "label_ar": "صفحة تحميل التعريفات",
+      "value": "https://www.asus.com/motherboards-components/motherboards/prime/prime-h510m-e/helpdesk_download/",
+      "source": "asus-prime-h510m-e-support"
+    },
+    {
+      "key": "driver_win11",
+      "label_en": "Latest driver, Windows 11",
+      "label_ar": "أحدث تعريف، ويندوز 11",
+      "value": "Chipset: Intel Chipset driver 10.1.18838.8284 (2021-10-22) and Intel Consumer ME 2552.8.10.0 (2026-01-30); LAN: Intel I219 LAN driver 12.19.1.37 (2021-10-22); Audio: Realtek Audio Driver 6.0.9222.1 (2021-10-26); Graphics: Intel VGA driver 30.0.100.9864 (2021-10-22); SATA: Intel Rapid Storage Technology 18.6.1.1016 (2021-10-22)",
+      "source": "asus-prime-h510m-e-support"
+    },
+    {
+      "key": "driver_win10",
+      "label_en": "Latest driver, Windows 10",
+      "label_ar": "أحدث تعريف، ويندوز 10",
+      "value": "Chipset: Intel Consumer ME driver 2552.8.10.0 (2026-01-30); LAN: Intel I219 LAN driver 12.19.1.37 (2021-10-22). ASUS publishes no separate Windows 10 builds for audio, graphics, Serial IO or Rapid Storage on this model.",
+      "source": "asus-prime-h510m-e-support"
+    },
+    {
+      "key": "box_photo",
+      "label_en": "Retail box photo",
+      "label_ar": "صورة علبة البيع",
+      "value": null,
+      "gap_en": "Checked the ASUS product page gallery as well as the specification and support pages: they show the board and feature artwork only, with no retail-box image.",
+      "gap_ar": "تم التحقق من معرض صور المنتج في موقع ASUS إضافة إلى صفحتَي المواصفات والدعم: تعرض اللوحة وصور المزايا فقط، دون صورة لعلبة البيع."
+    }
+  ]
+}

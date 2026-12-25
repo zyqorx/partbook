@@ -42,6 +42,14 @@
       "url": "https://www.msi.com/Motherboard/B560M-PRO-VDH-WIFI/support",
       "kind": "vendor",
       "accessed": "2026-12-25"
+    },
+    {
+      "id": "msi-b560m-pro-vdh-wifi-gallery",
+      "title": "B560M-PRO-VDH-WIFI product gallery",
+      "publisher": "MSI",
+      "url": "https://www.msi.com/Motherboard/B560M-PRO-VDH-WIFI/Gallery",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
     }
   ],
   "specs": [
@@ -133,8 +141,8 @@
       "key": "board_photo",
       "label_en": "Board photo",
       "label_ar": "صورة اللوحة",
-      "value": "https://storage-asset.msi.com/global/picture/product/product_16146472885d37114f51c26131da3b09ffbc8d3ee7.webp",
-      "source": "msi-b560m-pro-vdh-wifi-spec"
+      "value": "https://storage-asset.msi.com/global/picture/product/product_16146472881f0e91b12e4319a95f8346408c3a6dbd.webp",
+      "source": "msi-b560m-pro-vdh-wifi-gallery"
     },
     {
       "key": "driver_page",
@@ -161,9 +169,10 @@
       "key": "box_photo",
       "label_en": "Retail box photo",
       "label_ar": "صورة علبة البيع",
-      "value": null,
-      "gap_en": "MSI's specifications page carries no photograph of the retail box.",
-      "gap_ar": "صفحة المواصفات على موقع MSI لا تتضمن صورة لعلبة البيع."
+      "value": "https://storage-asset.msi.com/global/picture/product/product_16146472885d37114f51c26131da3b09ffbc8d3ee7.webp",
+      "gap_en": null,
+      "gap_ar": null,
+      "source": "msi-b560m-pro-vdh-wifi-gallery"
     }
   ]
 }

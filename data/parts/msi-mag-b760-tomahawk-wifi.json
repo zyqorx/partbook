@@ -42,6 +42,14 @@
       "url": "https://www.msi.com/Motherboard/MAG-B760-TOMAHAWK-WIFI/support",
       "kind": "vendor",
       "accessed": "2026-12-25"
+    },
+    {
+      "id": "msi-mag-b760-tomahawk-wifi-gallery",
+      "title": "MAG-B760-TOMAHAWK-WIFI product gallery",
+      "publisher": "MSI",
+      "url": "https://www.msi.com/Motherboard/MAG-B760-TOMAHAWK-WIFI/Gallery",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
     }
   ],
   "specs": [
@@ -140,8 +148,8 @@
       "key": "board_photo",
       "label_en": "Board photo",
       "label_ar": "صورة اللوحة",
-      "value": "https://storage-asset.msi.com/global/picture/product/product_1672736676dea7397b0c279e18d4b9ff67bba7f4ec.webp",
-      "source": "msi-b760-tomahawk-spec"
+      "value": "https://storage-asset.msi.com/global/picture/product/product_1672736678041c21d255e6e23c04847869ba15278d.webp",
+      "source": "msi-mag-b760-tomahawk-wifi-gallery"
     },
     {
       "key": "driver_page",
@@ -168,9 +176,10 @@
       "key": "box_photo",
       "label_en": "Retail box photo",
       "label_ar": "صورة علبة البيع",
-      "value": null,
-      "gap_en": "MSI's specifications page carries no photograph of the retail box.",
-      "gap_ar": "صفحة المواصفات على موقع MSI لا تتضمن صورة لعلبة البيع."
+      "value": "https://storage-asset.msi.com/global/picture/product/product_1672736676dea7397b0c279e18d4b9ff67bba7f4ec.webp",
+      "gap_en": null,
+      "gap_ar": null,
+      "source": "msi-mag-b760-tomahawk-wifi-gallery"
     }
   ]
 }
