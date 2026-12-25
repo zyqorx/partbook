@@ -1,0 +1,175 @@
+{
+  "slug": "asus-prime-h470m-plus",
+  "category": "motherboards",
+  "manufacturer": "ASUS",
+  "partNumber": "PRIME H470M-PLUS",
+  "name": {
+    "en": "ASUS PRIME H470M-PLUS",
+    "ar": "ASUS PRIME H470M-PLUS"
+  },
+  "summary": {
+    "en": "A micro-ATX LGA1200 board on Intel H470 with four DDR4 slots up to 128 GB, a PCIe 3.0 x16 slot, two M.2 slots, five SATA ports, Intel Gigabit LAN and three display outputs.",
+    "ar": "لوحة micro-ATX بمقبس LGA1200 على شريحة Intel H470، بأربعة منافذ DDR4 حتى 128 جيجابايت، ومنفذ PCIe 3.0 x16، ومنفذَي M.2، وخمسة منافذ SATA، وشبكة جيجابت من Intel، وثلاثة مخارج عرض."
+  },
+  "notes": {
+    "en": "H470 has no PCIe 4.0, so the x16 slot runs at PCIe 3.0 even with an 11th Gen processor. Supports AMD CrossFireX on the two x16-length slots, and M.2_2 shares bandwidth with SATA6G_1.",
+    "ar": "شريحة H470 لا تدعم PCIe 4.0، لذا يعمل منفذ x16 بسرعة PCIe 3.0 حتى مع معالج من الجيل الحادي عشر. تدعم AMD CrossFireX على منفذَي x16، ويتقاسم M.2_2 عرض النطاق مع SATA6G_1."
+  },
+  "filters": {
+    "voltages": [],
+    "interfaces": [
+      "PCIe",
+      "M.2",
+      "SATA",
+      "USB",
+      "LAN"
+    ]
+  },
+  "sources": [
+    {
+      "id": "asus-prime-h470m-plus-spec",
+      "title": "PRIME H470M-PLUS tech specs",
+      "publisher": "ASUS",
+      "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-h470m-plus/techspec/",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "asus-prime-h470m-plus-support",
+      "title": "PRIME H470M-PLUS driver and tools downloads",
+      "publisher": "ASUS",
+      "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-h470m-plus/helpdesk_download/",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "specs": [
+    {
+      "key": "socket",
+      "label_en": "Socket",
+      "label_ar": "المقبس",
+      "value": "LGA1200",
+      "source": "asus-prime-h470m-plus-spec"
+    },
+    {
+      "key": "chipset",
+      "label_en": "Chipset",
+      "label_ar": "الشريحة",
+      "value": "Intel H470",
+      "source": "asus-prime-h470m-plus-spec"
+    },
+    {
+      "key": "cpu_support",
+      "label_en": "Supported processors",
+      "label_ar": "المعالجات المدعومة",
+      "value": "Intel Core 10th Gen, Pentium Gold and Celeron",
+      "source": "asus-prime-h470m-plus-spec"
+    },
+    {
+      "key": "memory",
+      "label_en": "Memory",
+      "label_ar": "الذاكرة",
+      "value": "4x DDR4 DIMM, dual channel, max 128 GB, 2133 MHz native up to 2933 MHz, XMP, non-ECC un-buffered",
+      "source": "asus-prime-h470m-plus-spec"
+    },
+    {
+      "key": "pcie",
+      "label_en": "PCIe slots",
+      "label_ar": "منافذ PCIe",
+      "value": "1x PCIe 3.0 x16 (x16 mode), 1x PCIe 3.0 x16 (x4 mode, chipset), 2x PCIe 3.0 x1; AMD CrossFireX supported",
+      "source": "asus-prime-h470m-plus-spec"
+    },
+    {
+      "key": "m2",
+      "label_en": "M.2 slots",
+      "label_ar": "منافذ M.2",
+      "value": "2x M.2 Key M: M.2_1 2242-22110 PCIe 3.0 x4; M.2_2 2242-2280 PCIe 3.0 x4 or SATA, shares bandwidth with SATA6G_1",
+      "source": "asus-prime-h470m-plus-spec"
+    },
+    {
+      "key": "sata",
+      "label_en": "SATA",
+      "label_ar": "منافذ SATA",
+      "value": "5x SATA 6 Gb/s; Intel Rapid Storage RAID 0/1/5/10; Intel Optane Memory ready",
+      "source": "asus-prime-h470m-plus-spec"
+    },
+    {
+      "key": "usb",
+      "label_en": "USB",
+      "label_ar": "منافذ USB",
+      "value": "Rear: 2x USB 3.2 Gen 2 (1 Type-A, 1 Type-C), 2x USB 3.2 Gen 1, 2x USB 2.0. Front: 4x USB 3.2 Gen 1, 4x USB 2.0",
+      "source": "asus-prime-h470m-plus-spec"
+    },
+    {
+      "key": "lan",
+      "label_en": "Networking",
+      "label_ar": "الشبكة",
+      "value": "Intel I219V 1 GbE",
+      "source": "asus-prime-h470m-plus-spec"
+    },
+    {
+      "key": "audio",
+      "label_en": "Audio",
+      "label_ar": "الصوت",
+      "value": "Realtek ALC887/897 7.1-channel HD audio, up to 24-bit/192 kHz",
+      "source": "asus-prime-h470m-plus-spec"
+    },
+    {
+      "key": "video_out",
+      "label_en": "Display outputs",
+      "label_ar": "مخارج العرض",
+      "value": "1x DisplayPort 1.4, 1x HDMI, 1x DVI-D",
+      "source": "asus-prime-h470m-plus-spec"
+    },
+    {
+      "key": "form_factor",
+      "label_en": "Form factor",
+      "label_ar": "حجم اللوحة",
+      "value": "Micro ATX, 24.4 x 24 cm",
+      "source": "asus-prime-h470m-plus-spec"
+    },
+    {
+      "key": "os",
+      "label_en": "Operating system support",
+      "label_ar": "أنظمة التشغيل المدعومة",
+      "value": "Windows 10 64-bit per the specification page",
+      "source": "asus-prime-h470m-plus-spec"
+    },
+    {
+      "key": "board_photo",
+      "label_en": "Board photo",
+      "label_ar": "صورة اللوحة",
+      "value": "https://www.asus.com/media/global/gallery/tv3ruwm46fwxybvs_setting_xxx_0_90_end_184.png",
+      "source": "asus-prime-h470m-plus-spec"
+    },
+    {
+      "key": "driver_page",
+      "label_en": "Driver download page",
+      "label_ar": "صفحة تحميل التعريفات",
+      "value": "https://www.asus.com/motherboards-components/motherboards/prime/prime-h470m-plus/helpdesk_download/",
+      "source": "asus-prime-h470m-plus-support"
+    },
+    {
+      "key": "driver_win11",
+      "label_en": "Latest driver, Windows 11",
+      "label_ar": "أحدث تعريف، ويندوز 11",
+      "value": "Chipset: Intel Chipset Driver 10.1.18838.8284 (2021-10-22), Intel Consumer ME 2124.100.0.1096 (2021-10-22); LAN: Intel I219 LAN driver 12.19.1.37 (2021-10-22); Audio: Realtek Audio Driver 6.0.9222.1 (2021-11-09); Graphics: Intel VGA driver 30.0.100.9864 (2021-10-22); SATA: Intel Rapid Storage Technology 18.6.1.1016 (2021-10-22)",
+      "source": "asus-prime-h470m-plus-support"
+    },
+    {
+      "key": "driver_win10",
+      "label_en": "Latest driver, Windows 10",
+      "label_ar": "أحدث تعريف، ويندوز 10",
+      "value": "LAN: Intel I219 LAN driver 12.19.1.37 (2021-10-22). ASUS publishes no separate Windows 10 builds for the chipset, audio, graphics or Rapid Storage packages on this model.",
+      "source": "asus-prime-h470m-plus-support"
+    },
+    {
+      "key": "box_photo",
+      "label_en": "Retail box photo",
+      "label_ar": "صورة علبة البيع",
+      "value": null,
+      "gap_en": "Checked the ASUS product page gallery as well as the specification and support pages: they show the board and feature artwork only, with no retail-box image.",
+      "gap_ar": "تم التحقق من معرض صور المنتج في موقع ASUS إضافة إلى صفحتَي المواصفات والدعم: تعرض اللوحة وصور المزايا فقط، دون صورة لعلبة البيع."
+    }
+  ]
+}
