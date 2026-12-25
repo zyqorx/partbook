@@ -162,6 +162,13 @@ export function createApp(options = {}) {
 
   app.get('/healthz', (req, res) => res.json({ ok: true, parts: repo.stats(db).parts }));
 
+  // Service worker at the root so its scope covers the whole app.
+  app.get('/sw.js', (req, res) => {
+    res.setHeader('Service-Worker-Allowed', '/');
+    res.type('application/javascript');
+    res.sendFile(path.join(process.cwd(), 'src/public/sw.js'));
+  });
+
   app.get('/api/parts', (req, res) => {
     const locale = LOCALES.includes(String(req.query.locale)) ? String(req.query.locale) : DEFAULT_LOCALE;
     const rows = repo.listParts(db, {
