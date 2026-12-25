@@ -147,7 +147,7 @@
       "key": "board_photo",
       "label_en": "Board photo",
       "label_ar": "صورة اللوحة",
-      "value": "https://static.gigabyte.com/StaticFile/Image/Global/31ccb6aac436d23323567d67446c95b0/ProductRemoveBg/36808",
+      "value": "https://static.gigabyte.com/StaticFile/Image/Global/223ad5d55a8099939569ce0f31cba50a/ProductRemoveBg/36809",
       "source": "gigabyte-b650m-ds3h-product"
     },
     {
@@ -175,9 +175,8 @@
       "key": "box_photo",
       "label_en": "Retail box photo",
       "label_ar": "صورة علبة البيع",
-      "value": null,
-      "gap_en": "The vendor's specification and support pages show the board only, not the retail box.",
-      "gap_ar": "صفحة المواصفات والدعم على موقع الشركة تعرض اللوحة فقط، وليس علبة البيع."
+      "value": "https://static.gigabyte.com/StaticFile/Image/Global/31ccb6aac436d23323567d67446c95b0/ProductRemoveBg/36808",
+      "source": "gigabyte-b650m-ds3h-product"
     }
   ]
 }
