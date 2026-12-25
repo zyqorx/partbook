@@ -1,0 +1,23 @@
+{
+  "name": "partbook",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A sourced catalogue of electronics components and development boards, with an owner/admin area.",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/*.test.js",
+    "validate": "node scripts/validate-data.mjs",
+    "create-owner": "node scripts/create-owner.mjs"
+  },
+  "dependencies": {
+    "argon2": "^0.41.1",
+    "better-sqlite3": "^11.10.0",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

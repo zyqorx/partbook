@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - name: Validate the curated dataset
+        run: npm run validate
+      - name: Run the test suite
+        run: npm test
+      - name: Smoke-test the server
+        run: |
+          DATABASE_PATH="$RUNNER_TEMP/ci.db" OWNER_EMAIL=ci@example.com OWNER_PASSWORD=ci-only-password-1234 PORT=3000 node src/server.js &
+          for i in $(seq 1 20); do
+            if curl -sf http://127.0.0.1:3000/healthz > /dev/null; then break; fi
+            sleep 1
+          done
+          curl -sf http://127.0.0.1:3000/healthz
+          curl -sf http://127.0.0.1:3000/en/ > /dev/null
+          curl -sf http://127.0.0.1:3000/ar/parts/dht22-am2302 > /dev/null
+          echo "server responded"

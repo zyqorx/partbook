@@ -1,0 +1,86 @@
+{
+  "slug": "esp32-devkitc-v4",
+  "category": "dev-boards",
+  "manufacturer": "Espressif",
+  "partNumber": "ESP32-DevKitC V4",
+  "name": {
+    "en": "ESP32-DevKitC V4",
+    "ar": "ESP32-DevKitC V4"
+  },
+  "summary": {
+    "en": "Espressif's own ESP32 breakout: a WROOM-32 module on a breadboard-width board with USB, a 3.3 V regulator, boot and reset buttons, and 38 header pins.",
+    "ar": "لوحة ESP32 الرسمية من Espressif: وحدة WROOM-32 على لوحة بعرض البريدبورد مع USB ومنظم ٣٫٣ فولت وزرّي التحميل وإعادة الضبط و٣٨ طرفًا."
+  },
+  "notes": {
+    "en": "GPIO is 3.3 V only and not 5 V tolerant. GPIO0 must be low at reset to enter the bootloader, which the BOOT button does. Pins 34-39 are input-only and several others are tied to the flash, so check the header table before wiring.",
+    "ar": "أطراف GPIO على ٣٫٣ فولت فقط ولا تتحمل ٥ فولت. يجب أن يكون GPIO0 منخفضًا عند إعادة الضبط لدخول وضع التحميل، وزر BOOT يفعل ذلك. الأطراف ٣٤–٣٩ مداخل فقط وبعضها موصول بالفلاش، راجع جدول الأطراف قبل التوصيل."
+  },
+  "filters": {
+    "voltages": [
+      3.3,
+      5
+    ],
+    "interfaces": [
+      "USB",
+      "UART",
+      "I2C",
+      "SPI"
+    ]
+  },
+  "sources": [
+    {
+      "id": "espressif-devkitc",
+      "title": "ESP32-DevKitC V4 Getting Started Guide",
+      "publisher": "Espressif",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v5.2/esp32/hw-reference/esp32/get-started-devkitc.html",
+      "kind": "vendor",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "specs": [
+    {
+      "key": "supply_voltage",
+      "label_en": "Supply voltage",
+      "label_ar": "جهد التغذية",
+      "value": "5 V via USB (5V pin); 3.3 V on the 3V3 pin",
+      "source": "espressif-devkitc"
+    },
+    {
+      "key": "current_draw",
+      "label_en": "Current draw",
+      "label_ar": "التيار المسحوب",
+      "value": null,
+      "gap_en": "Not given in Espressif's board documentation; it depends on Wi-Fi transmit duty cycle.",
+      "gap_ar": "غير مذكور في توثيق Espressif للوحة، ويعتمد على نسبة إرسال الواي فاي."
+    },
+    {
+      "key": "interface",
+      "label_en": "Interface",
+      "label_ar": "الواجهة",
+      "value": "USB-to-UART bridge, UART, I2C, SPI, Wi-Fi, Bluetooth",
+      "source": "espressif-devkitc"
+    },
+    {
+      "key": "pin_count",
+      "label_en": "Pin count",
+      "label_ar": "عدد الأطراف",
+      "value": "38 (2 x 19-pin headers)",
+      "source": "espressif-devkitc"
+    },
+    {
+      "key": "dimensions",
+      "label_en": "Dimensions",
+      "label_ar": "الأبعاد",
+      "value": null,
+      "gap_en": "The getting-started page does not list board dimensions.",
+      "gap_ar": "صفحة البدء لا تذكر أبعاد اللوحة."
+    },
+    {
+      "key": "module",
+      "label_en": "Radio module",
+      "label_ar": "وحدة اللاسلكي",
+      "value": "ESP32-WROOM-32 (WROOM-32D/E, WROVER-E and SOLO-1 variants also ship)",
+      "source": "espressif-devkitc"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "pololu-tb6612fng",
+  "category": "modules",
+  "manufacturer": "Pololu",
+  "partNumber": "713",
+  "name": {
+    "en": "TB6612FNG dual motor driver carrier",
+    "ar": "حاملة محرك TB6612FNG المزدوجة"
+  },
+  "summary": {
+    "en": "Two H-bridges on one small board: 1 A continuous and 3 A peak per channel, motor supply 4.5-13.5 V, logic 2.7-5.5 V, driven by two direction pins and one PWM pin per channel.",
+    "ar": "جسران كاملان على لوحة صغيرة: ١ أمبير مستمر و٣ أمبير ذروة لكل قناة، وجهد المحرك ٤٫٥–١٣٫٥ فولت والمنطق ٢٫٧–٥٫٥ فولت، يُدار بطرفي اتجاه وطرف PWM لكل قناة."
+  },
+  "notes": {
+    "en": "The carrier has no heatsink and the 3 A figure is a peak, not a working current. It drives one bipolar stepper as well as two DC motors. Logic and motor supplies are separate pins, so do not tie them together with a 5 V motor.",
+    "ar": "الحاملة بلا مشتت حراري ورقم ٣ أمبير ذروة لا تيار عمل. تُشغّل محرك خطوة ثنائي القطب واحدًا أو محركين مستمرين. تغذية المنطق منفصلة عن تغذية المحرك، فلا توصلهما معًا عند محرك ٥ فولت."
+  },
+  "filters": {
+    "voltages": [
+      3.3,
+      5
+    ],
+    "interfaces": [
+      "GPIO",
+      "PWM"
+    ]
+  },
+  "sources": [
+    {
+      "id": "pololu-713",
+      "title": "Pololu TB6612FNG Dual Motor Driver Carrier product page",
+      "publisher": "Pololu",
+      "url": "https://www.pololu.com/product/713",
+      "kind": "vendor",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "specs": [
+    {
+      "key": "supply_voltage",
+      "label_en": "Logic voltage (VCC)",
+      "label_ar": "جهد المنطق",
+      "value": "2.7-5.5 V",
+      "source": "pololu-713"
+    },
+    {
+      "key": "motor_voltage",
+      "label_en": "Motor voltage (VMOT)",
+      "label_ar": "جهد المحرك",
+      "value": "4.5-13.5 V (down to 2.5 V with derated performance)",
+      "source": "pololu-713"
+    },
+    {
+      "key": "current_draw",
+      "label_en": "Output current",
+      "label_ar": "تيار الخرج",
+      "value": "1 A continuous, 3 A peak per channel",
+      "source": "pololu-713"
+    },
+    {
+      "key": "interface",
+      "label_en": "Interface",
+      "label_ar": "الواجهة",
+      "value": "GPIO direction pins + PWM, up to 100 kHz",
+      "source": "pololu-713"
+    },
+    {
+      "key": "pin_count",
+      "label_en": "Pin count",
+      "label_ar": "عدد الأطراف",
+      "value": null,
+      "gap_en": "Not stated on the product page.",
+      "gap_ar": "غير مذكور في صفحة المنتج."
+    },
+    {
+      "key": "dimensions",
+      "label_en": "Dimensions",
+      "label_ar": "الأبعاد",
+      "value": null,
+      "gap_en": "Pololu gives the 0.1 in header spacing but not the board outline on this page.",
+      "gap_ar": "تذكر Pololu تباعد الأطراف دون أبعاد اللوحة في هذه الصفحة."
+    }
+  ]
+}

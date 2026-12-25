@@ -1,0 +1,22 @@
+<%- include('partials/head') %>
+<div class="wrap">
+  <div class="form-narrow">
+    <div class="kicker"><%= t('nav.admin') %></div>
+    <h1><%= t('login.title') %></h1>
+    <% if (error) { %><div class="errors" role="alert"><%= error %></div><% } %>
+    <form method="post" action="<%= u('/login') %>" style="margin-block-start:20px">
+      <input type="hidden" name="_csrf" value="<%= csrf %>">
+      <div class="field">
+        <label for="email"><%= t('login.email') %></label>
+        <input id="email" name="email" type="email" autocomplete="username" required>
+      </div>
+      <div class="field">
+        <label for="password"><%= t('login.password') %></label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+      </div>
+      <button class="btn" type="submit"><%= t('login.submit') %></button>
+    </form>
+    <p class="hint" style="margin-block-start:20px"><%= t('login.note') %></p>
+  </div>
+</div>
+<%- include('partials/foot') %>

@@ -1,0 +1,94 @@
+{
+  "slug": "raspberry-pi-pico",
+  "category": "dev-boards",
+  "manufacturer": "Raspberry Pi",
+  "partNumber": "Raspberry Pi Pico (RP2040)",
+  "name": {
+    "en": "Raspberry Pi Pico",
+    "ar": "Raspberry Pi Pico"
+  },
+  "summary": {
+    "en": "A 21 x 51 mm board around the RP2040: dual Cortex-M0+ at 133 MHz, 26 GPIO with three analog inputs, and castellated edges you can solder down.",
+    "ar": "لوحة ٢١ × ٥١ مم بمعالج RP2040: نواتان Cortex-M0+ بسرعة ١٣٣ ميجاهرتز و٢٦ طرف GPIO ثلاثة منها تناظرية، وحواف مسننة تسمح بلحامها مباشرة."
+  },
+  "notes": {
+    "en": "GPIO is 3.3 V and the 3V3 pin is an output from the on-board buck-boost, not a supply input; feed VSYS or VBUS instead. This model has no radio and no battery charging.",
+    "ar": "أطراف GPIO على ٣٫٣ فولت، وطرف 3V3 خرج من منظم اللوحة وليس مدخل تغذية؛ غذِّ اللوحة من VSYS أو VBUS. هذا الطراز بلا لاسلكي وبلا شحن بطارية."
+  },
+  "filters": {
+    "voltages": [
+      3.3,
+      5
+    ],
+    "interfaces": [
+      "USB",
+      "UART",
+      "I2C",
+      "SPI",
+      "PWM"
+    ]
+  },
+  "sources": [
+    {
+      "id": "rpi-pico-product",
+      "title": "Raspberry Pi Pico product page, specifications",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-pico/",
+      "kind": "vendor",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "rpi-pico-ds",
+      "title": "Raspberry Pi Pico datasheet (RP-008307-DS-3)",
+      "publisher": "Raspberry Pi",
+      "url": "https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf",
+      "kind": "datasheet",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "specs": [
+    {
+      "key": "supply_voltage",
+      "label_en": "Supply voltage",
+      "label_ar": "جهد التغذية",
+      "value": "VSYS 1.8-5.5 V; 3.3 V GPIO",
+      "source": "rpi-pico-ds"
+    },
+    {
+      "key": "current_draw",
+      "label_en": "Current draw",
+      "label_ar": "التيار المسحوب",
+      "value": null,
+      "gap_en": "The datasheet gives VBUS current for specific demo workloads, not one board figure.",
+      "gap_ar": "تذكر ورقة البيانات تيار VBUS لأحمال تجريبية محددة، لا رقمًا واحدًا للوحة."
+    },
+    {
+      "key": "interface",
+      "label_en": "Interface",
+      "label_ar": "الواجهة",
+      "value": "USB 1.1, 2x UART, 2x SPI, 2x I2C, 16x PWM, 8x PIO",
+      "source": "rpi-pico-product"
+    },
+    {
+      "key": "pin_count",
+      "label_en": "Pin count",
+      "label_ar": "عدد الأطراف",
+      "value": "40 pins (26 GPIO, 3 ADC-capable)",
+      "source": "rpi-pico-ds"
+    },
+    {
+      "key": "dimensions",
+      "label_en": "Dimensions",
+      "label_ar": "الأبعاد",
+      "value": "21 x 51 mm, 1 mm PCB",
+      "source": "rpi-pico-product"
+    },
+    {
+      "key": "mcu",
+      "label_en": "Microcontroller",
+      "label_ar": "المتحكم",
+      "value": "RP2040, dual Cortex-M0+ to 133 MHz, 264 KB SRAM, 2 MB flash",
+      "source": "rpi-pico-product"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<%- include('../partials/head') %>
+<div class="wrap">
+  <div class="admin-head">
+    <div>
+      <div class="kicker"><%= t('admin.title') %></div>
+      <h1><%= t('admin.parts') %></h1>
+    </div>
+    <div style="display:flex;gap:8px">
+      <% if (user.role === 'owner') { %><a class="btn-ghost" href="<%= u('/admin/users') %>"><%= t('admin.users') %></a><% } %>
+      <a class="btn" href="<%= u('/admin/parts/new') %>"><%= t('admin.new') %></a>
+    </div>
+  </div>
+  <% if (notice) { %><div class="notice"><%= t('admin.' + notice) %></div><% } %>
+  <p class="hint" style="padding-block:10px"><%= user.email %> · <%= t('admin.role') %>: <%= user.role %></p>
+  <ul class="rows" style="padding-block-end:60px">
+    <% parts.forEach(function (p) { %>
+      <li class="row" style="grid-template-columns:minmax(0,2fr) auto">
+        <a class="row-link" href="<%= u('/parts/' + p.slug) %>">
+          <span class="row-name"><%= p.name_en %></span><span class="row-pn"><%= p.part_number %></span>
+          <span class="row-sum"><%= catLabel(p.category) %> · <%= p.slug %></span>
+        </a>
+        <div class="row-actions">
+          <a class="btn-ghost btn-sm" href="<%= u('/admin/parts/' + p.slug + '/edit') %>"><%= t('admin.edit') %></a>
+        </div>
+      </li>
+    <% }); %>
+  </ul>
+</div>
+<%- include('../partials/foot') %>

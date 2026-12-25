@@ -1,0 +1,76 @@
+{
+  "slug": "nichicon-ufw1h101mpd",
+  "category": "passives",
+  "manufacturer": "Nichicon",
+  "partNumber": "UFW1H101MPD",
+  "name": {
+    "en": "100 uF 50 V electrolytic (UFW)",
+    "ar": "مكثف إلكتروليتي ١٠٠ ميكروفاراد ٥٠ فولت"
+  },
+  "summary": {
+    "en": "A radial aluminium electrolytic from Nichicon's audio-grade UFW series: 100 uF at 50 V, 8 x 11.5 mm case, -40 to +85 C.",
+    "ar": "مكثف إلكتروليتي شعاعي من سلسلة UFW الصوتية من Nichicon: ١٠٠ ميكروفاراد عند ٥٠ فولت، علبة ٨ × ١١٫٥ مم، من ٤٠- إلى ٨٥ درجة."
+  },
+  "notes": {
+    "en": "Electrolytics are polarised: the stripe marks the negative lead and reversing it can vent the can. Rated life falls fast as temperature rises, so keep it away from regulators. 85 C parts are the budget option; 105 C is the usual choice for anything that runs warm.",
+    "ar": "المكثفات الإلكتروليتية مستقطبة: الشريط يحدد الطرف السالب وعكس التوصيل قد يفرّغ العلبة. العمر المقدر يهبط سريعًا مع الحرارة فابعده عن المنظمات. أجزاء ٨٥ درجة هي الخيار الاقتصادي، و١٠٥ درجة المعتاد لكل ما يسخن."
+  },
+  "filters": {
+    "voltages": [],
+    "interfaces": []
+  },
+  "sources": [
+    {
+      "id": "nichicon-ufw",
+      "title": "Nichicon UFW series aluminium electrolytic capacitors datasheet",
+      "publisher": "Nichicon",
+      "url": "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ufw.pdf",
+      "kind": "datasheet",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "specs": [
+    {
+      "key": "capacitance",
+      "label_en": "Capacitance",
+      "label_ar": "السعة",
+      "value": "100 uF, +/-20 % at 120 Hz, 20 C",
+      "source": "nichicon-ufw"
+    },
+    {
+      "key": "voltage_rating",
+      "label_en": "Rated voltage",
+      "label_ar": "الجهد المقدر",
+      "value": "50 V",
+      "source": "nichicon-ufw"
+    },
+    {
+      "key": "dimensions",
+      "label_en": "Dimensions",
+      "label_ar": "الأبعاد",
+      "value": "8 x 11.5 mm case (D x L)",
+      "source": "nichicon-ufw"
+    },
+    {
+      "key": "ripple",
+      "label_en": "Rated ripple current",
+      "label_ar": "تيار التمويج",
+      "value": "250 mA rms at 85 C, 120 Hz",
+      "source": "nichicon-ufw"
+    },
+    {
+      "key": "temp_range",
+      "label_en": "Category temperature range",
+      "label_ar": "نطاق الحرارة",
+      "value": "-40 to +85 C",
+      "source": "nichicon-ufw"
+    },
+    {
+      "key": "interface",
+      "label_en": "Interface",
+      "label_ar": "الواجهة",
+      "value": "None (two-terminal, polarised)",
+      "source": "nichicon-ufw"
+    }
+  ]
+}

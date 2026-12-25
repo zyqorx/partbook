@@ -1,0 +1,17 @@
+<%- include('../partials/head') %>
+<div class="wrap">
+  <div class="admin-head">
+    <div><div class="kicker"><%= t('admin.title') %></div><h1><%= t('admin.users') %></h1></div>
+    <a class="btn-ghost" href="<%= u('/admin') %>"><%= t('admin.parts') %></a>
+  </div>
+  <table class="spec-table" style="margin-block:20px 60px">
+    <thead><tr><th scope="col"><%= t('login.email') %></th><th scope="col"><%= t('admin.role') %></th><th scope="col"><%= t('admin.created_at') %></th></tr></thead>
+    <tbody>
+      <% users.forEach(function (usr) { %>
+        <tr><td><%= usr.email %></td><td><%= usr.role %></td><td class="mono"><%= usr.created_at %></td></tr>
+      <% }); %>
+    </tbody>
+  </table>
+  <p class="hint" style="padding-block-end:60px"><%= t('admin.owner_only') %></p>
+</div>
+<%- include('../partials/foot') %>

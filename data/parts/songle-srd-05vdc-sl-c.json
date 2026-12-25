@@ -1,0 +1,80 @@
+{
+  "slug": "songle-srd-05vdc-sl-c",
+  "category": "modules",
+  "manufacturer": "Songle",
+  "partNumber": "SRD-05VDC-SL-C",
+  "name": {
+    "en": "Songle SRD-05VDC-SL-C relay",
+    "ar": "مرحّل Songle SRD-05VDC-SL-C"
+  },
+  "summary": {
+    "en": "The 5 V sealed relay that sits on most cheap 1/2/4/8-channel relay boards: a 0.36 W coil switching one Form C contact rated 10 A at 125 VAC.",
+    "ar": "المرحّل المختوم ٥ فولت الموجود على معظم لوحات المرحّلات الرخيصة: ملف ٠٫٣٦ واط يبدّل تلامسًا واحدًا من نوع Form C بتصنيف ١٠ أمبير عند ١٢٥ فولت متردد."
+  },
+  "notes": {
+    "en": "This record covers the relay itself; the breakout board around it varies by seller, and so does whether the input is opto-isolated and whether it is active-low. Drive the coil with a transistor, never straight from a logic pin, and fit a flyback diode.",
+    "ar": "هذا السجل يخص المرحّل نفسه؛ لوحة الكسر حوله تختلف بين البائعين، وكذلك كون الدخل معزولًا ضوئيًا أو نشطًا بالمنخفض. حرّك الملف بترانزستور لا مباشرة من طرف منطقي، وضع دايود تفريغ."
+  },
+  "filters": {
+    "voltages": [
+      5
+    ],
+    "interfaces": [
+      "GPIO"
+    ]
+  },
+  "sources": [
+    {
+      "id": "songle-srd",
+      "title": "Songle SRD series relay datasheet",
+      "publisher": "Songle",
+      "url": "https://cdn.sparkfun.com/assets/a/c/8/f/0/SRD-05VDC-SL-C.pdf",
+      "kind": "datasheet",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "specs": [
+    {
+      "key": "supply_voltage",
+      "label_en": "Coil voltage",
+      "label_ar": "جهد الملف",
+      "value": "5 V DC",
+      "source": "songle-srd"
+    },
+    {
+      "key": "current_draw",
+      "label_en": "Coil current",
+      "label_ar": "تيار الملف",
+      "value": "71.4 mA (70 ohm coil, 0.36 W)",
+      "source": "songle-srd"
+    },
+    {
+      "key": "interface",
+      "label_en": "Interface",
+      "label_ar": "الواجهة",
+      "value": "Coil driven from a GPIO through a transistor",
+      "source": "songle-srd"
+    },
+    {
+      "key": "pin_count",
+      "label_en": "Pin count",
+      "label_ar": "عدد الأطراف",
+      "value": "5 pins (coil x2, COM, NO, NC)",
+      "source": "songle-srd"
+    },
+    {
+      "key": "dimensions",
+      "label_en": "Dimensions",
+      "label_ar": "الأبعاد",
+      "value": "19.1 x 15.3 mm housing (max), about 10 g",
+      "source": "songle-srd"
+    },
+    {
+      "key": "contacts",
+      "label_en": "Contact rating (Form C)",
+      "label_ar": "تصنيف التلامس",
+      "value": "7 A 28 VDC, 10 A 125 VAC, 7 A 240 VAC",
+      "source": "songle-srd"
+    }
+  ]
+}

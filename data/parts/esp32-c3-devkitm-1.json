@@ -1,0 +1,86 @@
+{
+  "slug": "esp32-c3-devkitm-1",
+  "category": "dev-boards",
+  "manufacturer": "Espressif",
+  "partNumber": "ESP32-C3-DevKitM-1",
+  "name": {
+    "en": "ESP32-C3-DevKitM-1",
+    "ar": "ESP32-C3-DevKitM-1"
+  },
+  "summary": {
+    "en": "A small RISC-V ESP32-C3 board with Wi-Fi and Bluetooth LE, a USB-to-UART bridge, a 5 V to 3.3 V LDO and 30 header pins.",
+    "ar": "لوحة صغيرة بمعالج ESP32-C3 من عائلة RISC-V مع واي فاي وبلوتوث LE وجسر USB إلى UART ومنظم ٥ إلى ٣٫٣ فولت و٣٠ طرفًا."
+  },
+  "notes": {
+    "en": "3.3 V logic only. The C3 is single-core and has no Bluetooth Classic, which is fine for sensors and web endpoints but rules out Classic-only accessories.",
+    "ar": "منطق ٣٫٣ فولت فقط. معالج C3 بنواة واحدة ولا يدعم Bluetooth Classic، وهذا مناسب للحساسات ونقاط الويب لكنه يستبعد الملحقات التي تعتمد على Classic فقط."
+  },
+  "filters": {
+    "voltages": [
+      3.3,
+      5
+    ],
+    "interfaces": [
+      "USB",
+      "UART",
+      "I2C",
+      "SPI"
+    ]
+  },
+  "sources": [
+    {
+      "id": "espressif-c3-devkitm",
+      "title": "ESP32-C3-DevKitM-1 user guide",
+      "publisher": "Espressif",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v5.2/esp32c3/hw-reference/esp32c3/user-guide-devkitm-1.html",
+      "kind": "vendor",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "specs": [
+    {
+      "key": "supply_voltage",
+      "label_en": "Supply voltage",
+      "label_ar": "جهد التغذية",
+      "value": "5 V via USB, regulated to 3.3 V on board",
+      "source": "espressif-c3-devkitm"
+    },
+    {
+      "key": "current_draw",
+      "label_en": "Current draw",
+      "label_ar": "التيار المسحوب",
+      "value": null,
+      "gap_en": "Not stated in Espressif's board guide.",
+      "gap_ar": "غير مذكور في دليل Espressif للوحة."
+    },
+    {
+      "key": "interface",
+      "label_en": "Interface",
+      "label_ar": "الواجهة",
+      "value": "USB-to-UART bridge, UART, I2C, SPI, Wi-Fi, Bluetooth LE",
+      "source": "espressif-c3-devkitm"
+    },
+    {
+      "key": "pin_count",
+      "label_en": "Pin count",
+      "label_ar": "عدد الأطراف",
+      "value": "30 (2 x 15-pin headers)",
+      "source": "espressif-c3-devkitm"
+    },
+    {
+      "key": "dimensions",
+      "label_en": "Dimensions",
+      "label_ar": "الأبعاد",
+      "value": null,
+      "gap_en": "Not stated in the board guide I used.",
+      "gap_ar": "غير مذكور في دليل اللوحة الذي استخدمته."
+    },
+    {
+      "key": "module",
+      "label_en": "Radio module",
+      "label_ar": "وحدة اللاسلكي",
+      "value": "ESP32-C3-MINI-1 or ESP32-C3-MINI-1U",
+      "source": "espressif-c3-devkitm"
+    }
+  ]
+}

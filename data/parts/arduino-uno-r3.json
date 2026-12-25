@@ -1,0 +1,99 @@
+{
+  "slug": "arduino-uno-r3",
+  "category": "dev-boards",
+  "manufacturer": "Arduino",
+  "partNumber": "A000066",
+  "name": {
+    "en": "Arduino Uno Rev3",
+    "ar": "أردوينو أونو Rev3"
+  },
+  "summary": {
+    "en": "The reference ATmega328P board: 14 digital pins, 6 analog inputs, USB-B programming through a separate ATmega16U2, and a barrel jack for 7-12 V input. The board most shields and tutorials assume.",
+    "ar": "اللوحة المرجعية بمعالج ATmega328P: ١٤ طرفًا رقميًا و٦ مداخل تناظرية، وبرمجة عبر USB-B بواسطة متحكم ATmega16U2 منفصل، ومقبس تغذية ٧–١٢ فولت. هي اللوحة التي تفترضها معظم الدروع والشروحات."
+  },
+  "notes": {
+    "en": "Pins 0 and 1 are the hardware UART, so unplug anything on them while uploading. The 5 V rail comes from USB or the on-board regulator and the board switches between them automatically. Clones often substitute a CH340 for the ATmega16U2, which needs a different driver.",
+    "ar": "الطرفان ٠ و١ هما منفذ UART العتادي، لذا افصل ما عليهما أثناء رفع الكود. يأتي خط ٥ فولت من USB أو من المنظم على اللوحة وتنتقل اللوحة بينهما تلقائيًا. كثير من النسخ المقلدة تستبدل ATmega16U2 بشريحة CH340 تحتاج تعريفًا مختلفًا."
+  },
+  "filters": {
+    "voltages": [
+      5
+    ],
+    "interfaces": [
+      "USB",
+      "UART",
+      "I2C",
+      "SPI"
+    ]
+  },
+  "sources": [
+    {
+      "id": "arduino-uno-specs",
+      "title": "UNO R3 tech specs (source file behind the documentation page)",
+      "publisher": "Arduino",
+      "url": "https://raw.githubusercontent.com/arduino/docs-content/main/content/hardware/uno/boards/uno-rev3/tech-specs.yml",
+      "kind": "vendor",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "arduino-uno-docs",
+      "title": "UNO R3 documentation",
+      "publisher": "Arduino",
+      "url": "https://docs.arduino.cc/hardware/uno-rev3/",
+      "kind": "vendor",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "specs": [
+    {
+      "key": "supply_voltage",
+      "label_en": "Supply voltage",
+      "label_ar": "جهد التغذية",
+      "value": "5 V I/O; 7-12 V nominal on VIN",
+      "source": "arduino-uno-specs"
+    },
+    {
+      "key": "current_draw",
+      "label_en": "Current draw",
+      "label_ar": "التيار المسحوب",
+      "value": null,
+      "gap_en": "Arduino publishes no board-level figure; the only current number is 20 mA per I/O pin.",
+      "gap_ar": "لا تنشر Arduino رقمًا للوحة ككل؛ الرقم الوحيد هو ٢٠ مللي أمبير لكل طرف."
+    },
+    {
+      "key": "interface",
+      "label_en": "Interface",
+      "label_ar": "الواجهة",
+      "value": "USB-B (ATmega16U2), UART, I2C, SPI",
+      "source": "arduino-uno-specs"
+    },
+    {
+      "key": "pin_count",
+      "label_en": "Pin count",
+      "label_ar": "عدد الأطراف",
+      "value": "14 digital I/O + 6 analog inputs + power header",
+      "source": "arduino-uno-specs"
+    },
+    {
+      "key": "dimensions",
+      "label_en": "Dimensions",
+      "label_ar": "الأبعاد",
+      "value": "68.6 x 53.4 mm, 25 g",
+      "source": "arduino-uno-specs"
+    },
+    {
+      "key": "mcu",
+      "label_en": "Microcontroller",
+      "label_ar": "المتحكم",
+      "value": "ATmega328P, 16 MHz; 32 KB flash, 2 KB SRAM, 1 KB EEPROM",
+      "source": "arduino-uno-specs"
+    },
+    {
+      "key": "io_current",
+      "label_en": "DC current per I/O pin",
+      "label_ar": "تيار الطرف الواحد",
+      "value": "20 mA",
+      "source": "arduino-uno-specs"
+    }
+  ]
+}

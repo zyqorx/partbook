@@ -1,0 +1,97 @@
+{
+  "slug": "dfrobot-dri0002-l298n",
+  "category": "modules",
+  "manufacturer": "DFRobot",
+  "partNumber": "DRI0002",
+  "name": {
+    "en": "DFRobot 2x2A motor controller (L298N)",
+    "ar": "وحدة تحكم محركات ٢×٢ أمبير (L298N) من DFRobot"
+  },
+  "summary": {
+    "en": "An L298N dual H-bridge on a heatsinked 47 x 53 mm board, rated 2 A per channel with a 4.8-46 V motor supply and screw terminals.",
+    "ar": "جسر H مزدوج L298N على لوحة ٤٧ × ٥٣ مم بمشتت حراري، بتصنيف ٢ أمبير للقناة وجهد محرك ٤٫٨–٤٦ فولت وأطراف لولبية."
+  },
+  "notes": {
+    "en": "The L298 is a bipolar Darlington bridge, so expect roughly 2 V of drop and real heat at 2 A; it is a workhorse, not an efficient driver. DFRobot's 6-12 V logic figure is the input to the on-board 5 V regulator, not the logic level.",
+    "ar": "شريحة L298 جسر دارلينجتون ثنائي القطب، لذا توقّع هبوطًا نحو ٢ فولت وحرارة حقيقية عند ٢ أمبير؛ هي شريحة عملية لكنها ليست فعالة. رقم DFRobot لتغذية المنطق ٦–١٢ فولت هو دخل منظم ٥ فولت على اللوحة لا مستوى الإشارة."
+  },
+  "filters": {
+    "voltages": [
+      5
+    ],
+    "interfaces": [
+      "GPIO",
+      "PWM"
+    ]
+  },
+  "sources": [
+    {
+      "id": "dfrobot-dri0002",
+      "title": "DFRobot DRI0002 MDV 2x2A DC motor controller wiki",
+      "publisher": "DFRobot",
+      "url": "https://wiki.dfrobot.com/dri0002/",
+      "kind": "vendor",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "st-l298",
+      "title": "ST L298 dual full-bridge driver datasheet",
+      "publisher": "STMicroelectronics",
+      "url": "https://www.st.com/resource/en/datasheet/cd00000240.pdf",
+      "kind": "datasheet",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "specs": [
+    {
+      "key": "supply_voltage",
+      "label_en": "Logic supply",
+      "label_ar": "تغذية المنطق",
+      "value": "6-12 V at the logic input (on-board regulator)",
+      "source": "dfrobot-dri0002"
+    },
+    {
+      "key": "motor_voltage",
+      "label_en": "Motor supply (Vs)",
+      "label_ar": "جهد المحرك",
+      "value": "4.8-46 V",
+      "source": "dfrobot-dri0002"
+    },
+    {
+      "key": "current_draw",
+      "label_en": "Current",
+      "label_ar": "التيار",
+      "value": "36 mA logic (Iss); 2 A per channel drive",
+      "source": "dfrobot-dri0002"
+    },
+    {
+      "key": "interface",
+      "label_en": "Interface",
+      "label_ar": "الواجهة",
+      "value": "GPIO direction + PWM (EN A/B, IN1-IN4)",
+      "source": "dfrobot-dri0002"
+    },
+    {
+      "key": "pin_count",
+      "label_en": "Pin count",
+      "label_ar": "عدد الأطراف",
+      "value": null,
+      "gap_en": "DFRobot lists terminals and headers but not a total pin count.",
+      "gap_ar": "تذكر DFRobot الأطراف والموصلات دون عدد إجمالي."
+    },
+    {
+      "key": "dimensions",
+      "label_en": "Dimensions",
+      "label_ar": "الأبعاد",
+      "value": "47 x 53 mm, about 29 g",
+      "source": "dfrobot-dri0002"
+    },
+    {
+      "key": "ic_rating",
+      "label_en": "L298 device rating",
+      "label_ar": "تصنيف الشريحة",
+      "value": "Up to 46 V, 4 A total DC",
+      "source": "st-l298"
+    }
+  ]
+}

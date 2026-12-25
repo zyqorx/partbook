@@ -1,0 +1,65 @@
+<%- include('partials/head') %>
+<div class="wrap">
+  <div class="page-head">
+    <div class="kicker"><%= t('nav.compare') %></div>
+    <h1><%= t('compare.title') %></h1>
+    <% if (parts.length < 2) { %>
+      <p class="lede"><%= t('compare.empty') %></p>
+    <% } else { %>
+      <p class="lede"><%= t('compare.limit') %></p>
+    <% } %>
+  </div>
+
+  <% if (parts.length < 2) { %>
+    <div class="empty">
+      <strong><%= t('compare.empty') %></strong>
+      <a class="btn" href="<%= u('/') %>"><%= t('compare.empty_cta') %></a>
+    </div>
+  <% } else { %>
+    <div class="cmp-wrap">
+      <table class="cmp-table">
+        <thead>
+          <tr>
+            <th scope="col"><span class="hint"><%= t('part.spec') %></span></th>
+            <% parts.forEach(function (p) { %>
+              <th scope="col">
+                <a class="cmp-part" href="<%= u('/parts/' + p.slug) %>"><%= locale === 'ar' && p.name_ar ? p.name_ar : p.name_en %></a>
+                <span class="cmp-pn"><%= p.part_number %></span>
+                <div style="margin-block-start:8px">
+                  <a class="btn-ghost btn-sm" href="<%= u('/compare?parts=' + slugs.filter(function (s) { return s !== p.slug; }).join(',')) %>"><%= t('compare.remove') %></a>
+                </div>
+              </th>
+            <% }); %>
+          </tr>
+        </thead>
+        <tbody>
+          <% rows.forEach(function (row) { %>
+            <% const vals = parts.map(function (p) { return (row.cells[p.slug] && row.cells[p.slug].value) || ''; });
+               const differs = new Set(vals.map(function (v) { return v.toLowerCase().trim(); })).size > 1; %>
+            <tr>
+              <th scope="row">
+                <%= locale === 'ar' && row.label_ar ? row.label_ar : row.label_en %>
+                <% if (differs) { %><span class="cmp-diff"><%= t('compare.differs') %></span><% } %>
+              </th>
+              <% parts.forEach(function (p) { %>
+                <% const cell = row.cells[p.slug]; %>
+                <td>
+                  <% if (cell && cell.value) { %>
+                    <bdi><%= cell.value %></bdi>
+                    <% const si = p.sources.findIndex(function (s) { return s.id === cell.source_id; }); %>
+                    <% if (si >= 0) { %><a class="src-ref" href="<%= u('/parts/' + p.slug) %>#src-<%= cell.source_id %>">[<%= si + 1 %>]</a><% } %>
+                  <% } else if (cell) { %>
+                    <span class="pill-warn"><%= t('part.not_verified') %></span>
+                  <% } else { %>
+                    <span class="hint">—</span>
+                  <% } %>
+                </td>
+              <% }); %>
+            </tr>
+          <% }); %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</div>
+<%- include('partials/foot') %>

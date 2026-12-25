@@ -1,0 +1,86 @@
+<%- include('partials/head') %>
+<div class="wrap">
+  <div class="page-head">
+    <div class="kicker"><%= t('catalog.title') %> · <span data-count-label><%= parts.length %></span></div>
+    <h1><%= t('catalog.title') %></h1>
+    <p class="lede"><%= t('site.tagline') %>. <%= t('footer.data_note') %></p>
+    <form class="searchbar" method="get" action="<%= u('/') %>" role="search" data-search-form data-locale="<%= locale %>" data-compare-label="<%= t('catalog.compare') %>" data-in-compare="<%= t('catalog.in_compare') %>" data-loading="<%= t('catalog.count_loading') %>" data-count-label="<%= locale === 'ar' ? 'قطعة' : 'parts' %>">
+      <% if (q.category) { %><input type="hidden" name="cat" value="<%= q.category %>"><% } %>
+      <% if (q.voltage) { %><input type="hidden" name="v" value="<%= q.voltage %>"><% } %>
+      <% if (q.iface) { %><input type="hidden" name="iface" value="<%= q.iface %>"><% } %>
+      <div class="search-field">
+        <input type="search" name="q" value="<%= q.q %>" placeholder="<%= t('catalog.search_placeholder') %>" aria-label="<%= t('catalog.search') %>" autocomplete="off" data-search-input>
+        <kbd>/</kbd>
+      </div>
+    </form>
+  </div>
+
+  <div class="catalog">
+    <aside class="filters" aria-label="<%= t('catalog.filters') %>">
+      <details class="filter-shell" open data-filter-shell>
+      <summary><%= t('catalog.filters') %></summary>
+      <h2><%= t('catalog.filters') %></h2>
+      <div class="filter-group">
+        <h3><%= t('catalog.category') %></h3>
+        <div class="filter-list">
+          <a href="<%= u('/' + queryWithout({cat: null})) %>" class="<%= !q.category ? 'is-active' : '' %>"><span><%= t('catalog.all') %></span><span class="count"><%= counts.reduce(function(a,c){return a+c.count;},0) %></span></a>
+          <% counts.forEach(function (c) { %>
+            <a href="<%= u('/' + queryWithout({cat: c.id})) %>" class="<%= q.category === c.id ? 'is-active' : '' %>"><span><%= c[locale] %></span><span class="count"><%= c.count %></span></a>
+          <% }); %>
+        </div>
+      </div>
+      <div class="filter-group">
+        <h3><%= t('catalog.voltage') %></h3>
+        <div class="filter-chips">
+          <a class="chip-btn <%= !q.voltage ? 'is-active' : '' %>" href="<%= u('/' + queryWithout({v: null})) %>"><%= t('catalog.all') %></a>
+          <% voltages.forEach(function (v) { %>
+            <a class="chip-btn <%= q.voltage === String(v) ? 'is-active' : '' %>" href="<%= u('/' + queryWithout({v: v})) %>"><%= v %> V</a>
+          <% }); %>
+        </div>
+      </div>
+      <div class="filter-group">
+        <h3><%= t('catalog.interface') %></h3>
+        <div class="filter-chips">
+          <a class="chip-btn <%= !q.iface ? 'is-active' : '' %>" href="<%= u('/' + queryWithout({iface: null})) %>"><%= t('catalog.all') %></a>
+          <% interfaces.forEach(function (i) { %>
+            <a class="chip-btn <%= q.iface === i ? 'is-active' : '' %>" href="<%= u('/' + queryWithout({iface: i})) %>"><%= i %></a>
+          <% }); %>
+        </div>
+      </div>
+      <div class="filter-group">
+        <a class="btn-ghost btn-sm" href="<%= u('/') %>"><%= t('catalog.clear') %></a>
+      </div>
+      </details>
+    </aside>
+
+    <section aria-live="polite">
+      <div class="results-head">
+        <span class="results-count" data-count><%= parts.length %> <span><%= locale === 'ar' ? 'قطعة' : 'parts' %></span></span>
+        <span class="hint" data-search-state></span>
+      </div>
+      <ul class="rows" data-rows>
+        <% parts.forEach(function (p) { %>
+          <li class="row" data-slug="<%= p.slug %>">
+            <a class="row-link" href="<%= u('/parts/' + p.slug) %>">
+              <span class="row-name"><%= locale === 'ar' && p.name_ar ? p.name_ar : p.name_en %></span><span class="row-pn"><bdi><%= p.part_number %></bdi></span>
+              <span class="row-sum"><%= locale === 'ar' && p.summary_ar ? p.summary_ar : p.summary_en %></span>
+            </a>
+            <div class="row-meta">
+              <span class="chip chip-cat"><%= catLabel(p.category) %></span>
+              <% (p.voltages || '').split(',').filter(Boolean).forEach(function (v) { %><span class="chip chip-volt"><%= String(Number(v)) %> V</span><% }); %>
+              <% (p.interfaces || '').split('|').filter(Boolean).forEach(function (i) { %><span class="chip"><%= i %></span><% }); %>
+            </div>
+            <div class="row-actions">
+              <button class="btn-ghost btn-sm" type="button" data-cmp="<%= p.slug %>" data-name="<%= locale === 'ar' && p.name_ar ? p.name_ar : p.name_en %>" data-out-label="<%= t('catalog.compare') %>" data-in-label="<%= t('catalog.in_compare') %>"><%= t('catalog.compare') %></button>
+            </div>
+          </li>
+        <% }); %>
+      </ul>
+      <div class="empty" data-empty hidden>
+        <strong><%= t('catalog.no_results') %></strong>
+        <a href="<%= u('/') %>"><%= t('catalog.clear') %></a>
+      </div>
+    </section>
+  </div>
+</div>
+<%- include('partials/foot') %>

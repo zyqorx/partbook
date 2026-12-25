@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="<%= locale %>" dir="<%= dir %>">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= title %> · <%= t('site.name') %></title>
+  <meta name="description" content="<%= t('site.tagline') %>">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/app.css">
+  <script src="/static/js/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main"><%= t('nav.catalog') %></a>
+<div class="topbar"></div>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="<%= u('/') %>"><span class="brand-mark" aria-hidden="true"></span><span class="brand-name"><%= t('site.name') %></span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="<%= u('/') %>" <%= currentPath === '/' ? 'aria-current="page"' : '' %>><%= t('nav.catalog') %></a>
+      <a href="<%= u('/compare') %>" <%= currentPath.startsWith('/compare') ? 'aria-current="page"' : '' %>><%= t('nav.compare') %></a>
+      <% if (user) { %><a href="<%= u('/admin') %>" <%= currentPath.startsWith('/admin') ? 'aria-current="page"' : '' %>><%= t('nav.admin') %></a><% } %>
+    </nav>
+    <div class="head-tools">
+      <a class="icon-btn" href="<%= altHref %>" hreflang="<%= altLocale %>" lang="<%= altLocale %>"><%= t('nav.lang') %></a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="<%= t('nav.theme') %>">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+      </button>
+      <% if (user) { %>
+        <form method="post" action="<%= u('/logout') %>">
+          <input type="hidden" name="_csrf" value="<%= csrf %>">
+          <button class="btn-ghost" type="submit"><%= t('nav.logout') %></button>
+        </form>
+      <% } else { %>
+        <a class="btn-ghost" href="<%= u('/login') %>"><%= t('nav.login') %></a>
+      <% } %>
+    </div>
+  </div>
+</header>
+<main id="main">

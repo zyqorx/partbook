@@ -1,0 +1,38 @@
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p><strong><%= t('site.name') %></strong> — <%= t('site.tagline') %>.</p>
+      <p><%= t('footer.data_note') %></p>
+    </div>
+    <div>
+      <h2><%= t('nav.catalog') %></h2>
+      <ul>
+        <% categories.forEach(function (c) { %>
+          <li><a href="<%= u('/?cat=' + c.id) %>"><%= c[locale] %></a></li>
+        <% }); %>
+      </ul>
+    </div>
+    <div>
+      <h2>Data</h2>
+      <div class="stat-strip" style="flex-direction:column;gap:6px">
+        <span><b><%= stats.parts %></b> parts</span>
+        <span><b><%= stats.specs %></b> specs, <b><%= stats.verified %></b> sourced</span>
+        <span><b><%= stats.gaps %></b> marked missing</span>
+        <span><b><%= stats.sources %></b> sources</span>
+      </div>
+      <p style="margin-block-start:12px"><%= t('footer.license') %></p>
+    </div>
+  </div>
+</footer>
+<div class="cmp-bar" data-cmp-bar>
+  <div class="wrap cmp-bar-inner">
+    <span class="names" data-cmp-names></span>
+    <a class="btn" data-cmp-go href="<%= u('/compare') %>"><%= t('nav.compare') %></a>
+    <button class="btn-ghost btn-sm" type="button" data-cmp-clear><%= t('catalog.clear') %></button>
+  </div>
+</div>
+<% if (typeof pageScript !== 'undefined' && pageScript) { %><script src="<%= pageScript %>" defer></script><% } %>
+<script src="/static/js/app.js" defer></script>
+</body>
+</html>

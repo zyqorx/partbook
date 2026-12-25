@@ -1,0 +1,79 @@
+{
+  "slug": "adafruit-bss138-level-shifter",
+  "category": "modules",
+  "manufacturer": "Adafruit",
+  "partNumber": "757",
+  "name": {
+    "en": "4-channel BSS138 logic level converter",
+    "ar": "محوّل مستويات منطق ٤ قنوات BSS138"
+  },
+  "summary": {
+    "en": "A four-channel bi-directional level shifter for crossing between 3.3 V and 5 V logic, built from BSS138 MOSFETs and safe on I2C.",
+    "ar": "محوّل مستويات ثنائي الاتجاه بأربع قنوات للانتقال بين منطق ٣٫٣ فولت و٥ فولت، مبني على ترانزستورات BSS138 وآمن على I2C."
+  },
+  "notes": {
+    "en": "It is a passive MOSFET shifter, so it does not source current and will not rescue a weak signal; keep wires short. Each channel needs the low side at 3.3 V and the high side at 5 V for the pair to work.",
+    "ar": "المحوّل سلبي بترانزستورات MOSFET، لذا لا يوفّر تيارًا ولن ينقذ إشارة ضعيفة؛ اجعل الأسلاك قصيرة. كل قناة تحتاج جانبًا منخفضًا ٣٫٣ فولت وجانبًا مرتفعًا ٥ فولت لتعمل."
+  },
+  "filters": {
+    "voltages": [
+      3.3,
+      5
+    ],
+    "interfaces": [
+      "I2C",
+      "SPI",
+      "UART",
+      "GPIO"
+    ]
+  },
+  "sources": [
+    {
+      "id": "adafruit-757",
+      "title": "Adafruit 4-channel I2C-safe bi-directional logic level converter product page",
+      "publisher": "Adafruit",
+      "url": "https://www.adafruit.com/product/757",
+      "kind": "vendor",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "specs": [
+    {
+      "key": "supply_voltage",
+      "label_en": "Voltage range",
+      "label_ar": "نطاق الجهد",
+      "value": "3.3 V low side, 5 V high side",
+      "source": "adafruit-757"
+    },
+    {
+      "key": "current_draw",
+      "label_en": "Current draw",
+      "label_ar": "التيار المسحوب",
+      "value": null,
+      "gap_en": "Passive design; the page gives no current figure.",
+      "gap_ar": "تصميم سلبي، والصفحة لا تذكر تيارًا."
+    },
+    {
+      "key": "interface",
+      "label_en": "Interface",
+      "label_ar": "الواجهة",
+      "value": "4 channels, bi-directional, I2C-safe",
+      "source": "adafruit-757"
+    },
+    {
+      "key": "pin_count",
+      "label_en": "Pin count",
+      "label_ar": "عدد الأطراف",
+      "value": "10 pins (4 low side, 4 high side, LV, GND)",
+      "source": "adafruit-757"
+    },
+    {
+      "key": "dimensions",
+      "label_en": "Dimensions",
+      "label_ar": "الأبعاد",
+      "value": null,
+      "gap_en": "Not stated on the product page.",
+      "gap_ar": "غير مذكور في صفحة المنتج."
+    }
+  ]
+}

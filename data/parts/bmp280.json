@@ -1,0 +1,81 @@
+{
+  "slug": "bmp280",
+  "category": "sensors",
+  "manufacturer": "Bosch Sensortec",
+  "partNumber": "BMP280",
+  "name": {
+    "en": "Bosch BMP280 pressure sensor",
+    "ar": "حساس الضغط BMP280 من Bosch"
+  },
+  "summary": {
+    "en": "A barometric pressure and temperature sensor in a 2.0 x 2.5 mm LGA, with I2C and SPI, 300-1100 hPa range and roughly 1 m of relative altitude resolution.",
+    "ar": "حساس ضغط جوي وحرارة في علبة LGA قياس ٢٫٠ × ٢٫٥ مم، بواجهتي I2C وSPI ونطاق ٣٠٠–١١٠٠ هيكتوباسكال ودقة ارتفاع نسبية نحو متر واحد."
+  },
+  "notes": {
+    "en": "It measures pressure, not humidity; the BME280 is the pin-compatible part that adds humidity. Supply and interface voltages are separate pins, so a 3.3 V sensor can sit on a 1.8 V bus. Drill a hole in your enclosure or the reading will lag.",
+    "ar": "يقيس الضغط لا الرطوبة؛ BME280 هو الجزء المتوافق الذي يضيف الرطوبة. تغذية الحساس وتغذية الواجهة طرفان منفصلان، فيمكن تشغيل الحساس على ٣٫٣ فولت وناقل ١٫٨ فولت. اثقب علبتك وإلا تأخرت القراءة."
+  },
+  "filters": {
+    "voltages": [
+      3.3
+    ],
+    "interfaces": [
+      "I2C",
+      "SPI"
+    ]
+  },
+  "sources": [
+    {
+      "id": "bosch-bmp280",
+      "title": "Bosch Sensortec BMP280 datasheet (BST-BMP280-DS001-26)",
+      "publisher": "Bosch Sensortec",
+      "url": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp280-ds001.pdf",
+      "kind": "datasheet",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "specs": [
+    {
+      "key": "supply_voltage",
+      "label_en": "Supply voltage",
+      "label_ar": "جهد التغذية",
+      "value": "VDD 1.71-3.6 V; VDDIO 1.2-3.6 V",
+      "source": "bosch-bmp280"
+    },
+    {
+      "key": "current_draw",
+      "label_en": "Current draw",
+      "label_ar": "التيار المسحوب",
+      "value": "2.7 uA at 1 Hz forced mode (2.8 uA typ, 4.2 uA max)",
+      "source": "bosch-bmp280"
+    },
+    {
+      "key": "interface",
+      "label_en": "Interface",
+      "label_ar": "الواجهة",
+      "value": "I2C and SPI (3- and 4-wire)",
+      "source": "bosch-bmp280"
+    },
+    {
+      "key": "pin_count",
+      "label_en": "Pin count",
+      "label_ar": "عدد الأطراف",
+      "value": "8-pin LGA",
+      "source": "bosch-bmp280"
+    },
+    {
+      "key": "dimensions",
+      "label_en": "Dimensions",
+      "label_ar": "الأبعاد",
+      "value": "2.0 x 2.5 x 0.95 mm",
+      "source": "bosch-bmp280"
+    },
+    {
+      "key": "pressure_range",
+      "label_en": "Pressure range",
+      "label_ar": "نطاق الضغط",
+      "value": "300-1100 hPa, +/-0.12 hPa relative accuracy",
+      "source": "bosch-bmp280"
+    }
+  ]
+}

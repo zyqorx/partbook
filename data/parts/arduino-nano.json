@@ -1,0 +1,99 @@
+{
+  "slug": "arduino-nano",
+  "category": "dev-boards",
+  "manufacturer": "Arduino",
+  "partNumber": "A000005",
+  "name": {
+    "en": "Arduino Nano",
+    "ar": "أردوينو نانو"
+  },
+  "summary": {
+    "en": "The Uno's ATmega328 on an 18 x 45 mm board with a Mini-B USB connector: same 5 V I/O and the same 14 digital pins, plus two extra analog inputs.",
+    "ar": "متحكم ATmega328 الخاص بالأونو على لوحة ١٨ × ٤٥ مم بموصل Mini-B USB: نفس أطراف ٥ فولت ونفس الأطراف الرقمية الأربعة عشر، مع مدخلين تناظريين إضافيين."
+  },
+  "notes": {
+    "en": "Breadboard-friendly, but the 0.1 in spacing runs along one row, so it straddles the centre channel. Feed it from Mini-B USB or 7-12 V on VIN; the regulator is small, so stay near the low end of VIN when drawing current.",
+    "ar": "مناسب للبريدبورد، لكن التباعد ٠٫١ بوصة على صف واحد فيُثبَّت عبر منتصف القناة. غذِّه من Mini-B USB أو ٧–١٢ فولت على VIN، والمنظم صغير فابقَ قرب الحد الأدنى لـ VIN عند سحب تيار."
+  },
+  "filters": {
+    "voltages": [
+      5
+    ],
+    "interfaces": [
+      "USB",
+      "UART",
+      "I2C",
+      "SPI"
+    ]
+  },
+  "sources": [
+    {
+      "id": "arduino-nano-specs",
+      "title": "Arduino Nano tech specs (source file behind the documentation page)",
+      "publisher": "Arduino",
+      "url": "https://raw.githubusercontent.com/arduino/docs-content/main/content/hardware/nano/boards/nano/tech-specs.yml",
+      "kind": "vendor",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "arduino-nano-docs",
+      "title": "Nano documentation",
+      "publisher": "Arduino",
+      "url": "https://docs.arduino.cc/hardware/nano",
+      "kind": "vendor",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "specs": [
+    {
+      "key": "supply_voltage",
+      "label_en": "Supply voltage",
+      "label_ar": "جهد التغذية",
+      "value": "5 V I/O; 7-12 V nominal on VIN",
+      "source": "arduino-nano-specs"
+    },
+    {
+      "key": "current_draw",
+      "label_en": "Current draw",
+      "label_ar": "التيار المسحوب",
+      "value": null,
+      "gap_en": "Not published for the board; Arduino gives only 20 mA per I/O pin.",
+      "gap_ar": "غير منشور للوحة؛ تذكر Arduino فقط ٢٠ مللي أمبير لكل طرف."
+    },
+    {
+      "key": "interface",
+      "label_en": "Interface",
+      "label_ar": "الواجهة",
+      "value": "Mini-B USB, UART, I2C, SPI",
+      "source": "arduino-nano-specs"
+    },
+    {
+      "key": "pin_count",
+      "label_en": "Pin count",
+      "label_ar": "عدد الأطراف",
+      "value": "14 digital I/O (6 PWM) + 8 analog inputs",
+      "source": "arduino-nano-specs"
+    },
+    {
+      "key": "dimensions",
+      "label_en": "Dimensions",
+      "label_ar": "الأبعاد",
+      "value": "45 x 18 mm, 7 g",
+      "source": "arduino-nano-specs"
+    },
+    {
+      "key": "mcu",
+      "label_en": "Microcontroller",
+      "label_ar": "المتحكم",
+      "value": "ATmega328, 16 MHz; 32 KB flash, 2 KB SRAM, 1 KB EEPROM",
+      "source": "arduino-nano-specs"
+    },
+    {
+      "key": "io_current",
+      "label_en": "DC current per I/O pin",
+      "label_ar": "تيار الطرف الواحد",
+      "value": "20 mA",
+      "source": "arduino-nano-specs"
+    }
+  ]
+}

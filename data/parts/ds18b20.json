@@ -1,0 +1,89 @@
+{
+  "slug": "ds18b20",
+  "category": "sensors",
+  "manufacturer": "Analog Devices (Maxim)",
+  "partNumber": "DS18B20",
+  "name": {
+    "en": "DS18B20 1-Wire thermometer",
+    "ar": "مقياس حرارة DS18B20 بناقل 1-Wire"
+  },
+  "summary": {
+    "en": "A digital thermometer in a TO-92 that talks over 1-Wire, so several can share one pin, each with its own 64-bit address. Reads -55 to +125 C at up to 12-bit resolution.",
+    "ar": "مقياس حرارة رقمي في علبة TO-92 يتحدث عبر ناقل 1-Wire، فيمكن مشاركة عدة حساسات على طرف واحد لكل منها عنوان ٦٤ بت. يقيس من ٥٥- إلى ١٢٥ درجة بدقة تصل إلى ١٢ بت."
+  },
+  "notes": {
+    "en": "Every bus needs one 4.7 k pull-up on DQ. It can run on parasite power from the data line, but a real 3.3 V or 5 V supply is more reliable during conversions. Waterproof probe versions are the same die in a stainless sleeve.",
+    "ar": "كل ناقل يحتاج مقاومة سحب ٤٫٧ كيلو أوم على DQ. يمكن تشغيله بطاقة طفيلية من خط البيانات، لكن تغذية حقيقية ٣٫٣ أو ٥ فولت أضمن أثناء التحويل. النسخ المقاومة للماء هي نفس الشريحة في غلاف ستانلس."
+  },
+  "filters": {
+    "voltages": [
+      3.3,
+      5
+    ],
+    "interfaces": [
+      "1-Wire"
+    ]
+  },
+  "sources": [
+    {
+      "id": "adi-ds18b20",
+      "title": "Analog Devices DS18B20 datasheet",
+      "publisher": "Analog Devices",
+      "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/DS18B20.pdf",
+      "kind": "datasheet",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "specs": [
+    {
+      "key": "supply_voltage",
+      "label_en": "Supply voltage",
+      "label_ar": "جهد التغذية",
+      "value": "3.0-5.5 V (parasite power also supported)",
+      "source": "adi-ds18b20"
+    },
+    {
+      "key": "current_draw",
+      "label_en": "Current draw",
+      "label_ar": "التيار المسحوب",
+      "value": "1 mA active (1.5 mA max), 750 nA standby",
+      "source": "adi-ds18b20"
+    },
+    {
+      "key": "interface",
+      "label_en": "Interface",
+      "label_ar": "الواجهة",
+      "value": "1-Wire (single data line plus ground)",
+      "source": "adi-ds18b20"
+    },
+    {
+      "key": "pin_count",
+      "label_en": "Pin count",
+      "label_ar": "عدد الأطراف",
+      "value": "3 (TO-92: GND, DQ, VDD); 8-pin SO and uSOP also made",
+      "source": "adi-ds18b20"
+    },
+    {
+      "key": "dimensions",
+      "label_en": "Dimensions",
+      "label_ar": "الأبعاد",
+      "value": null,
+      "gap_en": "The datasheet gives the package outline drawing but no millimetre dimensions in the text I extracted.",
+      "gap_ar": "تحتوي ورقة البيانات رسم العلبة دون أبعاد نصية استخرجتها."
+    },
+    {
+      "key": "temp_range",
+      "label_en": "Temperature range",
+      "label_ar": "نطاق الحرارة",
+      "value": "-55 to +125 C, +/-0.5 C from -10 to +85 C",
+      "source": "adi-ds18b20"
+    },
+    {
+      "key": "resolution",
+      "label_en": "Resolution",
+      "label_ar": "الدقة",
+      "value": "9-12 bit, 0.0625 C at 12 bit",
+      "source": "adi-ds18b20"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+<%- include('partials/head') %>
+<% const srcIndex = new Map(part.sources.map((s, i) => [s.id, i + 1]));
+   const name = locale === 'ar' && part.name_ar ? part.name_ar : part.name_en;
+   const summary = locale === 'ar' && part.summary_ar ? part.summary_ar : part.summary_en;
+   const notes = locale === 'ar' && part.notes_ar ? part.notes_ar : part.notes_en;
+   const verified = part.specs.filter(s => s.value).length; %>
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="<%= u('/') %>"><%= t('nav.catalog') %></a><span>/</span>
+    <a href="<%= u('/?cat=' + part.category) %>"><%= catLabel(part.category) %></a><span>/</span>
+    <span><%= name %></span>
+  </nav>
+
+  <header class="part-head">
+    <div class="part-title">
+      <h1><%= name %></h1>
+      <% if (part.part_number) { %><span class="part-pn"><bdi><%= part.part_number %></bdi></span><% } %>
+    </div>
+    <div class="part-sub">
+      <span class="chip chip-cat"><%= catLabel(part.category) %></span>
+      <% if (part.manufacturer) { %><span class="chip"><%= part.manufacturer %></span><% } %>
+      <% (part.voltages || '').split(',').filter(Boolean).forEach(function (v) { %><span class="chip chip-volt"><%= String(Number(v)) %> V</span><% }); %>
+      <% (part.interfaces || '').split('|').filter(Boolean).forEach(function (i) { %><span class="chip"><%= i %></span><% }); %>
+    </div>
+    <% if (summary) { %><p class="part-lede"><%= summary %></p><% } %>
+  </header>
+
+  <div class="part-body">
+    <section>
+      <div class="section-label"><%= t('part.specs') %></div>
+      <table class="spec-table">
+        <tbody>
+        <% part.specs.forEach(function (s) { %>
+          <tr>
+            <th scope="row"><%= locale === 'ar' && s.label_ar ? s.label_ar : s.label_en %></th>
+            <td>
+              <% if (s.value) { %>
+                <span class="spec-value"><bdi><%= s.value %></bdi></span>
+                <% if (s.source_id && srcIndex.has(s.source_id)) { %>
+                  <a class="src-ref" href="#src-<%= s.source_id %>" title="<%= s.source_title %>">[<%= srcIndex.get(s.source_id) %>]</a>
+                <% } %>
+              <% } else { %>
+                <span class="unverified">
+                  <span class="pill-warn"><%= t('part.not_verified') %></span>
+                  <span class="gap-note"><bdi><%= locale === 'ar' && s.gap_ar ? s.gap_ar : (s.gap_en || t('part.not_verified_help')) %></bdi></span>
+                </span>
+              <% } %>
+            </td>
+          </tr>
+        <% }); %>
+        </tbody>
+      </table>
+    </section>
+
+    <aside>
+      <% if (notes) { %>
+        <div class="aside-block notes">
+          <h2><%= t('part.notes') %></h2>
+          <p><%= notes %></p>
+        </div>
+      <% } %>
+      <div class="aside-block">
+        <h2><%= t('part.sources') %></h2>
+        <ol class="source-list">
+          <% part.sources.forEach(function (s) { %>
+            <li id="src-<%= s.id %>">
+              <span>
+                <a class="source-title" href="<%= s.url %>" rel="nofollow noopener" target="_blank"><%= s.title %></a>
+                <span class="source-meta"><%= s.publisher %> · <%= t('part.kind.' + s.kind) %> · <%= t('part.accessed') %> <%= s.accessed %></span>
+              </span>
+            </li>
+          <% }); %>
+        </ol>
+      </div>
+      <div class="aside-block">
+        <h2>Data</h2>
+        <div class="stat-strip" style="flex-direction:column;gap:6px">
+          <span><b><%= verified %></b> / <%= part.specs.length %> specs sourced</span>
+          <span><%= t('part.updated') %> <b><%= (part.updated_at || '').slice(0, 10) %></b></span>
+        </div>
+        <p style="margin-block:12px 0">
+          <button class="btn-ghost btn-sm" type="button" data-cmp="<%= part.slug %>" data-name="<%= name %>" data-out-label="<%= t('part.add_compare') %>" data-in-label="<%= t('part.remove_compare') %>"><%= t('part.add_compare') %></button>
+        </p>
+      </div>
+    </aside>
+  </div>
+</div>
+<%- include('partials/foot') %>
