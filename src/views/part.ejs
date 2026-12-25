@@ -52,6 +52,47 @@
       </table>
     </section>
 
+    <% const driverRows = part.drivers || [];
+       const osOrder = ['win11', 'win10', 'win8', 'win7'];
+       const compOrder = ['chipset', 'audio', 'lan', 'wifi', 'bluetooth', 'vga', 'sata', 'usb', 'other'];
+       const driverOs = osOrder.filter(function (o) { return driverRows.some(function (d) { return d.os === o; }); });
+       const driverComps = compOrder.filter(function (c) { return driverRows.some(function (d) { return d.component === c; }); });
+       const extraOs = Array.from(new Set(driverRows.map(function (d) { return d.os; }))).filter(function (o) { return osOrder.indexOf(o) === -1; });
+       driverOs.push.apply(driverOs, extraOs); %>
+    <% if (driverComps.length) { %>
+    <section class="drivers-block" id="drivers">
+      <div class="section-label"><%= t('part.drivers') %></div>
+      <p class="section-lede"><%= t('part.drivers_lede') %></p>
+      <div class="os-switch" role="tablist" aria-label="<%= t('part.drivers') %>">
+        <% driverOs.forEach(function (o, i) { %>
+          <button type="button" class="os-btn<%= i === 0 ? ' is-on' : '' %>" data-os="<%= o %>" role="tab" aria-selected="<%= i === 0 ? 'true' : 'false' %>"><%= t('drivers.os.' + o) %></button>
+        <% }); %>
+      </div>
+      <div class="driver-grid">
+        <% driverComps.forEach(function (c) { const rows = driverRows.filter(function (d) { return d.component === c; }); %>
+          <article class="driver-card">
+            <h3><%= t('drivers.component.' + c) %></h3>
+            <% driverOs.forEach(function (o, i) { const r = rows.find(function (d) { return d.os === o; }); %>
+              <div class="driver-slot<%= i === 0 ? '' : ' is-hidden' %>" data-os="<%= o %>">
+                <% if (r) { %>
+                  <div class="driver-name"><bdi><%= r.name %></bdi></div>
+                  <div class="driver-meta">
+                    <span><%= t('drivers.version') %> <bdi><%= r.version || '—' %></bdi></span>
+                    <% if (r.released) { %><span><%= t('drivers.released') %> <bdi><%= r.released %></bdi></span><% } %>
+                  </div>
+                  <% if (r.url) { %><a class="driver-link" href="<%= r.url %>" rel="noopener nofollow" target="_blank"><%= t('drivers.download') %> ↗</a>
+                  <% } else if (r.source_page) { %><a class="driver-link" href="<%= r.source_page %>" rel="noopener nofollow" target="_blank"><%= t('drivers.download') %> ↗</a><% } %>
+                <% } else { %>
+                  <span class="unverified"><span class="pill-warn"><%= t('part.not_verified') %></span> <span class="gap-note"><%= t('drivers.not_listed') %></span></span>
+                <% } %>
+              </div>
+            <% }); %>
+          </article>
+        <% }); %>
+      </div>
+    </section>
+    <% } %>
+
     <aside>
       <% if (notes) { %>
         <div class="aside-block notes">
