@@ -178,5 +178,71 @@
       "value": "https://static.gigabyte.com/StaticFile/Image/Global/31ccb6aac436d23323567d67446c95b0/ProductRemoveBg/36808",
       "source": "gigabyte-b650m-ds3h-product"
     }
+  ],
+  "drivers": [
+    {
+      "component": "chipset",
+      "os": "win10",
+      "name": "AMD Chipset Driver",
+      "version": "8.03.25.247",
+      "released": "2026-05-25",
+      "source": "gigabyte-b650m-ds3h-support"
+    },
+    {
+      "component": "chipset",
+      "os": "win11",
+      "name": "AMD Chipset Driver",
+      "version": "8.03.25.247",
+      "released": "2026-05-25",
+      "source": "gigabyte-b650m-ds3h-support"
+    },
+    {
+      "component": "audio",
+      "os": "win10",
+      "name": "Realtek HD Audio Driver",
+      "version": "6.0.9927.1",
+      "released": "2026-01-16",
+      "source": "gigabyte-b650m-ds3h-support"
+    },
+    {
+      "component": "audio",
+      "os": "win11",
+      "name": "Realtek HD Audio Driver",
+      "version": "6.0.9927.1",
+      "released": "2026-01-16",
+      "source": "gigabyte-b650m-ds3h-support"
+    },
+    {
+      "component": "lan",
+      "os": "win10",
+      "name": "Realtek LAN Driver",
+      "version": "10.079.50.1003",
+      "released": "2026-06-24",
+      "source": "gigabyte-b650m-ds3h-support"
+    },
+    {
+      "component": "lan",
+      "os": "win11",
+      "name": "Realtek LAN Driver",
+      "version": "11.29.50.0202",
+      "released": "2026-06-24",
+      "source": "gigabyte-b650m-ds3h-support"
+    },
+    {
+      "component": "sata",
+      "os": "win10",
+      "name": "RAIDXpert2 utility",
+      "version": "9.3.2.255",
+      "released": "2023-11-29",
+      "source": "gigabyte-b650m-ds3h-support"
+    },
+    {
+      "component": "sata",
+      "os": "win11",
+      "name": "AMD RAID Preinstall Driver",
+      "version": "9.3.2.255",
+      "released": "2024-08-30",
+      "source": "gigabyte-b650m-ds3h-support"
+    }
   ]
 }
