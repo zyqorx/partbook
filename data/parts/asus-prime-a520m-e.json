@@ -1,0 +1,175 @@
+{
+  "slug": "asus-prime-a520m-e",
+  "category": "motherboards",
+  "manufacturer": "ASUS",
+  "partNumber": "PRIME A520M-E",
+  "name": {
+    "en": "ASUS PRIME A520M-E",
+    "ar": "ASUS PRIME A520M-E"
+  },
+  "summary": {
+    "en": "A micro-ATX AM4 board on AMD A520 with two DDR4 slots up to 64 GB, one PCIe 3.0 x16 slot, one M.2 connector, four SATA ports, Realtek Gigabit LAN and three display outputs.",
+    "ar": "لوحة micro-ATX بمقبس AM4 على شريحة AMD A520، بمنفذَي DDR4 حتى 64 جيجابايت، ومنفذ PCIe 3.0 x16 واحد، ومنفذ M.2 واحد، وأربعة منافذ SATA، وشبكة جيجابت من Realtek، وثلاثة مخارج عرض."
+  },
+  "notes": {
+    "en": "A520 has no PCIe 4.0 at all, so the x16 slot and the M.2 slot run at PCIe 3.0 whatever the processor. The M.2 slot shares bandwidth with SATA6G_2.",
+    "ar": "شريحة A520 لا تدعم PCIe 4.0 إطلاقًا، لذا يعمل منفذ x16 ومنفذ M.2 بسرعة PCIe 3.0 مع أي معالج. ويتقاسم منفذ M.2 عرض النطاق مع SATA6G_2."
+  },
+  "filters": {
+    "voltages": [],
+    "interfaces": [
+      "PCIe",
+      "M.2",
+      "SATA",
+      "USB",
+      "LAN"
+    ]
+  },
+  "sources": [
+    {
+      "id": "asus-prime-a520m-e-spec",
+      "title": "PRIME A520M-E tech specs",
+      "publisher": "ASUS",
+      "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a520m-e/techspec/",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "asus-prime-a520m-e-support",
+      "title": "PRIME A520M-E driver and tools downloads",
+      "publisher": "ASUS",
+      "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a520m-e/helpdesk_download/",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "specs": [
+    {
+      "key": "socket",
+      "label_en": "Socket",
+      "label_ar": "المقبس",
+      "value": "AM4",
+      "source": "asus-prime-a520m-e-spec"
+    },
+    {
+      "key": "chipset",
+      "label_en": "Chipset",
+      "label_ar": "الشريحة",
+      "value": "AMD A520",
+      "source": "asus-prime-a520m-e-spec"
+    },
+    {
+      "key": "cpu_support",
+      "label_en": "Supported processors",
+      "label_ar": "المعالجات المدعومة",
+      "value": "AMD Ryzen 5000, 5000 G-Series, 4000 G-Series, 3000 and 3000 G-Series desktop",
+      "source": "asus-prime-a520m-e-spec"
+    },
+    {
+      "key": "memory",
+      "label_en": "Memory",
+      "label_ar": "الذاكرة",
+      "value": "2x DDR4 DIMM, dual channel, max 64 GB, 2133 MHz native up to 5100 MHz (OC), XMP, ECC support varies by CPU",
+      "source": "asus-prime-a520m-e-spec"
+    },
+    {
+      "key": "pcie",
+      "label_en": "PCIe slots",
+      "label_ar": "منافذ PCIe",
+      "value": "1x PCIe 3.0 x16, 2x PCIe 3.0 x1 (chipset)",
+      "source": "asus-prime-a520m-e-spec"
+    },
+    {
+      "key": "m2",
+      "label_en": "M.2 slots",
+      "label_ar": "منافذ M.2",
+      "value": "1x M.2 Key M, 2242/2260/2280, PCIe 3.0 x4 or SATA; shares bandwidth with SATA6G_2",
+      "source": "asus-prime-a520m-e-spec"
+    },
+    {
+      "key": "sata",
+      "label_en": "SATA",
+      "label_ar": "منافذ SATA",
+      "value": "4x SATA 6 Gb/s; RAID 0/1/10",
+      "source": "asus-prime-a520m-e-spec"
+    },
+    {
+      "key": "usb",
+      "label_en": "USB",
+      "label_ar": "منافذ USB",
+      "value": "Rear: 1x USB 3.2 Gen 2 Type-A, 4x USB 3.2 Gen 1 Type-A, 2x USB 2.0. Front: 2x USB 3.2 Gen 1, 4x USB 2.0",
+      "source": "asus-prime-a520m-e-spec"
+    },
+    {
+      "key": "lan",
+      "label_en": "Networking",
+      "label_ar": "الشبكة",
+      "value": "Realtek RTL8111H 1 GbE",
+      "source": "asus-prime-a520m-e-spec"
+    },
+    {
+      "key": "audio",
+      "label_en": "Audio",
+      "label_ar": "الصوت",
+      "value": "Realtek 7.1-channel HD audio codec, up to 24-bit/192 kHz",
+      "source": "asus-prime-a520m-e-spec"
+    },
+    {
+      "key": "video_out",
+      "label_en": "Display outputs",
+      "label_ar": "مخارج العرض",
+      "value": "1x D-Sub, 1x DVI-D, 1x HDMI 2.1 (4K 60 Hz)",
+      "source": "asus-prime-a520m-e-spec"
+    },
+    {
+      "key": "form_factor",
+      "label_en": "Form factor",
+      "label_ar": "حجم اللوحة",
+      "value": "Micro ATX, 22.6 x 22.1 cm",
+      "source": "asus-prime-a520m-e-spec"
+    },
+    {
+      "key": "os",
+      "label_en": "Operating system support",
+      "label_ar": "أنظمة التشغيل المدعومة",
+      "value": "Windows 11, Windows 10 64-bit",
+      "source": "asus-prime-a520m-e-spec"
+    },
+    {
+      "key": "board_photo",
+      "label_en": "Board photo",
+      "label_ar": "صورة اللوحة",
+      "value": "https://www.asus.com/media/global/gallery/0hdz0jfsm8pqz9wr_setting_fff_1_90_end_184.png",
+      "source": "asus-prime-a520m-e-spec"
+    },
+    {
+      "key": "driver_page",
+      "label_en": "Driver download page",
+      "label_ar": "صفحة تحميل التعريفات",
+      "value": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a520m-e/helpdesk_download/",
+      "source": "asus-prime-a520m-e-support"
+    },
+    {
+      "key": "driver_win11",
+      "label_en": "Latest driver, Windows 11",
+      "label_ar": "أحدث تعريف، ويندوز 11",
+      "value": "Chipset: AMD Chipset Driver 7.09.23.2230 (2025-12-31); LAN: Realtek RTL8111H LAN driver 1168.27.50.919 (2025-12-31); Audio: Realtek Audio Driver 6.0.9888.1 (2025-12-18); Graphics: AMD VGA driver 31.0.21924.61 (2026-04-28)",
+      "source": "asus-prime-a520m-e-support"
+    },
+    {
+      "key": "driver_win10",
+      "label_en": "Latest driver, Windows 10",
+      "label_ar": "أحدث تعريف، ويندوز 10",
+      "value": "Chipset: AMD Chipset Driver 7.09.23.2230 (2025-12-31); LAN: Realtek LAN driver 10.50.511.2021 (2021-10-25); Audio: Realtek Audio Driver 6.0.9381.1 (2022-11-10); Graphics: AMD VGA driver 31.0.21924.61 (2026-04-28)",
+      "source": "asus-prime-a520m-e-support"
+    },
+    {
+      "key": "box_photo",
+      "label_en": "Retail box photo",
+      "label_ar": "صورة علبة البيع",
+      "value": null,
+      "gap_en": "Checked the ASUS product page gallery as well as the specification and support pages: they show the board and feature artwork only, with no retail-box image.",
+      "gap_ar": "تم التحقق من معرض صور المنتج في موقع ASUS إضافة إلى صفحتَي المواصفات والدعم: تعرض اللوحة وصور المزايا فقط، دون صورة لعلبة البيع."
+    }
+  ]
+}
