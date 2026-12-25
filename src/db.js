@@ -81,7 +81,51 @@ CREATE TABLE IF NOT EXISTS part_sources (
   position INTEGER NOT NULL DEFAULT 0,
   PRIMARY KEY (part_id, source_id)
 );
+
+CREATE TABLE IF NOT EXISTS part_drivers (
+  id INTEGER PRIMARY KEY,
+  part_id INTEGER NOT NULL REFERENCES parts(id) ON DELETE CASCADE,
+  position INTEGER NOT NULL,
+  component TEXT NOT NULL,
+  os TEXT NOT NULL,
+  name TEXT NOT NULL,
+  version TEXT,
+  released TEXT,
+  url TEXT,
+  source_id TEXT REFERENCES sources(id) ON DELETE SET NULL
+);
+CREATE INDEX IF NOT EXISTS part_drivers_part ON part_drivers(part_id, position);
 `;
+
+/**
+ * Older databases were seeded before the drivers table existed. Fill only the
+ * driver rows, leaving everything else untouched.
+ */
+export function seedMissingDrivers(db, dir = 'data/parts') {
+  const have = db.prepare('SELECT count(*) AS n FROM part_drivers').get().n;
+  if (have > 0) return 0;
+  const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort();
+  const find = db.prepare('SELECT id FROM parts WHERE slug = ?');
+  const insertDriver = db.prepare(`INSERT INTO part_drivers (part_id, position, component, os, name, version, released, url, source_id)
+    VALUES (@part_id, @position, @component, @os, @name, @version, @released, @url, @source_id)`);
+  let n = 0;
+  const run = db.transaction(() => {
+    for (const f of files) {
+      const p = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+      const row = find.get(p.slug);
+      if (!row) continue;
+      (p.drivers || []).forEach((d, i) => {
+        insertDriver.run({
+          part_id: row.id, position: i, component: d.component, os: d.os, name: d.name,
+          version: d.version ?? null, released: d.released ?? null, url: d.url ?? null, source_id: d.source ?? null,
+        });
+        n++;
+      });
+    }
+    return n;
+  });
+  return run();
+}
 
 export function openDb(file = process.env.DATABASE_PATH || 'data/partbook.db') {
   fs.mkdirSync(path.dirname(file), { recursive: true });
@@ -98,7 +142,7 @@ export function countParts(db) {
 
 /** Load the curated dataset from data/parts/*.json. Safe to call on an empty database only. */
 export function seedFromFiles(db, dir = 'data/parts') {
-  if (countParts(db) > 0) return 0;
+  if (countParts(db) > 0) return seedMissingDrivers(db, dir);
   const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort();
   const insertPart = db.prepare(`INSERT INTO parts
     (slug, category, manufacturer, part_number, name_en, name_ar, summary_en, summary_ar, notes_en, notes_ar, updated_by)
@@ -109,6 +153,8 @@ export function seedFromFiles(db, dir = 'data/parts') {
     VALUES (@part_id, @position, @key, @label_en, @label_ar, @value, @source_id, @gap_en, @gap_ar)`);
   const insertVoltage = db.prepare('INSERT OR IGNORE INTO part_voltages (part_id, voltage) VALUES (?, ?)');
   const insertIface = db.prepare('INSERT OR IGNORE INTO part_interfaces (part_id, interface) VALUES (?, ?)');
+  const insertDriver = db.prepare(`INSERT INTO part_drivers (part_id, position, component, os, name, version, released, url, source_id)
+    VALUES (@part_id, @position, @component, @os, @name, @version, @released, @url, @source_id)`);
   const linkSource = db.prepare('INSERT OR IGNORE INTO part_sources (part_id, source_id, position) VALUES (?, ?, ?)');
 
   const run = db.transaction(() => {
@@ -134,6 +180,12 @@ export function seedFromFiles(db, dir = 'data/parts') {
       });
       for (const v of p.filters?.voltages || []) insertVoltage.run(partId, v);
       for (const it of p.filters?.interfaces || []) insertIface.run(partId, it);
+      (p.drivers || []).forEach((d, i) => {
+        insertDriver.run({
+          part_id: partId, position: i, component: d.component, os: d.os, name: d.name,
+          version: d.version ?? null, released: d.released ?? null, url: d.url ?? null, source_id: d.source ?? null,
+        });
+      });
     }
     return files.length;
   });
