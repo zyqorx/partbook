@@ -17,6 +17,8 @@
     <a class="brand" href="<%= u('/') %>"><span class="brand-mark" aria-hidden="true"></span><span class="brand-name"><%= t('site.name') %></span></a>
     <nav class="nav" aria-label="Main">
       <a href="<%= u('/') %>" <%= currentPath === '/' ? 'aria-current="page"' : '' %>><%= t('nav.catalog') %></a>
+      <a href="<%= u('/cpus') %>" <%= currentPath.startsWith('/cpus') ? 'aria-current="page"' : '' %>><%= t('nav.cpus') %></a>
+      <a href="<%= u('/drivers') %>" <%= currentPath.startsWith('/drivers') ? 'aria-current="page"' : '' %>><%= t('nav.drivers') %></a>
       <a href="<%= u('/compare') %>" <%= currentPath.startsWith('/compare') ? 'aria-current="page"' : '' %>><%= t('nav.compare') %></a>
       <% if (user) { %><a href="<%= u('/admin') %>" <%= currentPath.startsWith('/admin') ? 'aria-current="page"' : '' %>><%= t('nav.admin') %></a><% } %>
     </nav>
