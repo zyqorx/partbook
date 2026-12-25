@@ -1,0 +1,166 @@
+{
+  "slug": "asrock-h510m-hdv",
+  "category": "motherboards",
+  "manufacturer": "ASRock",
+  "partNumber": "H510M-HDV",
+  "name": {
+    "en": "ASRock H510M-HDV",
+    "ar": "ASRock H510M-HDV"
+  },
+  "summary": {
+    "en": "A micro-ATX LGA1200 board on Intel H510 with two DDR4 slots up to 64 GB, a PCIe 4.0 x16 slot, four SATA ports and no M.2 socket, Realtek Gigabit LAN and three display outputs.",
+    "ar": "لوحة micro-ATX بمقبس LGA1200 على شريحة Intel H510، بمنفذَي DDR4 حتى 64 جيجابايت، ومنفذ PCIe 4.0 x16، وأربعة منافذ SATA دون منفذ M.2، وشبكة جيجابت من Realtek، وثلاثة مخارج عرض."
+  },
+  "notes": {
+    "en": "There is no M.2 socket on this board, so storage is SATA only. PCIe 4.0 on the x16 slot needs an 11th Gen processor; 10th Gen chips run it at PCIe 3.0.",
+    "ar": "لا يوجد منفذ M.2 على هذه اللوحة، لذا التخزين عبر SATA فقط. ويتطلب PCIe 4.0 في منفذ x16 معالجًا من الجيل الحادي عشر؛ أما معالجات الجيل العاشر فتعمل بـ PCIe 3.0."
+  },
+  "filters": {
+    "voltages": [],
+    "interfaces": [
+      "PCIe",
+      "SATA",
+      "USB",
+      "LAN"
+    ]
+  },
+  "sources": [
+    {
+      "id": "asrock-h510m-hdv-spec",
+      "title": "H510M-HDV specifications",
+      "publisher": "ASRock",
+      "url": "https://www.asrock.com/mb/Intel/H510M-HDV/index.asp#Specification",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "asrock-h510m-hdv-support",
+      "title": "H510M-HDV support and downloads",
+      "publisher": "ASRock",
+      "url": "https://www.asrock.com/mb/Intel/H510M-HDV/index.asp#Download",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "specs": [
+    {
+      "key": "socket",
+      "label_en": "Socket",
+      "label_ar": "المقبس",
+      "value": "LGA1200",
+      "source": "asrock-h510m-hdv-spec"
+    },
+    {
+      "key": "chipset",
+      "label_en": "Chipset",
+      "label_ar": "الشريحة",
+      "value": "Intel H510",
+      "source": "asrock-h510m-hdv-spec"
+    },
+    {
+      "key": "cpu_support",
+      "label_en": "Supported processors",
+      "label_ar": "المعالجات المدعومة",
+      "value": "Intel Core 11th and 10th Gen",
+      "source": "asrock-h510m-hdv-spec"
+    },
+    {
+      "key": "memory",
+      "label_en": "Memory",
+      "label_ar": "الذاكرة",
+      "value": "2x DDR4 DIMM, dual channel, max 64 GB, 2133 MHz native up to 3200 MHz (OC), XMP 2.0, ECC UDIMM runs in non-ECC mode",
+      "source": "asrock-h510m-hdv-spec"
+    },
+    {
+      "key": "pcie",
+      "label_en": "PCIe slots",
+      "label_ar": "منافذ PCIe",
+      "value": "1x PCIe 4.0 x16 (11th Gen) or PCIe 3.0 x16 (10th Gen), 1x PCIe 3.0 x1",
+      "source": "asrock-h510m-hdv-spec"
+    },
+    {
+      "key": "sata",
+      "label_en": "SATA",
+      "label_ar": "منافذ SATA",
+      "value": "4x SATA3 6 Gb/s; Intel Rapid Storage Technology 18, NCQ, AHCI, Hot Plug",
+      "source": "asrock-h510m-hdv-spec"
+    },
+    {
+      "key": "usb",
+      "label_en": "USB",
+      "label_ar": "منافذ USB",
+      "value": "Rear: 2x USB 3.2 Gen1, 4x USB 2.0. Front: 2x USB 3.2 Gen1, 2x USB 2.0",
+      "source": "asrock-h510m-hdv-spec"
+    },
+    {
+      "key": "lan",
+      "label_en": "Networking",
+      "label_ar": "الشبكة",
+      "value": "Realtek RTL8111H 1 GbE",
+      "source": "asrock-h510m-hdv-spec"
+    },
+    {
+      "key": "audio",
+      "label_en": "Audio",
+      "label_ar": "الصوت",
+      "value": "Realtek ALC897 7.1-channel HD audio",
+      "source": "asrock-h510m-hdv-spec"
+    },
+    {
+      "key": "video_out",
+      "label_en": "Display outputs",
+      "label_ar": "مخارج العرض",
+      "value": "1x D-Sub, 1x DVI-D, 1x HDMI 2.0 (4K 60 Hz with 11th Gen, HDMI 1.4 with 10th Gen)",
+      "source": "asrock-h510m-hdv-spec"
+    },
+    {
+      "key": "form_factor",
+      "label_en": "Form factor",
+      "label_ar": "حجم اللوحة",
+      "value": "Micro ATX, 19.7 x 18.8 cm",
+      "source": "asrock-h510m-hdv-spec"
+    },
+    {
+      "key": "os",
+      "label_en": "Operating system support",
+      "label_ar": "أنظمة التشغيل المدعومة",
+      "value": "Windows 10 64-bit, Windows 11 64-bit",
+      "source": "asrock-h510m-hdv-spec"
+    },
+    {
+      "key": "board_photo",
+      "label_en": "Board photo",
+      "label_ar": "صورة اللوحة",
+      "value": "https://www.asrock.com/mb/photo/H510M-HDV(S2).png",
+      "source": "asrock-h510m-hdv-spec"
+    },
+    {
+      "key": "box_photo",
+      "label_en": "Retail box photo",
+      "label_ar": "صورة علبة البيع",
+      "value": "https://www.asrock.com/mb/photo/H510M-HDV(M1).png",
+      "source": "asrock-h510m-hdv-spec"
+    },
+    {
+      "key": "driver_page",
+      "label_en": "Driver download page",
+      "label_ar": "صفحة تحميل التعريفات",
+      "value": "https://www.asrock.com/mb/Intel/H510M-HDV/index.asp#Download",
+      "source": "asrock-h510m-hdv-support"
+    },
+    {
+      "key": "driver_win11",
+      "label_en": "Latest driver, Windows 11",
+      "label_ar": "أحدث تعريف، ويندوز 11",
+      "value": "Chipset: INF driver 10.1.18836.8283, Intel Management Engine 14.1.60.1790v4_Consumer; LAN: Realtek Lan driver 1168.1_1125.1.714.2021; Audio: Realtek high definition audio driver 6.0.9231.1; Graphics: VGA driver 30.0.100.9805_PV; SATA: Intel Rapid Storage Technology 18.6.1.1016.1_21H2",
+      "source": "asrock-h510m-hdv-support"
+    },
+    {
+      "key": "driver_win10",
+      "label_en": "Latest driver, Windows 10",
+      "label_ar": "أحدث تعريف، ويندوز 10",
+      "value": "Chipset: INF driver 10.1.18634.8254_Public, Intel Management Engine 15.0.21.1549_CONS_SW_DCH; LAN: Realtek Lan driver 10045_11202020; Audio: Realtek high definition audio driver 9075.1_UAD_WHQL_RTK; Graphics: VGA driver 27.20.100.9127; SATA: Intel Rapid Storage Technology 18.1.2.1034_0111",
+      "source": "asrock-h510m-hdv-support"
+    }
+  ]
+}
