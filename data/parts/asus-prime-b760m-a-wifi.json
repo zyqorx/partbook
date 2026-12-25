@@ -172,5 +172,119 @@
       "gap_en": "ASUS publishes no retail-box image for this board. Checked the product-page gallery, the specification and support pages, ASUS's own online store images for the SKU, and the ASUS press releases and pressroom photo albums; none of them carries packaging.",
       "gap_ar": "لا ينشر موقع ASUS صورة لعلبة البيع لهذه اللوحة. تم التحقق من معرض صور المنتج، وصفحتَي المواصفات والدعم، وصور متجر ASUS الرسمي لهذا الطراز، والبيانات الصحفية وألبومات صور الصحافة لدى ASUS؛ ولم يحتوِ أي منها على صورة للعلبة."
     }
+  ],
+  "drivers": [
+    {
+      "component": "chipset",
+      "os": "win10",
+      "name": "Intel Chipset driver",
+      "version": "10.1.19913.8607",
+      "released": "2024-09-24",
+      "source": "asus-prime-b760m-a-wifi-support"
+    },
+    {
+      "component": "chipset",
+      "os": "win11",
+      "name": "Intel Chipset Driver",
+      "version": "10.1.46.5",
+      "released": "2025-12-18",
+      "source": "asus-prime-b760m-a-wifi-support"
+    },
+    {
+      "component": "audio",
+      "os": "win10",
+      "name": "Realtek Audio Driver",
+      "version": "6.0.9381.1",
+      "released": "2023-03-10",
+      "source": "asus-prime-b760m-a-wifi-support"
+    },
+    {
+      "component": "audio",
+      "os": "win11",
+      "name": "Realtek Audio Driver",
+      "version": "6.0.9888.1",
+      "released": "2025-12-18",
+      "source": "asus-prime-b760m-a-wifi-support"
+    },
+    {
+      "component": "lan",
+      "os": "win10",
+      "name": "Realtek RTL8125 LAN driver",
+      "version": "1125.9.614.2022",
+      "released": "2023-05-15",
+      "source": "asus-prime-b760m-a-wifi-support"
+    },
+    {
+      "component": "lan",
+      "os": "win11",
+      "name": "RTL 8125 LAN driver",
+      "version": "1125.31.50.603",
+      "released": "2026-12-18",
+      "source": "asus-prime-b760m-a-wifi-support"
+    },
+    {
+      "component": "wifi",
+      "os": "win10",
+      "name": "Intel WiFi driver",
+      "version": "24.20.0.4",
+      "released": "2026-03-09",
+      "source": "asus-prime-b760m-a-wifi-support"
+    },
+    {
+      "component": "wifi",
+      "os": "win11",
+      "name": "Intel WiFi driver",
+      "version": "24.20.0.4",
+      "released": "2026-03-09",
+      "source": "asus-prime-b760m-a-wifi-support"
+    },
+    {
+      "component": "bluetooth",
+      "os": "win10",
+      "name": "Intel Bluetooth driver",
+      "version": "24.20.0.3",
+      "released": "2026-03-09",
+      "source": "asus-prime-b760m-a-wifi-support"
+    },
+    {
+      "component": "bluetooth",
+      "os": "win11",
+      "name": "Intel Bluetooth driver",
+      "version": "24.20.0.3",
+      "released": "2026-03-09",
+      "source": "asus-prime-b760m-a-wifi-support"
+    },
+    {
+      "component": "vga",
+      "os": "win10",
+      "name": "Intel Graphics Accelerator Driver",
+      "version": "32.0.101.6737",
+      "released": "2025-07-02",
+      "source": "asus-prime-b760m-a-wifi-support"
+    },
+    {
+      "component": "vga",
+      "os": "win11",
+      "name": "Intel Graphics Accelerator Driver",
+      "version": "32.0.101.7080",
+      "released": "2025-12-19",
+      "source": "asus-prime-b760m-a-wifi-support"
+    },
+    {
+      "component": "sata",
+      "os": "win10",
+      "name": "Intel Rapid Storage Technology Driver software",
+      "version": "20.1.0.1015",
+      "released": "2024-09-24",
+      "source": "asus-prime-b760m-a-wifi-support"
+    },
+    {
+      "component": "sata",
+      "os": "win11",
+      "name": "Intel Rapid Storage Technology Driver software",
+      "version": "20.2.6.1025",
+      "released": "2025-12-19",
+      "source": "asus-prime-b760m-a-wifi-support"
+    }
   ]
 }
