@@ -171,5 +171,63 @@
       "gap_en": "ASUS publishes no retail-box image for this board. Checked the product-page gallery, the specification and support pages, ASUS's own online store images for the SKU, and the ASUS press releases and pressroom photo albums; none of them carries packaging.",
       "gap_ar": "لا ينشر موقع ASUS صورة لعلبة البيع لهذه اللوحة. تم التحقق من معرض صور المنتج، وصفحتَي المواصفات والدعم، وصور متجر ASUS الرسمي لهذا الطراز، والبيانات الصحفية وألبومات صور الصحافة لدى ASUS؛ ولم يحتوِ أي منها على صورة للعلبة."
     }
+  ],
+  "drivers": [
+    {
+      "component": "chipset",
+      "os": "win10",
+      "name": "Intel Consumer ME driver",
+      "version": "2552.8.10.0",
+      "released": "2026-01-30",
+      "source": "asus-prime-h510m-e-support"
+    },
+    {
+      "component": "chipset",
+      "os": "win11",
+      "name": "Intel Chipset driver",
+      "version": "10.1.18838.8284",
+      "released": "2021-10-22",
+      "source": "asus-prime-h510m-e-support"
+    },
+    {
+      "component": "audio",
+      "os": "win11",
+      "name": "Realtek Audio Driver",
+      "version": "6.0.9222.1",
+      "released": "2021-10-26",
+      "source": "asus-prime-h510m-e-support"
+    },
+    {
+      "component": "lan",
+      "os": "win10",
+      "name": "Intel I219 LAN driver",
+      "version": "12.19.1.37",
+      "released": "2021-10-22",
+      "source": "asus-prime-h510m-e-support"
+    },
+    {
+      "component": "lan",
+      "os": "win11",
+      "name": "Intel I219 LAN driver",
+      "version": "12.19.1.37",
+      "released": "2021-10-22",
+      "source": "asus-prime-h510m-e-support"
+    },
+    {
+      "component": "vga",
+      "os": "win11",
+      "name": "Intel VGA driver",
+      "version": "30.0.100.9864",
+      "released": "2021-10-22",
+      "source": "asus-prime-h510m-e-support"
+    },
+    {
+      "component": "sata",
+      "os": "win11",
+      "name": "Intel Rapid Storage Technology Driver software",
+      "version": "18.6.1.1016",
+      "released": "2021-10-22",
+      "source": "asus-prime-h510m-e-support"
+    }
   ]
 }
