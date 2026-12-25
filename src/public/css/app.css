@@ -232,3 +232,18 @@ html[dir='rtl'] .spec-table th { padding: 11px 0 11px 16px; }
 .socket-families, .socket-boards { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
 .socket-families li, .socket-boards li { font-size: .9rem; }
 .apk-link { display:inline-block; margin-block-start:6px; font-size:.85rem; border:1px solid var(--line-2); border-radius:999px; padding:4px 12px; text-decoration:none; color:var(--ink-2); }
+
+/* Per-board driver section */
+.section-lede { color: var(--ink-2); font-size: .92rem; margin: 4px 0 12px; }
+.os-switch { display: inline-flex; gap: 6px; padding: 4px; background: var(--bg-2); border: 1px solid var(--line); border-radius: 999px; margin-bottom: 14px; flex-wrap: wrap; }
+.os-btn { appearance: none; border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: .9rem; padding: 6px 14px; border-radius: 999px; cursor: pointer; }
+.os-btn:hover { color: var(--ink); }
+.os-btn.is-on { background: var(--surface); color: var(--ink); box-shadow: var(--shadow); font-weight: 600; }
+.driver-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.driver-card { border: 1px solid var(--line); background: var(--surface); border-radius: var(--radius); padding: 14px 16px; }
+.driver-card h3 { font-size: .82rem; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); font-weight: 600; margin-bottom: 8px; }
+.driver-name { font-weight: 600; margin-bottom: 6px; }
+.driver-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .86rem; color: var(--ink-2); }
+.driver-link { display: inline-block; margin-top: 10px; font-size: .88rem; font-weight: 600; color: var(--accent); }
+.driver-link:hover { text-decoration: underline; }
+.is-hidden { display: none !important; }
