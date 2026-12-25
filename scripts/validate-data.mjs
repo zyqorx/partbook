@@ -9,8 +9,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const DIR = 'data/parts';
-const CATEGORIES = ['dev-boards', 'modules', 'sensors', 'displays', 'passives'];
-const INTERFACES = ['I2C', 'SPI', 'UART', 'USB', 'GPIO', 'PWM', '1-Wire', 'Analog'];
+const CATEGORIES = ['motherboards', 'dev-boards', 'modules', 'sensors', 'displays', 'passives'];
+const INTERFACES = ['I2C', 'SPI', 'UART', 'USB', 'GPIO', 'PWM', '1-Wire', 'Analog', 'PCIe', 'M.2', 'SATA', 'LAN', 'WiFi'];
 const KINDS = ['datasheet', 'vendor', 'distributor'];
 
 const errors = [];
