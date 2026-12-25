@@ -171,5 +171,87 @@
       "gap_en": "ASUS publishes no retail-box image for this board. Checked the product-page gallery, the specification and support pages, ASUS's own online store images for the SKU, and the ASUS press releases and pressroom photo albums; none of them carries packaging.",
       "gap_ar": "لا ينشر موقع ASUS صورة لعلبة البيع لهذه اللوحة. تم التحقق من معرض صور المنتج، وصفحتَي المواصفات والدعم، وصور متجر ASUS الرسمي لهذا الطراز، والبيانات الصحفية وألبومات صور الصحافة لدى ASUS؛ ولم يحتوِ أي منها على صورة للعلبة."
     }
+  ],
+  "drivers": [
+    {
+      "component": "chipset",
+      "os": "win10",
+      "name": "AMD Chipset driver",
+      "version": "7.09.23.2230",
+      "released": "2025-12-31",
+      "source": "asus-prime-b550m-a-support"
+    },
+    {
+      "component": "chipset",
+      "os": "win11",
+      "name": "AMD Chipset driver",
+      "version": "7.09.23.2230",
+      "released": "2025-12-31",
+      "source": "asus-prime-b550m-a-support"
+    },
+    {
+      "component": "audio",
+      "os": "win10",
+      "name": "Realtek Audio Driver",
+      "version": "6.0.9381.1",
+      "released": "2022-11-10",
+      "source": "asus-prime-b550m-a-support"
+    },
+    {
+      "component": "audio",
+      "os": "win11",
+      "name": "Realtek Audio Driver",
+      "version": "6.0.9888.1",
+      "released": "2025-12-18",
+      "source": "asus-prime-b550m-a-support"
+    },
+    {
+      "component": "lan",
+      "os": "win10",
+      "name": "Realtek RTL8111H LAN driver",
+      "version": "1168.9.614.2022",
+      "released": "2022-09-15",
+      "source": "asus-prime-b550m-a-support"
+    },
+    {
+      "component": "lan",
+      "os": "win11",
+      "name": "Realtek RTL8111H LAN driver",
+      "version": "1168.27.50.919",
+      "released": "2025-12-31",
+      "source": "asus-prime-b550m-a-support"
+    },
+    {
+      "component": "vga",
+      "os": "win10",
+      "name": "AMD VGA driver",
+      "version": "31.0.21924.61",
+      "released": "2026-04-28",
+      "source": "asus-prime-b550m-a-support"
+    },
+    {
+      "component": "vga",
+      "os": "win11",
+      "name": "AMD VGA driver",
+      "version": "31.0.21924.61",
+      "released": "2026-04-28",
+      "source": "asus-prime-b550m-a-support"
+    },
+    {
+      "component": "sata",
+      "os": "win10",
+      "name": "AMD RAID Driver",
+      "version": "9.3.0.296",
+      "released": "2023-07-06",
+      "source": "asus-prime-b550m-a-support"
+    },
+    {
+      "component": "sata",
+      "os": "win11",
+      "name": "AMD RAID Driver",
+      "version": "9.3.0.296",
+      "released": "2023-07-06",
+      "source": "asus-prime-b550m-a-support"
+    }
   ]
 }
