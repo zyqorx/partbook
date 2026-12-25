@@ -3,6 +3,7 @@
   <div class="wrap foot-grid">
     <div>
       <p><strong><%= t('site.name') %></strong> — <%= t('site.tagline') %>.</p>
+      <p><a class="apk-link" href="/static/downloads/qt3a.apk" download>Android app (.apk)</a></p>
       <p><%= t('footer.data_note') %></p>
     </div>
     <div>
@@ -16,7 +17,7 @@
     <div>
       <h2>Data</h2>
       <div class="stat-strip" style="flex-direction:column;gap:6px">
-        <span><b><%= stats.parts %></b> parts</span>
+        <span><b><%= stats.parts %></b> boards</span>
         <span><b><%= stats.specs %></b> specs, <b><%= stats.verified %></b> sourced</span>
         <span><b><%= stats.gaps %></b> marked missing</span>
         <span><b><%= stats.sources %></b> sources</span>
