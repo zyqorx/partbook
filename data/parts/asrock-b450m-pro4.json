@@ -1,0 +1,174 @@
+{
+  "slug": "asrock-b450m-pro4",
+  "category": "motherboards",
+  "manufacturer": "ASRock",
+  "partNumber": "B450M Pro4",
+  "name": {
+    "en": "ASRock B450M Pro4",
+    "ar": "ASRock B450M Pro4"
+  },
+  "summary": {
+    "en": "A micro-ATX AM4 board on AMD B450 with four DDR4 slots up to 128 GB, a PCIe 3.0 x16 slot, an Ultra M.2 socket plus a second M.2, four SATA ports, Realtek Gigabit LAN and three display outputs.",
+    "ar": "لوحة micro-ATX بمقبس AM4 على شريحة AMD B450، بأربعة منافذ DDR4 حتى 128 جيجابايت، ومنفذ PCIe 3.0 x16، ومنفذ Ultra M.2 وآخر M.2، وأربعة منافذ SATA، وشبكة جيجابت من Realtek، وثلاثة مخارج عرض."
+  },
+  "notes": {
+    "en": "The x16 slot runs at PCIe 3.0 x16 with Ryzen 2000 and newer, x8 with Picasso and Raven Ridge APUs and x4 with Athlon. The second M.2 socket is SATA only. Windows 11 is not officially supported on first-generation Summit Ridge chips.",
+    "ar": "يعمل منفذ x16 بسرعة PCIe 3.0 x16 مع Ryzen 2000 وأحدث، وبسرعة x8 مع معالجات Picasso وRaven Ridge، وبسرعة x4 مع Athlon. منفذ M.2 الثاني يدعم SATA فقط. ولا يدعم ويندوز 11 رسميًا معالجات Summit Ridge من الجيل الأول."
+  },
+  "filters": {
+    "voltages": [],
+    "interfaces": [
+      "PCIe",
+      "M.2",
+      "SATA",
+      "USB",
+      "LAN"
+    ]
+  },
+  "sources": [
+    {
+      "id": "asrock-b450m-pro4-spec",
+      "title": "B450M Pro4 specifications",
+      "publisher": "ASRock",
+      "url": "https://www.asrock.com/mb/AMD/B450M%20Pro4/index.asp#Specification",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "asrock-b450m-pro4-support",
+      "title": "B450M Pro4 support and downloads",
+      "publisher": "ASRock",
+      "url": "https://www.asrock.com/mb/AMD/B450M%20Pro4/index.asp#Download",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "specs": [
+    {
+      "key": "socket",
+      "label_en": "Socket",
+      "label_ar": "المقبس",
+      "value": "AM4",
+      "source": "asrock-b450m-pro4-spec"
+    },
+    {
+      "key": "chipset",
+      "label_en": "Chipset",
+      "label_ar": "الشريحة",
+      "value": "AMD B450",
+      "source": "asrock-b450m-pro4-spec"
+    },
+    {
+      "key": "cpu_support",
+      "label_en": "Supported processors",
+      "label_ar": "المعالجات المدعومة",
+      "value": "AMD Ryzen 2000, 3000, 4000 G-Series, 5000 and 5000 G-Series desktop",
+      "source": "asrock-b450m-pro4-spec"
+    },
+    {
+      "key": "memory",
+      "label_en": "Memory",
+      "label_ar": "الذاكرة",
+      "value": "4x DDR4 DIMM, dual channel, max 128 GB, 2133 MHz native up to 3200+ MHz (OC), XMP, ECC with PRO CPUs",
+      "source": "asrock-b450m-pro4-spec"
+    },
+    {
+      "key": "pcie",
+      "label_en": "PCIe slots",
+      "label_ar": "منافذ PCIe",
+      "value": "1x PCIe 3.0 x16 (x16 with Ryzen 2000+, x8 with Picasso/Raven Ridge, x4 with Athlon), 1x PCIe 2.0 x16 (x4 mode), 1x PCIe 2.0 x1; AMD Quad CrossFireX",
+      "source": "asrock-b450m-pro4-spec"
+    },
+    {
+      "key": "m2",
+      "label_en": "M.2 slots",
+      "label_ar": "منافذ M.2",
+      "value": "2x M.2 Key M: M2_1 Ultra M.2 PCIe 3.0 x4, 2242-2280; M2_2 SATA3, 2230-2280",
+      "source": "asrock-b450m-pro4-spec"
+    },
+    {
+      "key": "sata",
+      "label_en": "SATA",
+      "label_ar": "منافذ SATA",
+      "value": "4x SATA3 6 Gb/s; RAID 0/1/10",
+      "source": "asrock-b450m-pro4-spec"
+    },
+    {
+      "key": "usb",
+      "label_en": "USB",
+      "label_ar": "منافذ USB",
+      "value": "Rear: 1x USB 3.1 Gen2 Type-A, 1x USB 3.1 Gen2 Type-C, 4x USB 3.1 Gen1, 2x USB 2.0. Front: 2x USB 3.1 Gen1, 2x USB 2.0",
+      "source": "asrock-b450m-pro4-spec"
+    },
+    {
+      "key": "lan",
+      "label_en": "Networking",
+      "label_ar": "الشبكة",
+      "value": "Realtek RTL8111H 1 GbE",
+      "source": "asrock-b450m-pro4-spec"
+    },
+    {
+      "key": "audio",
+      "label_en": "Audio",
+      "label_ar": "الصوت",
+      "value": "Realtek ALC892 7.1-channel HD audio with ELNA capacitors",
+      "source": "asrock-b450m-pro4-spec"
+    },
+    {
+      "key": "video_out",
+      "label_en": "Display outputs",
+      "label_ar": "مخارج العرض",
+      "value": "1x D-Sub, 1x DVI-D, 1x HDMI",
+      "source": "asrock-b450m-pro4-spec"
+    },
+    {
+      "key": "form_factor",
+      "label_en": "Form factor",
+      "label_ar": "حجم اللوحة",
+      "value": "Micro ATX, 24.4 x 24.4 cm",
+      "source": "asrock-b450m-pro4-spec"
+    },
+    {
+      "key": "os",
+      "label_en": "Operating system support",
+      "label_ar": "أنظمة التشغيل المدعومة",
+      "value": "Windows 10 64-bit, Windows 11 64-bit (Summit Ridge not officially supported on Windows 11)",
+      "source": "asrock-b450m-pro4-spec"
+    },
+    {
+      "key": "board_photo",
+      "label_en": "Board photo",
+      "label_ar": "صورة اللوحة",
+      "value": "https://www.asrock.com/mb/photo/B450M%20Pro4(S2).png",
+      "source": "asrock-b450m-pro4-spec"
+    },
+    {
+      "key": "box_photo",
+      "label_en": "Retail box photo",
+      "label_ar": "صورة علبة البيع",
+      "value": "https://www.asrock.com/mb/photo/B450M%20Pro4(M1).png",
+      "source": "asrock-b450m-pro4-spec"
+    },
+    {
+      "key": "driver_page",
+      "label_en": "Driver download page",
+      "label_ar": "صفحة تحميل التعريفات",
+      "value": "https://www.asrock.com/mb/AMD/B450M%20Pro4/index.asp#Download",
+      "source": "asrock-b450m-pro4-support"
+    },
+    {
+      "key": "driver_win11",
+      "label_en": "Latest driver, Windows 11",
+      "label_ar": "أحدث تعريف، ويندوز 11",
+      "value": "Chipset: AMD chipset driver 7.09.23.2230; LAN: Realtek Lan driver 10050_07122021; Audio: Realtek high definition audio driver 6.0.9231.1; Graphics: AMD graphics driver 23.19.21.01-240819a; RAID: AMD RAIDXpert2 utility 9.3.0.167",
+      "source": "asrock-b450m-pro4-support"
+    },
+    {
+      "key": "driver_win10",
+      "label_en": "Latest driver, Windows 10",
+      "label_ar": "أحدث تعريف، ويندوز 10",
+      "value": "Chipset: AMD chipset driver 7.09.23.2230; LAN: Realtek Lan driver 10042_06222020; Audio: Realtek high definition audio driver 9038.1_UAD_WHQL_RTK; Graphics: AMD graphics driver 23.19.21.01-240819a; RAID: AMD RAIDXpert2 utility 9.3.0.167",
+      "source": "asrock-b450m-pro4-support"
+    }
+  ]
+}
