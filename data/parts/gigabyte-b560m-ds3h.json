@@ -33,6 +33,14 @@
       "url": "https://www.gigabyte.com/Motherboard/B560M-DS3H-rev-10/sp",
       "kind": "vendor",
       "accessed": "2026-12-25"
+    },
+    {
+      "id": "gigabyte-b560m-ds3h-product",
+      "title": "B560M-DS3H-rev-10 product page (product gallery)",
+      "publisher": "GIGABYTE",
+      "url": "https://www.gigabyte.com/Motherboard/B560M-DS3H-rev-10",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
     }
   ],
   "specs": [
@@ -124,8 +132,8 @@
       "key": "board_photo",
       "label_en": "Board photo",
       "label_ar": "صورة اللوحة",
-      "value": "https://static.gigabyte.com/StaticFile/Image/Global/da88a91931bfb0cba86d4b99d528d0f4/ProductRemoveBg/27181",
-      "source": "gigabyte-b560m-ds3h-spec"
+      "value": "https://static.gigabyte.com/StaticFile/Image/Global/279bcfa7b949260744bc2133c468c626/ProductRemoveBg/27431",
+      "source": "gigabyte-b560m-ds3h-product"
     },
     {
       "key": "driver_page",
@@ -152,9 +160,8 @@
       "key": "box_photo",
       "label_en": "Retail box photo",
       "label_ar": "صورة علبة البيع",
-      "value": null,
-      "gap_en": "GIGABYTE's specification page shows the board only, not the retail box.",
-      "gap_ar": "صفحة المواصفات على موقع GIGABYTE تعرض اللوحة فقط، وليس علبة البيع."
+      "value": "https://static.gigabyte.com/StaticFile/Image/Global/da88a91931bfb0cba86d4b99d528d0f4/ProductRemoveBg/27181",
+      "source": "gigabyte-b560m-ds3h-product"
     }
   ]
 }
