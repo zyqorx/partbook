@@ -33,6 +33,14 @@
       "url": "https://www.gigabyte.com/Motherboard/B550M-K-rev-10/sp",
       "kind": "vendor",
       "accessed": "2026-12-25"
+    },
+    {
+      "id": "gigabyte-b550m-k-product",
+      "title": "B550M-K-rev-10 product page (product gallery)",
+      "publisher": "GIGABYTE",
+      "url": "https://www.gigabyte.com/Motherboard/B550M-K-rev-10",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
     }
   ],
   "specs": [
@@ -117,8 +125,8 @@
       "key": "board_photo",
       "label_en": "Board photo",
       "label_ar": "صورة اللوحة",
-      "value": "https://static.gigabyte.com/StaticFile/Image/Global/8c7131f516867b7a545e3e62f9fbbd84/ProductRemoveBg/33786",
-      "source": "gigabyte-b550m-k-spec"
+      "value": "https://static.gigabyte.com/StaticFile/Image/Global/c5df94cf203af41a05c6a354bb7249a6/ProductRemoveBg/33787",
+      "source": "gigabyte-b550m-k-product"
     },
     {
       "key": "driver_page",
@@ -145,9 +153,8 @@
       "key": "box_photo",
       "label_en": "Retail box photo",
       "label_ar": "صورة علبة البيع",
-      "value": null,
-      "gap_en": "GIGABYTE's specification page shows the board only, not the retail box.",
-      "gap_ar": "صفحة المواصفات على موقع GIGABYTE تعرض اللوحة فقط، وليس علبة البيع."
+      "value": "https://static.gigabyte.com/StaticFile/Image/Global/8c7131f516867b7a545e3e62f9fbbd84/ProductRemoveBg/33786",
+      "source": "gigabyte-b550m-k-product"
     }
   ]
 }
