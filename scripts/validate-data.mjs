@@ -12,6 +12,8 @@ const DIR = 'data/parts';
 const CATEGORIES = ['motherboards', 'dev-boards', 'modules', 'sensors', 'displays', 'passives'];
 const INTERFACES = ['I2C', 'SPI', 'UART', 'USB', 'GPIO', 'PWM', '1-Wire', 'Analog', 'PCIe', 'M.2', 'SATA', 'LAN', 'WiFi'];
 const KINDS = ['datasheet', 'vendor', 'distributor'];
+const DRIVER_COMPONENTS = ['chipset', 'audio', 'lan', 'wifi', 'bluetooth', 'vga', 'sata', 'usb', 'other'];
+const DRIVER_OS = ['win11', 'win10', 'win8', 'win7'];
 
 const errors = [];
 const warnings = [];
@@ -72,6 +74,18 @@ for (const { file, data: p } of parts) {
   for (const i of p.filters?.interfaces || []) {
     if (!INTERFACES.includes(i)) errors.push(`${where}: interface filter "${i}" is not in the allowed list`);
   }
+  const seenDriver = new Set();
+  for (const d of p.drivers || []) {
+    if (!DRIVER_COMPONENTS.includes(d.component)) errors.push(`${where}: driver with unknown component "${d.component}"`);
+    if (!DRIVER_OS.includes(d.os)) errors.push(`${where}: driver with unknown OS "${d.os}"`);
+    if (!d.name) errors.push(`${where}: driver for ${d.component}/${d.os} needs a name`);
+    if (!d.version) errors.push(`${where}: driver for ${d.component}/${d.os} needs a version`);
+    if (d.url && !/^https:\/\//.test(d.url)) errors.push(`${where}: driver for ${d.component}/${d.os} needs an https url`);
+    if (!d.source || !ids.has(d.source)) errors.push(`${where}: driver for ${d.component}/${d.os} points at unknown source ${d.source}`);
+    const k = `${d.component}/${d.os}`;
+    if (seenDriver.has(k)) errors.push(`${where}: duplicate driver row for ${k}`);
+    seenDriver.add(k);
+  }
 }
 
 const stats = parts.reduce((acc, { data: p }) => {
@@ -81,10 +95,11 @@ const stats = parts.reduce((acc, { data: p }) => {
     if (s.value) acc.sourced++; else acc.gaps++;
   }
   acc.sources += (p.sources || []).length;
+  acc.drivers += (p.drivers || []).length;
   return acc;
-}, { parts: 0, specs: 0, sourced: 0, gaps: 0, sources: 0 });
+}, { parts: 0, specs: 0, sourced: 0, gaps: 0, sources: 0, drivers: 0 });
 
-console.log(`checked ${stats.parts} parts, ${stats.specs} specs (${stats.sourced} sourced, ${stats.gaps} marked missing), ${stats.sources} source records`);
+console.log(`checked ${stats.parts} parts, ${stats.specs} specs (${stats.sourced} sourced, ${stats.gaps} marked missing), ${stats.drivers} driver rows, ${stats.sources} source records`);
 for (const w of warnings) console.warn(`warning: ${w}`);
 if (errors.length) {
   for (const e of errors) console.error(`error: ${e}`);
