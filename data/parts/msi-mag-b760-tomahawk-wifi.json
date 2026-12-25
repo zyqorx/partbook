@@ -1,0 +1,171 @@
+{
+  "slug": "msi-mag-b760-tomahawk-wifi",
+  "category": "motherboards",
+  "manufacturer": "MSI",
+  "partNumber": "MAG B760 TOMAHAWK WIFI",
+  "name": {
+    "en": "MSI MAG B760 TOMAHAWK WIFI",
+    "ar": "MSI MAG B760 TOMAHAWK WIFI"
+  },
+  "summary": {
+    "en": "An ATX LGA1700 board on Intel B760 with DDR5 up to 7000+ MHz (OC), a PCIe 5.0 x16 slot, three M.2 slots, 2.5 GbE and Wi-Fi 6E.",
+    "ar": "لوحة ATX بمقبس LGA1700 على شريحة Intel B760، بذاكرة DDR5 حتى 7000+ ميجاهرتز (OC)، ومنفذ PCIe 5.0 x16، وثلاثة منافذ M.2، وشبكة 2.5 جيجابت وواي فاي 6E."
+  },
+  "notes": {
+    "en": "The third M.2 slot can also run in SATA mode. Video outputs need a processor with integrated graphics.",
+    "ar": "يمكن تشغيل منفذ M.2 الثالث في وضع SATA أيضًا. تتطلب مخارج العرض معالجًا ببطاقة رسومات مدمجة."
+  },
+  "filters": {
+    "voltages": [],
+    "interfaces": [
+      "PCIe",
+      "M.2",
+      "SATA",
+      "USB",
+      "LAN",
+      "WiFi"
+    ]
+  },
+  "sources": [
+    {
+      "id": "msi-b760-tomahawk-spec",
+      "title": "MAG B760 TOMAHAWK WIFI specifications",
+      "publisher": "MSI",
+      "url": "https://www.msi.com/Motherboard/MAG-B760-TOMAHAWK-WIFI/Specification",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "specs": [
+    {
+      "key": "socket",
+      "label_en": "Socket",
+      "label_ar": "المقبس",
+      "value": "LGA1700",
+      "source": "msi-b760-tomahawk-spec"
+    },
+    {
+      "key": "chipset",
+      "label_en": "Chipset",
+      "label_ar": "الشريحة",
+      "value": "Intel B760",
+      "source": "msi-b760-tomahawk-spec"
+    },
+    {
+      "key": "cpu_support",
+      "label_en": "Supported processors",
+      "label_ar": "المعالجات المدعومة",
+      "value": "Intel Core 14th / 13th / 12th Gen, Intel Pentium Gold and Celeron",
+      "source": "msi-b760-tomahawk-spec"
+    },
+    {
+      "key": "memory",
+      "label_en": "Memory",
+      "label_ar": "الذاكرة",
+      "value": "4x DDR5 DIMM, dual channel, max 256 GB, 5600 MHz JEDEC, up to 7000+ MHz (OC), Intel XMP",
+      "source": "msi-b760-tomahawk-spec"
+    },
+    {
+      "key": "pcie",
+      "label_en": "PCIe slots",
+      "label_ar": "منافذ PCIe",
+      "value": "1x PCIe 5.0 x16 (CPU), 1x PCIe 3.0 x4 (chipset), 1x PCIe 4.0 x1 (chipset)",
+      "source": "msi-b760-tomahawk-spec"
+    },
+    {
+      "key": "m2",
+      "label_en": "M.2 slots",
+      "label_ar": "منافذ M.2",
+      "value": "3x M.2, all PCIe 4.0 x4; the third also supports SATA mode",
+      "source": "msi-b760-tomahawk-spec"
+    },
+    {
+      "key": "sata",
+      "label_en": "SATA",
+      "label_ar": "منافذ SATA",
+      "value": "4x SATA 6 Gb/s; RAID 0, 1, 5, 10",
+      "source": "msi-b760-tomahawk-spec"
+    },
+    {
+      "key": "usb",
+      "label_en": "USB",
+      "label_ar": "منافذ USB",
+      "value": "1x USB 20Gbps Type-C (rear), 4x USB 10Gbps Type-A (rear), 1x USB 10Gbps Type-C (front), 2x USB 5Gbps Type-A (front), 4x USB 2.0 (rear), 4x USB 2.0 (front)",
+      "source": "msi-b760-tomahawk-spec"
+    },
+    {
+      "key": "lan",
+      "label_en": "Networking",
+      "label_ar": "الشبكة",
+      "value": "Realtek 2.5 GbE; Intel Wi-Fi 6E; Bluetooth 5.3",
+      "source": "msi-b760-tomahawk-spec"
+    },
+    {
+      "key": "audio",
+      "label_en": "Audio",
+      "label_ar": "الصوت",
+      "value": "Realtek ALC897, 7.1 channel, S/PDIF out",
+      "source": "msi-b760-tomahawk-spec"
+    },
+    {
+      "key": "video_out",
+      "label_en": "Display outputs",
+      "label_ar": "مخارج العرض",
+      "value": "1x HDMI 2.1 (4K 60 Hz), 1x DisplayPort",
+      "source": "msi-b760-tomahawk-spec"
+    },
+    {
+      "key": "form_factor",
+      "label_en": "Form factor",
+      "label_ar": "حجم اللوحة",
+      "value": "ATX, 243.84 x 304.8 mm",
+      "source": "msi-b760-tomahawk-spec"
+    },
+    {
+      "key": "os",
+      "label_en": "Operating system support",
+      "label_ar": "أنظمة التشغيل المدعومة",
+      "value": "Windows 11 64-bit, Windows 10 64-bit",
+      "source": "msi-b760-tomahawk-spec"
+    },
+    {
+      "key": "board_photo",
+      "label_en": "Board photo",
+      "label_ar": "صورة اللوحة",
+      "value": "https://storage-asset.msi.com/global/picture/product/product_1672736676dea7397b0c279e18d4b9ff67bba7f4ec.webp",
+      "source": "msi-b760-tomahawk-spec"
+    },
+    {
+      "key": "driver_page",
+      "label_en": "Driver download page",
+      "label_ar": "صفحة تحميل التعريفات",
+      "value": null,
+      "gap_en": "Not read yet: MSI's support page for this board has not been opened, so no link is given.",
+      "gap_ar": "لم يُقرأ بعد: لم تُفتح صفحة الدعم لهذه اللوحة على موقع MSI، لذلك لا يوجد رابط."
+    },
+    {
+      "key": "driver_win11",
+      "label_en": "Latest driver, Windows 11",
+      "label_ar": "أحدث تعريف، ويندوز 11",
+      "value": null,
+      "gap_en": "Not read yet from MSI's download table.",
+      "gap_ar": "لم يُقرأ بعد من جدول التنزيل على موقع MSI."
+    },
+    {
+      "key": "driver_win10",
+      "label_en": "Latest driver, Windows 10",
+      "label_ar": "أحدث تعريف، ويندوز 10",
+      "value": null,
+      "gap_en": "Not read yet from MSI's download table.",
+      "gap_ar": "لم يُقرأ بعد من جدول التنزيل على موقع MSI."
+    },
+    {
+      "key": "box_photo",
+      "label_en": "Retail box photo",
+      "label_ar": "صورة علبة البيع",
+      "value": null,
+      "gap_en": "MSI's specifications page carries no photograph of the retail box.",
+      "gap_ar": "صفحة المواصفات على موقع MSI لا تتضمن صورة لعلبة البيع."
+    }
+  ]
+}

@@ -33,6 +33,14 @@
       "url": "https://www.asrock.com/mb/AMD/B650M%20Pro%20RS/index.asp#Specification",
       "kind": "vendor",
       "accessed": "2026-12-25"
+    },
+    {
+      "id": "asrock-b650m-pro-rs-downloads",
+      "title": "B650M Pro RS driver downloads",
+      "publisher": "ASRock",
+      "url": "https://www.asrock.com/mb/AMD/B650M%20Pro%20RS/index.asp#Download",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
     }
   ],
   "specs": [
@@ -75,9 +83,8 @@
       "key": "memory_slots",
       "label_en": "Memory slots and maximum capacity",
       "label_ar": "عدد منافذ الذاكرة والسعة القصوى",
-      "value": null,
-      "gap_en": "The specification table was not read in full, so slot count and maximum capacity are not claimed.",
-      "gap_ar": "لم يُقرأ جدول المواصفات بالكامل، لذلك لا يُذكر عدد المنافذ ولا السعة القصوى."
+      "value": "4x DDR5 DIMM, dual channel, up to 7200+ MHz (OC)",
+      "source": "asrock-b650m-pro-rs-spec"
     },
     {
       "key": "pcie",
@@ -125,32 +132,43 @@
       "key": "board_photo",
       "label_en": "Board photo",
       "label_ar": "صورة اللوحة",
-      "value": "https://www.asrock.com/mb/photo/B650M%20Pro%20RS(M1).png",
+      "value": "https://www.asrock.com/mb/photo/B650M%20Pro%20RS(S2).png",
       "source": "asrock-b650m-pro-rs-spec"
     },
     {
       "key": "driver_page",
       "label_en": "Driver download page",
       "label_ar": "صفحة تحميل التعريفات",
-      "value": null,
-      "gap_en": "Not confirmed yet: the support/download URL for this board has not been verified.",
-      "gap_ar": "غير مؤكد بعد: رابط صفحة الدعم والتنزيل لهذه اللوحة لم يتم التحقق منه."
+      "value": "https://www.asrock.com/mb/AMD/B650M%20Pro%20RS/index.asp#Download",
+      "source": "asrock-b650m-pro-rs-downloads"
     },
     {
       "key": "driver_win11",
       "label_en": "Latest driver, Windows 11",
       "label_ar": "أحدث تعريف، ويندوز 11",
-      "value": null,
-      "gap_en": "ASRock's download table is generated per OS and was not read, so no version is claimed.",
-      "gap_ar": "جدول التنزيل على موقع ASRock يُنشأ حسب نظام التشغيل ولم تتم قراءته، لذلك لا يُذكر أي إصدار."
+      "value": "AMD chipset driver 8.09.10.2141 (2026-11-04); Realtek Lan driver 10.080.0525.2026 (2026-10-13); Realtek high definition audio driver 10007.1_UAD_WHQL (2026-10-13); AMD graphics driver 25.10.44 (2026-11-04); Intel Wireless Lan driver 22.250.0.4G (2026-10-13); Intel Bluetooth driver 22.250.0.2G (2026-10-13); AMD AI NPU driver 10.1109.0008.128 (2024-04-19); RAID Preinstall driver 9.3.3.245 (2026-01-07)",
+      "source": "asrock-b650m-pro-rs-downloads"
     },
     {
       "key": "box_photo",
       "label_en": "Retail box photo",
       "label_ar": "صورة علبة البيع",
-      "value": null,
-      "gap_en": "The ASRock product page shows the board only, not the retail box.",
-      "gap_ar": "صفحة المنتج على موقع ASRock تعرض اللوحة فقط، وليس علبة البيع."
+      "value": "https://www.asrock.com/mb/photo/B650M%20Pro%20RS(M1).png",
+      "source": "asrock-b650m-pro-rs-spec"
+    },
+    {
+      "key": "audio",
+      "label_en": "Audio",
+      "label_ar": "الصوت",
+      "value": "Realtek ALC897, 7.1 channel HD audio codec, Nahimic Audio",
+      "source": "asrock-b650m-pro-rs-spec"
+    },
+    {
+      "key": "video_out",
+      "label_en": "Display outputs",
+      "label_ar": "مخارج العرض",
+      "value": "HDMI, DisplayPort",
+      "source": "asrock-b650m-pro-rs-spec"
     }
   ]
 }

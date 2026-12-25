@@ -1,0 +1,162 @@
+{
+  "slug": "asrock-b550m-pro4",
+  "category": "motherboards",
+  "manufacturer": "ASRock",
+  "partNumber": "B550M Pro4",
+  "name": {
+    "en": "ASRock B550M Pro4",
+    "ar": "ASRock B550M Pro4"
+  },
+  "summary": {
+    "en": "A micro-ATX AM4 board on AMD B550 with four DDR4 slots up to 128 GB, a PCIe 4.0 x16 slot, two M.2 slots, six SATA ports and Gigabit LAN.",
+    "ar": "لوحة micro-ATX بمقبس AM4 على شريحة AMD B550، بأربعة منافذ DDR4 حتى 128 جيجابايت، ومنفذ PCIe 4.0 x16، ومنفذَي M.2، وستة منافذ SATA، وشبكة جيجابت."
+  },
+  "notes": {
+    "en": "PCIe 4.0 needs a Ryzen 3000 or 5000 series processor; older APUs run it at PCIe 3.0.",
+    "ar": "يتطلب PCIe 4.0 معالجًا من سلسلة Ryzen 3000 أو 5000؛ أما معالجات APU الأقدم فتعمل بسرعة PCIe 3.0."
+  },
+  "filters": {
+    "voltages": [],
+    "interfaces": [
+      "PCIe",
+      "M.2",
+      "SATA",
+      "USB",
+      "LAN"
+    ]
+  },
+  "sources": [
+    {
+      "id": "asrock-b550m-pro4-spec",
+      "title": "B550M Pro4 specification",
+      "publisher": "ASRock",
+      "url": "https://www.asrock.com/mb/AMD/B550M%20Pro4/index.asp#Specification",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "specs": [
+    {
+      "key": "socket",
+      "label_en": "Socket",
+      "label_ar": "المقبس",
+      "value": "AM4",
+      "source": "asrock-b550m-pro4-spec"
+    },
+    {
+      "key": "chipset",
+      "label_en": "Chipset",
+      "label_ar": "الشريحة",
+      "value": "AMD B550",
+      "source": "asrock-b550m-pro4-spec"
+    },
+    {
+      "key": "cpu_support",
+      "label_en": "Supported processors",
+      "label_ar": "المعالجات المدعومة",
+      "value": "AMD Ryzen 3000, 3000 G-Series, 4000 G-Series, 5000 and 5000 G-Series desktop",
+      "source": "asrock-b550m-pro4-spec"
+    },
+    {
+      "key": "memory",
+      "label_en": "Memory",
+      "label_ar": "الذاكرة",
+      "value": "4x DDR4 DIMM, dual channel, max 128 GB, up to 4733+ MHz (OC) with Ryzen APUs, XMP support",
+      "source": "asrock-b550m-pro4-spec"
+    },
+    {
+      "key": "pcie",
+      "label_en": "PCIe slots",
+      "label_ar": "منافذ PCIe",
+      "value": "1x PCIe 4.0 x16, 1x PCIe 3.0 x16, 1x PCIe 3.0 x1, 1x M.2 Key E (Wi-Fi)",
+      "source": "asrock-b550m-pro4-spec"
+    },
+    {
+      "key": "m2",
+      "label_en": "M.2 slots",
+      "label_ar": "منافذ M.2",
+      "value": "1x Hyper M.2 PCIe Gen4 x4, 1x M.2 PCIe Gen3 x2 or SATA3",
+      "source": "asrock-b550m-pro4-spec"
+    },
+    {
+      "key": "sata",
+      "label_en": "SATA",
+      "label_ar": "منافذ SATA",
+      "value": "6x SATA3",
+      "source": "asrock-b550m-pro4-spec"
+    },
+    {
+      "key": "usb",
+      "label_en": "USB",
+      "label_ar": "منافذ USB",
+      "value": "2x USB 3.2 Gen2 (rear Type-A and Type-C), 8x USB 3.2 Gen1 (4 front, 4 rear)",
+      "source": "asrock-b550m-pro4-spec"
+    },
+    {
+      "key": "lan",
+      "label_en": "Networking",
+      "label_ar": "الشبكة",
+      "value": "Realtek Gigabit LAN; Wi-Fi via M.2 Key E slot",
+      "source": "asrock-b550m-pro4-spec"
+    },
+    {
+      "key": "audio",
+      "label_en": "Audio",
+      "label_ar": "الصوت",
+      "value": "7.1 channel HD audio, Realtek ALC1220/ALC1200 codec, Nahimic Audio",
+      "source": "asrock-b550m-pro4-spec"
+    },
+    {
+      "key": "video_out",
+      "label_en": "Display outputs",
+      "label_ar": "مخارج العرض",
+      "value": "D-Sub, HDMI 2.1, DisplayPort 1.4 (with Ryzen APU)",
+      "source": "asrock-b550m-pro4-spec"
+    },
+    {
+      "key": "form_factor",
+      "label_en": "Form factor",
+      "label_ar": "حجم اللوحة",
+      "value": "Micro-ATX",
+      "source": "asrock-b550m-pro4-spec"
+    },
+    {
+      "key": "board_photo",
+      "label_en": "Board photo",
+      "label_ar": "صورة اللوحة",
+      "value": "https://www.asrock.com/mb/photo/B550M%20Pro4(S2).png",
+      "source": "asrock-b550m-pro4-spec"
+    },
+    {
+      "key": "box_photo",
+      "label_en": "Retail box photo",
+      "label_ar": "صورة علبة البيع",
+      "value": "https://www.asrock.com/mb/photo/B550M%20Pro4(M1).png",
+      "source": "asrock-b550m-pro4-spec"
+    },
+    {
+      "key": "driver_page",
+      "label_en": "Driver download page",
+      "label_ar": "صفحة تحميل التعريفات",
+      "value": null,
+      "gap_en": "Not read yet: the ASRock download table for this board has not been opened.",
+      "gap_ar": "لم يُقرأ بعد: لم يُفتح جدول التنزيل لهذه اللوحة على موقع ASRock."
+    },
+    {
+      "key": "driver_win11",
+      "label_en": "Latest driver, Windows 11",
+      "label_ar": "أحدث تعريف، ويندوز 11",
+      "value": null,
+      "gap_en": "Not read yet from ASRock's download table.",
+      "gap_ar": "لم يُقرأ بعد من جدول التنزيل على موقع ASRock."
+    },
+    {
+      "key": "driver_win10",
+      "label_en": "Latest driver, Windows 10",
+      "label_ar": "أحدث تعريف، ويندوز 10",
+      "value": null,
+      "gap_en": "Not read yet from ASRock's download table.",
+      "gap_ar": "لم يُقرأ بعد من جدول التنزيل على موقع ASRock."
+    }
+  ]
+}

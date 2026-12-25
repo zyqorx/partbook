@@ -34,6 +34,14 @@
       "url": "https://www.msi.com/Motherboard/MAG-B650-TOMAHAWK-WIFI/Specification",
       "kind": "vendor",
       "accessed": "2026-12-25"
+    },
+    {
+      "id": "msi-b650-tomahawk-support",
+      "title": "MAG B650 TOMAHAWK WIFI drivers and downloads",
+      "publisher": "MSI",
+      "url": "https://www.msi.com/Motherboard/MAG-B650-TOMAHAWK-WIFI/support",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
     }
   ],
   "specs": [
@@ -125,33 +133,31 @@
       "key": "driver_page",
       "label_en": "Driver download page",
       "label_ar": "صفحة تحميل التعريفات",
-      "value": null,
-      "gap_en": "Not confirmed yet: MSI's support page URL for this board has not been verified, so no link is given.",
-      "gap_ar": "غير مؤكد بعد: رابط صفحة الدعم لهذه اللوحة على موقع MSI لم يتم التحقق منه، لذلك لا يوجد رابط."
+      "value": "https://www.msi.com/Motherboard/MAG-B650-TOMAHAWK-WIFI/support",
+      "source": "msi-b650-tomahawk-support"
     },
     {
       "key": "driver_win11",
       "label_en": "Latest driver, Windows 11",
       "label_ar": "أحدث تعريف، ويندوز 11",
-      "value": null,
-      "gap_en": "MSI lists drivers in a dynamic download table that was not read, so no version is claimed.",
-      "gap_ar": "يعرض MSI التعريفات في جدول تنزيل تفاعلي لم تتم قراءته، لذلك لا يُذكر أي إصدار."
+      "value": "Chipset: AMD Chipset Driver 8.03.25.247 (2026-09-18); Wi-Fi: AMD WIFI Drivers 3.05.00.1415 (2026-09-18); Bluetooth: AMD BlueTooth Drivers 1.1146.0.602 (2026-09-18); Audio: Realtek HD Universal Driver 6.4.0.2443 (2026-05-18)",
+      "source": "msi-b650-tomahawk-support"
     },
     {
       "key": "driver_win10",
       "label_en": "Latest driver, Windows 10",
       "label_ar": "أحدث تعريف، ويندوز 10",
       "value": null,
-      "gap_en": "MSI lists drivers in a dynamic download table that was not read, so no version is claimed.",
-      "gap_ar": "يعرض MSI التعريفات في جدول تنزيل تفاعلي لم تتم قراءته، لذلك لا يُذكر أي إصدار."
+      "gap_en": "The Windows 10 driver list on MSI's support page has not been read yet, so no version is claimed.",
+      "gap_ar": "لم تُقرأ قائمة تعريفات ويندوز 10 على صفحة دعم MSI بعد، لذلك لا يُذكر أي إصدار."
     },
     {
       "key": "box_photo",
       "label_en": "Retail box photo",
       "label_ar": "صورة علبة البيع",
       "value": null,
-      "gap_en": "The MSI specifications page carries no photograph of the retail box.",
-      "gap_ar": "صفحة المواصفات على موقع MSI لا تتضمن صورة لعلبة البيع."
+      "gap_en": "MSI's product and specification pages for this board carry no photograph of the retail box.",
+      "gap_ar": "صفحتا المنتج والمواصفات على موقع MSI لهذه اللوحة لا تتضمنان صورة لعلبة البيع."
     }
   ]
 }
