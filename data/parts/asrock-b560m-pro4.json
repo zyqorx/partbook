@@ -1,0 +1,174 @@
+{
+  "slug": "asrock-b560m-pro4",
+  "category": "motherboards",
+  "manufacturer": "ASRock",
+  "partNumber": "B560M Pro4",
+  "name": {
+    "en": "ASRock B560M Pro4",
+    "ar": "ASRock B560M Pro4"
+  },
+  "summary": {
+    "en": "A micro-ATX LGA1200 board on Intel B560 with four DDR4 slots up to 128 GB, PCIe 4.0 x16, two M.2 slots, six SATA ports and Gigabit LAN.",
+    "ar": "لوحة micro-ATX بمقبس LGA1200 على شريحة Intel B560، بأربعة منافذ DDR4 حتى 128 جيجابايت، ومنفذ PCIe 4.0 x16، ومنفذَي M.2، وستة منافذ SATA، وشبكة جيجابت."
+  },
+  "notes": {
+    "en": "Native DDR4 speed depends on the CPU generation and tier. Wi-Fi is not built in; it needs an M.2 Key E module.",
+    "ar": "تعتمد سرعة DDR4 الأصلية على جيل المعالج وفئته. ولا يوجد واي فاي مدمج؛ يتطلب وحدة M.2 Key E."
+  },
+  "filters": {
+    "voltages": [],
+    "interfaces": [
+      "PCIe",
+      "M.2",
+      "SATA",
+      "USB",
+      "LAN"
+    ]
+  },
+  "sources": [
+    {
+      "id": "asrock-b560m-pro4-spec",
+      "title": "B560M Pro4 specification",
+      "publisher": "ASRock",
+      "url": "https://www.asrock.com/mb/Intel/B560M%20Pro4/index.asp#Specification",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "asrock-b560m-pro4-downloads",
+      "title": "B560M Pro4 driver downloads",
+      "publisher": "ASRock",
+      "url": "https://www.asrock.com/mb/Intel/B560M%20Pro4/index.asp#Download",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "specs": [
+    {
+      "key": "socket",
+      "label_en": "Socket",
+      "label_ar": "المقبس",
+      "value": "LGA1200",
+      "source": "asrock-b560m-pro4-spec"
+    },
+    {
+      "key": "chipset",
+      "label_en": "Chipset",
+      "label_ar": "الشريحة",
+      "value": "Intel B560",
+      "source": "asrock-b560m-pro4-spec"
+    },
+    {
+      "key": "cpu_support",
+      "label_en": "Supported processors",
+      "label_ar": "المعالجات المدعومة",
+      "value": "Intel Core 10th and 11th Gen",
+      "source": "asrock-b560m-pro4-spec"
+    },
+    {
+      "key": "memory",
+      "label_en": "Memory",
+      "label_ar": "الذاكرة",
+      "value": "4x DDR4 DIMM, dual channel, max 128 GB, up to 4800+ MHz (OC) with 11th Gen, 4600+ MHz (OC) with 10th Gen, XMP 2.0",
+      "source": "asrock-b560m-pro4-spec"
+    },
+    {
+      "key": "pcie",
+      "label_en": "PCIe slots",
+      "label_ar": "منافذ PCIe",
+      "value": "1x PCIe 4.0 x16, 1x PCIe 3.0 x16, 1x PCIe 3.0 x1, 1x M.2 Key E (Wi-Fi)",
+      "source": "asrock-b560m-pro4-spec"
+    },
+    {
+      "key": "m2",
+      "label_en": "M.2 slots",
+      "label_ar": "منافذ M.2",
+      "value": "1x Hyper M.2 PCIe Gen4 x4, 1x Ultra M.2 PCIe Gen3 x4 or SATA3",
+      "source": "asrock-b560m-pro4-spec"
+    },
+    {
+      "key": "sata",
+      "label_en": "SATA",
+      "label_ar": "منافذ SATA",
+      "value": "6x SATA3",
+      "source": "asrock-b560m-pro4-spec"
+    },
+    {
+      "key": "usb",
+      "label_en": "USB",
+      "label_ar": "منافذ USB",
+      "value": "7x USB 3.2 Gen1 (4 rear, 2 front, 1 front Type-C), 6x USB 2.0 (2 rear, 4 front)",
+      "source": "asrock-b560m-pro4-spec"
+    },
+    {
+      "key": "lan",
+      "label_en": "Networking",
+      "label_ar": "الشبكة",
+      "value": "Intel Gigabit LAN; Wi-Fi via M.2 Key E slot",
+      "source": "asrock-b560m-pro4-spec"
+    },
+    {
+      "key": "audio",
+      "label_en": "Audio",
+      "label_ar": "الصوت",
+      "value": "Realtek ALC897, 7.1 channel HD audio, Nahimic Audio",
+      "source": "asrock-b560m-pro4-spec"
+    },
+    {
+      "key": "video_out",
+      "label_en": "Display outputs",
+      "label_ar": "مخارج العرض",
+      "value": "HDMI, DisplayPort",
+      "source": "asrock-b560m-pro4-spec"
+    },
+    {
+      "key": "form_factor",
+      "label_en": "Form factor",
+      "label_ar": "حجم اللوحة",
+      "value": "Micro ATX, 24.4 x 24.4 cm",
+      "source": "asrock-b560m-pro4-spec"
+    },
+    {
+      "key": "os",
+      "label_en": "Operating system support",
+      "label_ar": "أنظمة التشغيل المدعومة",
+      "value": "Windows 10 64-bit, Windows 11 64-bit",
+      "source": "asrock-b560m-pro4-spec"
+    },
+    {
+      "key": "board_photo",
+      "label_en": "Board photo",
+      "label_ar": "صورة اللوحة",
+      "value": "https://www.asrock.com/mb/photo/B560M%20Pro4(S2).png",
+      "source": "asrock-b560m-pro4-spec"
+    },
+    {
+      "key": "box_photo",
+      "label_en": "Retail box photo",
+      "label_ar": "صورة علبة البيع",
+      "value": "https://www.asrock.com/mb/photo/B560M%20Pro4(M1).png",
+      "source": "asrock-b560m-pro4-spec"
+    },
+    {
+      "key": "driver_page",
+      "label_en": "Driver download page",
+      "label_ar": "صفحة تحميل التعريفات",
+      "value": "https://www.asrock.com/mb/Intel/B560M%20Pro4/index.asp#Download",
+      "source": "asrock-b560m-pro4-downloads"
+    },
+    {
+      "key": "driver_win11",
+      "label_en": "Latest driver, Windows 11",
+      "label_ar": "أحدث تعريف، ويندوز 11",
+      "value": "Realtek high definition audio driver 9231.1_UAD_WHQL_Nahimic (2021-10-12); INF driver 10.1.18836.8283 (2021-10-08); Intel Management Engine driver 15.0.35.1932 (2021-10-14); Intel Lan driver 12.19.1.37b_v2 (2021-10-08); VGA driver 30.0.100.9805_PV (2021-10-13)",
+      "source": "asrock-b560m-pro4-downloads"
+    },
+    {
+      "key": "driver_win10",
+      "label_en": "Latest driver, Windows 10",
+      "label_ar": "أحدث تعريف، ويندوز 10",
+      "value": "Realtek high definition audio driver 9079.1_UAD_WHQL_Nahimic (2021-01-05); INF driver 10.1.18634.8254_Public (2021-01-21); Intel Management Engine driver 15.0.21.1549_CONS_SW_DCH (2021-01-21); Intel Lan driver 12.19.1.32_20201223 (2021-01-05); VGA driver 27.20.100.9127 (2021-01-21)",
+      "source": "asrock-b560m-pro4-downloads"
+    }
+  ]
+}
