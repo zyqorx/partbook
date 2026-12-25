@@ -1,0 +1,169 @@
+{
+  "slug": "asrock-b760m-pro-rs",
+  "category": "motherboards",
+  "manufacturer": "ASRock",
+  "partNumber": "B760M Pro RS",
+  "name": {
+    "en": "ASRock B760M Pro RS",
+    "ar": "ASRock B760M Pro RS"
+  },
+  "summary": {
+    "en": "A micro-ATX LGA1700 board on Intel B760 with four DDR5 slots up to 7200+ MHz (OC), a PCIe 5.0 x16 slot, three PCIe 4.0 M.2 slots, 2.5 GbE and 4 SATA ports.",
+    "ar": "لوحة micro-ATX بمقبس LGA1700 على شريحة Intel B760، بأربعة منافذ DDR5 حتى 7200+ ميجاهرتز (OC)، ومنفذ PCIe 5.0 x16، وثلاثة منافذ M.2 بسرعة PCIe 4.0، وشبكة 2.5 جيجابت وأربعة منافذ SATA."
+  },
+  "notes": {
+    "en": "Ships with ASRock's Auto Driver Installer. Display outputs need a processor with integrated graphics.",
+    "ar": "تأتي مع أداة ASRock Auto Driver Installer. تتطلب مخارج العرض معالجًا ببطاقة رسومات مدمجة."
+  },
+  "filters": {
+    "voltages": [],
+    "interfaces": [
+      "PCIe",
+      "M.2",
+      "SATA",
+      "USB",
+      "LAN"
+    ]
+  },
+  "sources": [
+    {
+      "id": "asrock-b760m-pro-rs-spec",
+      "title": "B760M Pro RS specification",
+      "publisher": "ASRock",
+      "url": "https://www.asrock.com/mb/Intel/B760M%20Pro%20RS/index.asp#Specification",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "specs": [
+    {
+      "key": "socket",
+      "label_en": "Socket",
+      "label_ar": "المقبس",
+      "value": "LGA1700",
+      "source": "asrock-b760m-pro-rs-spec"
+    },
+    {
+      "key": "chipset",
+      "label_en": "Chipset",
+      "label_ar": "الشريحة",
+      "value": "Intel B760",
+      "source": "asrock-b760m-pro-rs-spec"
+    },
+    {
+      "key": "cpu_support",
+      "label_en": "Supported processors",
+      "label_ar": "المعالجات المدعومة",
+      "value": "Intel Core 14th, 13th and 12th Gen (LGA1700)",
+      "source": "asrock-b760m-pro-rs-spec"
+    },
+    {
+      "key": "memory",
+      "label_en": "Memory",
+      "label_ar": "الذاكرة",
+      "value": "4x DDR5 DIMM, dual channel, up to 7200+ MHz (OC)",
+      "source": "asrock-b760m-pro-rs-spec"
+    },
+    {
+      "key": "pcie",
+      "label_en": "PCIe slots",
+      "label_ar": "منافذ PCIe",
+      "value": "1x PCIe 5.0 x16, 1x PCIe 3.0 x16, 1x M.2 Key E (Wi-Fi)",
+      "source": "asrock-b760m-pro-rs-spec"
+    },
+    {
+      "key": "m2",
+      "label_en": "M.2 slots",
+      "label_ar": "منافذ M.2",
+      "value": "3x Hyper M.2, PCIe Gen4 x4",
+      "source": "asrock-b760m-pro-rs-spec"
+    },
+    {
+      "key": "sata",
+      "label_en": "SATA",
+      "label_ar": "منافذ SATA",
+      "value": "4x SATA3",
+      "source": "asrock-b760m-pro-rs-spec"
+    },
+    {
+      "key": "usb",
+      "label_en": "USB",
+      "label_ar": "منافذ USB",
+      "value": "2x USB 3.2 Gen1 Type-C (1 rear, 1 front), 5x USB 3.2 Gen1 Type-A (3 rear, 2 front), 6x USB 2.0 (2 rear, 4 front)",
+      "source": "asrock-b760m-pro-rs-spec"
+    },
+    {
+      "key": "lan",
+      "label_en": "Networking",
+      "label_ar": "الشبكة",
+      "value": "Dragon 2.5 GbE; Wi-Fi via M.2 Key E slot",
+      "source": "asrock-b760m-pro-rs-spec"
+    },
+    {
+      "key": "audio",
+      "label_en": "Audio",
+      "label_ar": "الصوت",
+      "value": "Realtek ALC897, 7.1 channel HD audio, Nahimic Audio",
+      "source": "asrock-b760m-pro-rs-spec"
+    },
+    {
+      "key": "video_out",
+      "label_en": "Display outputs",
+      "label_ar": "مخارج العرض",
+      "value": "HDMI, DisplayPort",
+      "source": "asrock-b760m-pro-rs-spec"
+    },
+    {
+      "key": "form_factor",
+      "label_en": "Form factor",
+      "label_ar": "حجم اللوحة",
+      "value": "Micro ATX, 24.4 x 24.4 cm",
+      "source": "asrock-b760m-pro-rs-spec"
+    },
+    {
+      "key": "os",
+      "label_en": "Operating system support",
+      "label_ar": "أنظمة التشغيل المدعومة",
+      "value": "Windows 10 64-bit, Windows 11 64-bit",
+      "source": "asrock-b760m-pro-rs-spec"
+    },
+    {
+      "key": "board_photo",
+      "label_en": "Board photo",
+      "label_ar": "صورة اللوحة",
+      "value": "https://www.asrock.com/mb/photo/B760M%20Pro%20RS(S2).png",
+      "source": "asrock-b760m-pro-rs-spec"
+    },
+    {
+      "key": "box_photo",
+      "label_en": "Retail box photo",
+      "label_ar": "صورة علبة البيع",
+      "value": "https://www.asrock.com/mb/photo/B760M%20Pro%20RS(M1).png",
+      "source": "asrock-b760m-pro-rs-spec"
+    },
+    {
+      "key": "driver_page",
+      "label_en": "Driver download page",
+      "label_ar": "صفحة تحميل التعريفات",
+      "value": null,
+      "gap_en": "Not read yet: the ASRock download table for this board has not been opened.",
+      "gap_ar": "لم يُقرأ بعد: لم يُفتح جدول التنزيل لهذه اللوحة على موقع ASRock."
+    },
+    {
+      "key": "driver_win11",
+      "label_en": "Latest driver, Windows 11",
+      "label_ar": "أحدث تعريف، ويندوز 11",
+      "value": null,
+      "gap_en": "Not read yet from ASRock's download table.",
+      "gap_ar": "لم يُقرأ بعد من جدول التنزيل على موقع ASRock."
+    },
+    {
+      "key": "driver_win10",
+      "label_en": "Latest driver, Windows 10",
+      "label_ar": "أحدث تعريف، ويندوز 10",
+      "value": null,
+      "gap_en": "Not read yet from ASRock's download table.",
+      "gap_ar": "لم يُقرأ بعد من جدول التنزيل على موقع ASRock."
+    }
+  ]
+}
