@@ -168,8 +168,8 @@
       "label_en": "Retail box photo",
       "label_ar": "صورة علبة البيع",
       "value": null,
-      "gap_en": "The vendor's specification and support pages show the board only, not the retail box.",
-      "gap_ar": "صفحة المواصفات والدعم على موقع الشركة تعرض اللوحة فقط، وليس علبة البيع."
+      "gap_en": "ASUS publishes no retail-box image for this board. Checked the product-page gallery, the specification and support pages, ASUS's own online store images for the SKU, and the ASUS press releases and pressroom photo albums; none of them carries packaging.",
+      "gap_ar": "لا ينشر موقع ASUS صورة لعلبة البيع لهذه اللوحة. تم التحقق من معرض صور المنتج، وصفحتَي المواصفات والدعم، وصور متجر ASUS الرسمي لهذا الطراز، والبيانات الصحفية وألبومات صور الصحافة لدى ASUS؛ ولم يحتوِ أي منها على صورة للعلبة."
     }
   ]
 }
