@@ -1,0 +1,37 @@
+<%- include('partials/head') %>
+<div class="wrap">
+  <div class="page-head">
+    <div class="kicker"><%= t('site.name') %></div>
+    <h1><%= t('drivers.title') %></h1>
+    <p class="lede"><%= t('drivers.lede') %></p>
+  </div>
+
+  <div class="driver-list">
+    <% rows.forEach(function (row) { const name = locale === 'ar' && row.part.name_ar ? row.part.name_ar : row.part.name_en; %>
+    <section class="driver-card">
+      <div class="driver-head">
+        <h2><a href="<%= u('/parts/' + row.part.slug) %>"><%= name %></a></h2>
+        <% if (row.socket && row.socket.value) { %><span class="chip chip-cat"><%= row.socket.value %></span><% } %>
+        <% if (row.part.manufacturer) { %><span class="chip"><%= row.part.manufacturer %></span><% } %>
+      </div>
+      <dl class="driver-rows">
+        <dt><%= t('drivers.page') %></dt>
+        <dd>
+          <% if (row.page && row.page.value) { %>
+            <a href="<%= row.page.value %>" rel="noopener nofollow" target="_blank"><%= row.page.value %></a>
+            <% if (row.page.source_publisher) { %><span class="src-tag"><%= row.page.source_publisher %></span><% } %>
+          <% } else { %><span class="missing"><%= t('drivers.missing') %></span><% } %>
+        </dd>
+        <% [['win11', t('drivers.win11')], ['win10', t('drivers.win10')]].forEach(function (pair) { const cell = row[pair[0]]; %>
+        <dt><%= pair[1] %></dt>
+        <dd>
+          <% if (cell && cell.value) { %><%= cell.value %>
+          <% } else { %><span class="missing"><%= t('drivers.missing') %></span><% if (cell && cell.gap_en) { %><span class="gap-note"><%= locale === 'ar' && cell.gap_ar ? cell.gap_ar : cell.gap_en %></span><% } } %>
+        </dd>
+        <% }); %>
+      </dl>
+    </section>
+    <% }); %>
+  </div>
+</div>
+<%- include('partials/foot') %>
