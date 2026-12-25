@@ -29,6 +29,7 @@
           <% }); %>
         </div>
       </div>
+      <% if (voltages.length) { %>
       <div class="filter-group">
         <h3><%= t('catalog.voltage') %></h3>
         <div class="filter-chips">
@@ -38,6 +39,7 @@
           <% }); %>
         </div>
       </div>
+      <% } %>
       <div class="filter-group">
         <h3><%= t('catalog.interface') %></h3>
         <div class="filter-chips">
