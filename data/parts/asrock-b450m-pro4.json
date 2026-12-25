@@ -170,5 +170,77 @@
       "value": "Chipset: AMD chipset driver 7.09.23.2230; LAN: Realtek Lan driver 10042_06222020; Audio: Realtek high definition audio driver 9038.1_UAD_WHQL_RTK; Graphics: AMD graphics driver 23.19.21.01-240819a; RAID: AMD RAIDXpert2 utility 9.3.0.167",
       "source": "asrock-b450m-pro4-support"
     }
+  ],
+  "drivers": [
+    {
+      "component": "chipset",
+      "os": "win11",
+      "name": "AMD chipset driver",
+      "version": "7.09.23.2230",
+      "source": "asrock-b450m-pro4-support"
+    },
+    {
+      "component": "chipset",
+      "os": "win10",
+      "name": "AMD chipset driver",
+      "version": "7.09.23.2230",
+      "source": "asrock-b450m-pro4-support"
+    },
+    {
+      "component": "audio",
+      "os": "win11",
+      "name": "Realtek high definition audio driver",
+      "version": "6.0.9231.1",
+      "source": "asrock-b450m-pro4-support"
+    },
+    {
+      "component": "audio",
+      "os": "win10",
+      "name": "Realtek high definition audio driver",
+      "version": "9038.1_UAD_WHQL_RTK",
+      "source": "asrock-b450m-pro4-support"
+    },
+    {
+      "component": "lan",
+      "os": "win11",
+      "name": "Realtek Lan driver",
+      "version": "10050_07122021",
+      "source": "asrock-b450m-pro4-support"
+    },
+    {
+      "component": "lan",
+      "os": "win10",
+      "name": "Realtek Lan driver",
+      "version": "10042_06222020",
+      "source": "asrock-b450m-pro4-support"
+    },
+    {
+      "component": "vga",
+      "os": "win11",
+      "name": "AMD graphics driver",
+      "version": "23.19.21.01-240819a",
+      "source": "asrock-b450m-pro4-support"
+    },
+    {
+      "component": "vga",
+      "os": "win10",
+      "name": "AMD graphics driver",
+      "version": "23.19.21.01-240819a",
+      "source": "asrock-b450m-pro4-support"
+    },
+    {
+      "component": "sata",
+      "os": "win11",
+      "name": "AMD RAIDXpert2 utility",
+      "version": "9.3.0.167",
+      "source": "asrock-b450m-pro4-support"
+    },
+    {
+      "component": "sata",
+      "os": "win10",
+      "name": "AMD RAIDXpert2 utility",
+      "version": "9.3.0.167",
+      "source": "asrock-b450m-pro4-support"
+    }
   ]
 }
