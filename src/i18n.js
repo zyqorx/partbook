@@ -3,9 +3,10 @@ export const DEFAULT_LOCALE = 'en';
 
 const dict = {
   en: {
-    'site.name': 'Partbook',
+    'site.name': 'qt3a',
     'site.tagline': 'A sourced catalogue of parts for the bench',
     'nav.catalog': 'Catalogue',
+    'nav.motherboards': 'Motherboards',
     'nav.compare': 'Compare',
     'nav.admin': 'Admin',
     'nav.login': 'Sign in',
@@ -116,7 +117,7 @@ const dict = {
     'footer.license': 'MIT licensed',
   },
   ar: {
-    'site.name': 'بارتبوك',
+    'site.name': 'qt3a',
     'site.tagline': 'فهرس مكوّنات موثّق للورشة',
     'nav.catalog': 'الفهرس',
     'nav.compare': 'مقارنة',
@@ -231,6 +232,7 @@ const dict = {
 };
 
 export const CATEGORIES = [
+  { id: 'motherboards', en: 'Motherboards', ar: 'اللوحات الأم' },
   { id: 'dev-boards', en: 'Dev boards', ar: 'لوحات تطوير' },
   { id: 'modules', en: 'Modules', ar: 'وحدات' },
   { id: 'sensors', en: 'Sensors', ar: 'حساسات' },
@@ -238,7 +240,7 @@ export const CATEGORIES = [
   { id: 'passives', en: 'Passives', ar: 'مكوّنات سلبية' },
 ];
 
-export const INTERFACES = ['I2C', 'SPI', 'UART', 'USB', 'GPIO', 'PWM', '1-Wire', 'Analog'];
+export const INTERFACES = ['I2C', 'SPI', 'UART', 'USB', 'GPIO', 'PWM', '1-Wire', 'Analog', 'PCIe', 'M.2', 'SATA', 'LAN', 'WiFi'];
 export const VOLTAGES = [3.3, 5];
 
 export function t(locale, key, vars = {}) {
