@@ -1,0 +1,176 @@
+{
+  "slug": "asus-rog-strix-b650e-f-gaming-wifi",
+  "category": "motherboards",
+  "manufacturer": "ASUS",
+  "partNumber": "ROG STRIX B650E-F GAMING WIFI",
+  "name": {
+    "en": "ASUS ROG STRIX B650E-F GAMING WIFI",
+    "ar": "ASUS ROG STRIX B650E-F GAMING WIFI"
+  },
+  "summary": {
+    "en": "An ATX AM5 board on AMD B650 with four DDR5 slots up to 192 GB, a PCIe 5.0 x16 slot, three M.2 slots including PCIe 5.0, 2.5 GbE and Wi-Fi 6E.",
+    "ar": "لوحة ATX بمقبس AM5 على شريحة AMD B650، بأربعة منافذ DDR5 حتى 192 جيجابايت، ومنفذ PCIe 5.0 x16، وثلاثة منافذ M.2 أحدها بسرعة PCIe 5.0، وشبكة 2.5 جيجابت وواي فاي 6E."
+  },
+  "notes": {
+    "en": "The PCIe 5.0 x16 slot runs at PCIe 4.0 with Ryzen 8000 series. M.2_3 shares bandwidth with the chipset x16 slot.",
+    "ar": "يعمل منفذ PCIe 5.0 x16 بسرعة PCIe 4.0 مع معالجات Ryzen 8000. ويتقاسم M.2_3 عرض النطاق مع منفذ x16 الخاص بالشريحة."
+  },
+  "filters": {
+    "voltages": [],
+    "interfaces": [
+      "PCIe",
+      "M.2",
+      "SATA",
+      "USB",
+      "LAN",
+      "WiFi"
+    ]
+  },
+  "sources": [
+    {
+      "id": "asus-b650e-f-spec",
+      "title": "ROG STRIX B650E-F GAMING WIFI specifications",
+      "publisher": "ASUS",
+      "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b650e-f-gaming-wifi-model/spec/",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "asus-b650e-f-support",
+      "title": "ROG STRIX B650E-F GAMING WIFI support and downloads",
+      "publisher": "ASUS",
+      "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b650e-f-gaming-wifi-model/helpdesk_download/",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "specs": [
+    {
+      "key": "socket",
+      "label_en": "Socket",
+      "label_ar": "المقبس",
+      "value": "AM5",
+      "source": "asus-b650e-f-spec"
+    },
+    {
+      "key": "chipset",
+      "label_en": "Chipset",
+      "label_ar": "الشريحة",
+      "value": "AMD B650",
+      "source": "asus-b650e-f-spec"
+    },
+    {
+      "key": "cpu_support",
+      "label_en": "Supported processors",
+      "label_ar": "المعالجات المدعومة",
+      "value": "AMD Ryzen 9000, 8000 and 7000 Series desktop",
+      "source": "asus-b650e-f-spec"
+    },
+    {
+      "key": "memory",
+      "label_en": "Memory",
+      "label_ar": "الذاكرة",
+      "value": "4x DDR5 DIMM, dual channel, max 192 GB, 4800 MHz base, up to 8000+ MHz (OC), EXPO, ECC and non-ECC un-buffered",
+      "source": "asus-b650e-f-spec"
+    },
+    {
+      "key": "pcie",
+      "label_en": "PCIe slots",
+      "label_ar": "منافذ PCIe",
+      "value": "1x PCIe 5.0 x16 (Ryzen 9000/7000) or PCIe 4.0 x16 (Ryzen 8000), 1x PCIe 4.0 x16 (x4 mode, chipset), 2x PCIe 4.0/3.0 x1",
+      "source": "asus-b650e-f-spec"
+    },
+    {
+      "key": "m2",
+      "label_en": "M.2 slots",
+      "label_ar": "منافذ M.2",
+      "value": "3x M.2: M.2_1 PCIe 5.0 x4 (Ryzen 9000/7000) or PCIe 4.0 x4 (Ryzen 8000); M.2_2 PCIe 4.0 x4; M.2_3 PCIe 4.0 x4 (chipset)",
+      "source": "asus-b650e-f-spec"
+    },
+    {
+      "key": "sata",
+      "label_en": "SATA",
+      "label_ar": "منافذ SATA",
+      "value": "4x SATA 6 Gb/s; NVMe and SATA RAID 0/1/10",
+      "source": "asus-b650e-f-spec"
+    },
+    {
+      "key": "usb",
+      "label_en": "USB",
+      "label_ar": "منافذ USB",
+      "value": "Rear: 1x USB 3.2 Gen2x2 Type-C, 3x USB 3.2 Gen2 (2 Type-A, 1 Type-C), 4x USB 3.2 Gen1 Type-A, 4x USB 2.0. Front: 1x USB 3.2 Gen2 Type-C, 2x USB 3.2 Gen1, 4x USB 2.0",
+      "source": "asus-b650e-f-spec"
+    },
+    {
+      "key": "lan",
+      "label_en": "Networking",
+      "label_ar": "الشبكة",
+      "value": "Intel 2.5 GbE (I225-V); Wi-Fi 6E 2x2; Bluetooth 5.2",
+      "source": "asus-b650e-f-spec"
+    },
+    {
+      "key": "audio",
+      "label_en": "Audio",
+      "label_ar": "الصوت",
+      "value": "ROG SupremeFX ALC4080, 7.1 surround, 32-bit/384 kHz playback",
+      "source": "asus-b650e-f-spec"
+    },
+    {
+      "key": "video_out",
+      "label_en": "Display outputs",
+      "label_ar": "مخارج العرض",
+      "value": "1x DisplayPort 1.4 (8K 60 Hz), 1x HDMI 2.1 (4K 60 Hz)",
+      "source": "asus-b650e-f-spec"
+    },
+    {
+      "key": "form_factor",
+      "label_en": "Form factor",
+      "label_ar": "حجم اللوحة",
+      "value": "ATX, 30.5 x 24.4 cm",
+      "source": "asus-b650e-f-spec"
+    },
+    {
+      "key": "os",
+      "label_en": "Operating system support",
+      "label_ar": "أنظمة التشغيل المدعومة",
+      "value": "Windows 10 64-bit, Windows 11 64-bit",
+      "source": "asus-b650e-f-spec"
+    },
+    {
+      "key": "board_photo",
+      "label_en": "Board photo",
+      "label_ar": "صورة اللوحة",
+      "value": "https://dlcdnwebimgs.asus.com/gain/566A4DF8-85E5-4958-9CEE-21F4629E53AB/w250/fwebp",
+      "source": "asus-b650e-f-spec"
+    },
+    {
+      "key": "driver_page",
+      "label_en": "Driver download page",
+      "label_ar": "صفحة تحميل التعريفات",
+      "value": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b650e-f-gaming-wifi-model/helpdesk_download/",
+      "source": "asus-b650e-f-support"
+    },
+    {
+      "key": "driver_win11",
+      "label_en": "Latest driver, Windows 11",
+      "label_ar": "أحدث تعريف، ويندوز 11",
+      "value": "Chipset: AMD Chipset Driver 8.09.10.2141 (2026-12-11); LAN: Intel I225/I226 LAN driver 2.1.5.7 (2025-12-31); Wi-Fi: MediaTek MT7922 WiFi driver 3.6.0.1425 (2026-08-04); Audio: Realtek Audio Driver 6.4.0.2422 (2025-12-18); Graphics: AMD Graphics Driver 2026.11.23 (2026-12-11)",
+      "source": "asus-b650e-f-support"
+    },
+    {
+      "key": "driver_win10",
+      "label_en": "Latest driver, Windows 10",
+      "label_ar": "أحدث تعريف، ويندوز 10",
+      "value": "Chipset: AMD Chipset Driver 8.09.10.2141 (2026-12-11); LAN: Intel I225/I226 LAN Driver 1.1.4.43 (2024-09-24); Wi-Fi: MediaTek MT7922 WiFi driver 3.6.0.1425 (2026-08-04); Audio: Realtek Audio Driver 6.4.0.2406 (2025-03-11); Graphics: AMD Graphics Driver 2026.11.23 (2026-12-11)",
+      "source": "asus-b650e-f-support"
+    },
+    {
+      "key": "box_photo",
+      "label_en": "Retail box photo",
+      "label_ar": "صورة علبة البيع",
+      "value": null,
+      "gap_en": "The vendor's specification and support pages show the board only, not the retail box.",
+      "gap_ar": "صفحة المواصفات والدعم على موقع الشركة تعرض اللوحة فقط، وليس علبة البيع."
+    }
+  ]
+}
