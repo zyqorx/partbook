@@ -242,6 +242,37 @@ export function createApp(options = {}) {
       res.render('part', { title: part[locale === 'ar' && part.name_ar ? 'name_ar' : 'name_en'], part });
     });
 
+    r.get('/drivers', (req, res) => {
+      const boards = repo.listParts(db, { sort: 'name' }).map((row) => repo.getPart(db, row.slug)).filter(Boolean);
+      const pick = (part, key) => (part.specs.find((sp) => sp.key === key) || null);
+      const rows = boards.map((part) => {
+        const page = pick(part, 'driver_page');
+        return {
+          part,
+          page,
+          win11: pick(part, 'driver_win11'),
+          win10: pick(part, 'driver_win10'),
+          socket: pick(part, 'socket'),
+        };
+      });
+      res.render('drivers', { title: res.locals.t('nav.drivers'), rows });
+    });
+
+    r.get('/cpus', (req, res) => {
+      const boards = repo.listParts(db, { sort: 'name' }).map((row) => repo.getPart(db, row.slug)).filter(Boolean);
+      const sockets = new Map();
+      for (const part of boards) {
+        const socket = part.specs.find((sp) => sp.key === 'socket');
+        const cpus = part.specs.find((sp) => sp.key === 'cpu_support');
+        if (!socket || !socket.value) continue;
+        const entry = sockets.get(socket.value) || { socket, families: new Map(), boards: [] };
+        if (cpus && cpus.value) entry.families.set(cpus.value, cpus);
+        entry.boards.push(part);
+        sockets.set(socket.value, entry);
+      }
+      res.render('cpus', { title: res.locals.t('nav.cpus'), sockets: [...sockets.entries()].map(([name, v]) => ({ name, ...v })) });
+    });
+
     r.get('/compare', (req, res) => {
       const slugs = String(req.query.parts || '').split(',').map((s) => s.trim()).filter(Boolean).slice(0, 3);
       const parts = slugs.map((s) => repo.getPart(db, s)).filter(Boolean);
