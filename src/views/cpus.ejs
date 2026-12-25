@@ -1,0 +1,32 @@
+<%- include('partials/head') %>
+<div class="wrap">
+  <div class="page-head">
+    <div class="kicker"><%= t('site.name') %></div>
+    <h1><%= t('cpus.title') %></h1>
+    <p class="lede"><%= t('cpus.lede') %></p>
+  </div>
+
+  <div class="socket-list">
+    <% sockets.forEach(function (s) { %>
+    <section class="socket-card">
+      <h2><%= s.name %></h2>
+      <h3><%= t('cpus.families') %></h3>
+      <ul class="socket-families">
+        <% [...s.families.entries()].forEach(function (e) { const cpus = e[1]; %>
+        <li>
+          <span><%= cpus.value %></span>
+          <% if (cpus.source_url) { %><a class="src-tag" href="<%= cpus.source_url %>" rel="noopener nofollow" target="_blank"><%= cpus.source_publisher || t('cpus.source') %></a><% } %>
+        </li>
+        <% }); %>
+      </ul>
+      <h3><%= t('cpus.boards') %></h3>
+      <ul class="socket-boards">
+        <% s.boards.forEach(function (b) { const name = locale === 'ar' && b.name_ar ? b.name_ar : b.name_en; %>
+        <li><a href="<%= u('/parts/' + b.slug) %>"><%= name %></a><% if (b.manufacturer) { %> <span class="chip"><%= b.manufacturer %></span><% } %></li>
+        <% }); %>
+      </ul>
+    </section>
+    <% }); %>
+  </div>
+</div>
+<%- include('partials/foot') %>
