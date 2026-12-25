@@ -41,6 +41,14 @@
       "url": "https://www.gigabyte.com/Motherboard/B550M-K-rev-10",
       "kind": "vendor",
       "accessed": "2026-12-25"
+    },
+    {
+      "id": "gigabyte-b550m-k-support",
+      "title": "B550M K (Rev. 1.0) support and downloads",
+      "publisher": "GIGABYTE",
+      "url": "https://www.gigabyte.com/Motherboard/B550M-K-rev-10/support",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
     }
   ],
   "specs": [
@@ -155,6 +163,72 @@
       "label_ar": "صورة علبة البيع",
       "value": "https://static.gigabyte.com/StaticFile/Image/Global/8c7131f516867b7a545e3e62f9fbbd84/ProductRemoveBg/33786",
       "source": "gigabyte-b550m-k-product"
+    }
+  ],
+  "drivers": [
+    {
+      "component": "chipset",
+      "os": "win10",
+      "name": "AMD Chipset Driver",
+      "version": "5.11.02.217",
+      "released": "2024-01-03",
+      "source": "gigabyte-b550m-k-support"
+    },
+    {
+      "component": "chipset",
+      "os": "win11",
+      "name": "AMD Chipset Driver",
+      "version": "5.11.02.217",
+      "released": "2024-01-03",
+      "source": "gigabyte-b550m-k-support"
+    },
+    {
+      "component": "audio",
+      "os": "win10",
+      "name": "Realtek HD Audio Driver",
+      "version": "6.0.9235.1",
+      "released": "2021-11-02",
+      "source": "gigabyte-b550m-k-support"
+    },
+    {
+      "component": "audio",
+      "os": "win11",
+      "name": "Realtek HD Audio Driver",
+      "version": "6.0.9235.1",
+      "released": "2021-11-02",
+      "source": "gigabyte-b550m-k-support"
+    },
+    {
+      "component": "lan",
+      "os": "win10",
+      "name": "Realtek LAN Driver",
+      "version": "10.068.0815.2023",
+      "released": "2023-12-29",
+      "source": "gigabyte-b550m-k-support"
+    },
+    {
+      "component": "lan",
+      "os": "win11",
+      "name": "Realtek LAN Driver",
+      "version": "11.16.1123.2023",
+      "released": "2023-12-29",
+      "source": "gigabyte-b550m-k-support"
+    },
+    {
+      "component": "sata",
+      "os": "win10",
+      "name": "AMD RAID Preinstall Driver",
+      "version": "9.3.0.296",
+      "released": "2025-01-17",
+      "source": "gigabyte-b550m-k-support"
+    },
+    {
+      "component": "sata",
+      "os": "win11",
+      "name": "AMD RAID Preinstall Driver",
+      "version": "9.3.0.296",
+      "released": "2025-01-17",
+      "source": "gigabyte-b550m-k-support"
     }
   ]
 }
