@@ -198,3 +198,25 @@
     renderTray();
   }
 })();
+
+// Per-board drivers: switch the Windows release shown for every component card.
+(function () {
+  document.querySelectorAll('.drivers-block').forEach(function (block) {
+    var btns = Array.prototype.slice.call(block.querySelectorAll('.os-btn'));
+    var slots = Array.prototype.slice.call(block.querySelectorAll('.driver-slot'));
+    var cards = Array.prototype.slice.call(block.querySelectorAll('.driver-card'));
+    function apply(os) {
+      btns.forEach(function (b) {
+        var on = b.dataset.os === os;
+        b.classList.toggle('is-on', on);
+        b.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      slots.forEach(function (s) { s.classList.toggle('is-hidden', s.dataset.os !== os); });
+      cards.forEach(function (c) {
+        var any = Array.prototype.slice.call(c.querySelectorAll('.driver-slot')).some(function (s) { return s.dataset.os === os; });
+        c.classList.toggle('is-hidden', !any);
+      });
+    }
+    btns.forEach(function (b) { b.addEventListener('click', function () { apply(b.dataset.os); }); });
+  });
+})();
