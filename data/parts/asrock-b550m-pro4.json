@@ -163,5 +163,71 @@
       "value": "AMD chipset driver 7.09.23.2230 (2026-05-20); Realtek Lan driver 10.080.0525.2026 (2026-09-17); RAID Preinstall driver 9.3.0.323 (2026-09-17); AMD graphics driver 23.19.21.01-240819a (2026-05-20)",
       "source": "asrock-b550m-pro4-downloads"
     }
+  ],
+  "drivers": [
+    {
+      "component": "chipset",
+      "name": "AMD chipset driver",
+      "version": "7.09.23.2230",
+      "released": "2026-05-20",
+      "os": "win10",
+      "source": "asrock-b550m-pro4-downloads"
+    },
+    {
+      "component": "chipset",
+      "name": "AMD chipset driver",
+      "version": "7.09.23.2230",
+      "released": "2026-05-20",
+      "os": "win11",
+      "source": "asrock-b550m-pro4-downloads"
+    },
+    {
+      "component": "lan",
+      "name": "Realtek Lan driver",
+      "version": "10.080.0525.2026",
+      "released": "2026-09-17",
+      "os": "win10",
+      "source": "asrock-b550m-pro4-downloads"
+    },
+    {
+      "component": "lan",
+      "name": "Realtek Lan driver",
+      "version": "10.080.0525.2026",
+      "released": "2026-09-17",
+      "os": "win11",
+      "source": "asrock-b550m-pro4-downloads"
+    },
+    {
+      "component": "vga",
+      "name": "AMD graphics driver",
+      "version": "23.19.21.01-240819a",
+      "released": "2026-05-20",
+      "os": "win10",
+      "source": "asrock-b550m-pro4-downloads"
+    },
+    {
+      "component": "vga",
+      "name": "AMD graphics driver",
+      "version": "23.19.21.01-240819a",
+      "released": "2026-05-20",
+      "os": "win11",
+      "source": "asrock-b550m-pro4-downloads"
+    },
+    {
+      "component": "sata",
+      "name": "RAID Preinstall driver",
+      "version": "9.3.0.323",
+      "released": "2026-09-17",
+      "os": "win10",
+      "source": "asrock-b550m-pro4-downloads"
+    },
+    {
+      "component": "sata",
+      "name": "RAID Preinstall driver",
+      "version": "9.3.0.323",
+      "released": "2026-09-17",
+      "os": "win11",
+      "source": "asrock-b550m-pro4-downloads"
+    }
   ]
 }
