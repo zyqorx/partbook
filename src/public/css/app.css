@@ -231,3 +231,4 @@ html[dir='rtl'] .spec-table th { padding: 11px 0 11px 16px; }
 .socket-card h3 { font-size: .78rem; font-family: var(--mono); text-transform: uppercase; letter-spacing: .04em; color: var(--ink-3); margin-block: 14px 6px; }
 .socket-families, .socket-boards { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
 .socket-families li, .socket-boards li { font-size: .9rem; }
+.apk-link { display:inline-block; margin-block-start:6px; font-size:.85rem; border:1px solid var(--line-2); border-radius:999px; padding:4px 12px; text-decoration:none; color:var(--ink-2); }
