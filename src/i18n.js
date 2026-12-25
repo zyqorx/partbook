@@ -4,7 +4,7 @@ export const DEFAULT_LOCALE = 'en';
 const dict = {
   en: {
     'site.name': 'qt3a',
-    'site.tagline': 'A sourced catalogue of parts for the bench',
+    'site.tagline': 'A sourced catalogue of PC motherboards',
     'nav.catalog': 'Catalogue',
     'nav.motherboards': 'Motherboards',
     'nav.compare': 'Compare',
@@ -13,16 +13,16 @@ const dict = {
     'nav.logout': 'Sign out',
     'nav.lang': 'العربية',
     'nav.theme': 'Toggle dark mode',
-    'catalog.title': 'Parts',
+    'catalog.title': 'Motherboards',
     'catalog.search': 'Search parts',
-    'catalog.search_placeholder': 'Part number, name, sensor, module…',
+    'catalog.search_placeholder': 'Board, socket, chipset, form factor…',
     'catalog.filters': 'Filters',
     'catalog.category': 'Category',
     'catalog.voltage': 'Voltage',
     'catalog.interface': 'Interface',
     'catalog.all': 'All',
-    'catalog.results': '{n} parts',
-    'catalog.results_one': '1 part',
+    'catalog.results': '{n} boards',
+    'catalog.results_one': '1 board',
     'catalog.no_results': 'No parts match these filters.',
     'catalog.clear': 'Clear filters',
     'catalog.compare': 'Compare',
@@ -118,7 +118,7 @@ const dict = {
   },
   ar: {
     'site.name': 'qt3a',
-    'site.tagline': 'فهرس مكوّنات موثّق للورشة',
+    'site.tagline': 'فهرس موثّق للوحات الأم',
     'nav.catalog': 'الفهرس',
     'nav.compare': 'مقارنة',
     'nav.admin': 'الإدارة',
@@ -126,9 +126,9 @@ const dict = {
     'nav.logout': 'خروج',
     'nav.lang': 'English',
     'nav.theme': 'تبديل الوضع الداكن',
-    'catalog.title': 'القطع',
+    'catalog.title': 'اللوحات الأم',
     'catalog.search': 'ابحث في القطع',
-    'catalog.search_placeholder': 'رقم القطعة، الاسم، حساس، وحدة…',
+    'catalog.search_placeholder': 'اللوحة، المقبس، الشريحة، الحجم…',
     'catalog.filters': 'المرشّحات',
     'catalog.category': 'الفئة',
     'catalog.voltage': 'الجهد',
@@ -233,15 +233,10 @@ const dict = {
 
 export const CATEGORIES = [
   { id: 'motherboards', en: 'Motherboards', ar: 'اللوحات الأم' },
-  { id: 'dev-boards', en: 'Dev boards', ar: 'لوحات تطوير' },
-  { id: 'modules', en: 'Modules', ar: 'وحدات' },
-  { id: 'sensors', en: 'Sensors', ar: 'حساسات' },
-  { id: 'displays', en: 'Displays', ar: 'شاشات' },
-  { id: 'passives', en: 'Passives', ar: 'مكوّنات سلبية' },
 ];
 
-export const INTERFACES = ['I2C', 'SPI', 'UART', 'USB', 'GPIO', 'PWM', '1-Wire', 'Analog', 'PCIe', 'M.2', 'SATA', 'LAN', 'WiFi'];
-export const VOLTAGES = [3.3, 5];
+export const INTERFACES = ['PCIe', 'M.2', 'SATA', 'USB', 'LAN', 'WiFi'];
+export const VOLTAGES = [];
 
 export function t(locale, key, vars = {}) {
   const table = dict[locale] || dict[DEFAULT_LOCALE];
