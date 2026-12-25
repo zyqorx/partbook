@@ -1,0 +1,156 @@
+{
+  "slug": "asrock-b650m-pro-rs",
+  "category": "motherboards",
+  "manufacturer": "ASRock",
+  "partNumber": "B650M Pro RS",
+  "name": {
+    "en": "ASRock B650M Pro RS",
+    "ar": "ASRock B650M Pro RS"
+  },
+  "summary": {
+    "en": "A micro-ATX AM5 board on AMD B650 with DDR5, one PCIe 5.0 x4 M.2 slot, two more M.2 slots, four SATA ports and 2.5 GbE.",
+    "ar": "لوحة micro-ATX بمقبس AM5 على شريحة AMD B650، بذاكرة DDR5، ومنفذ M.2 بسرعة PCIe 5.0 x4، ومنفذَي M.2 إضافيين، وأربعة منافذ SATA، وشبكة 2.5 جيجابت."
+  },
+  "notes": {
+    "en": "Expansion slot availability can vary with the installed CPU; ASRock points to its PCIe/M.2 bandwidth table.",
+    "ar": "قد يختلف توفر منافذ التوسعة حسب المعالج المركّب؛ ويحيل ASRock إلى جدول عرض النطاق الخاص بـ PCIe/M.2."
+  },
+  "filters": {
+    "voltages": [],
+    "interfaces": [
+      "PCIe",
+      "M.2",
+      "SATA",
+      "USB",
+      "LAN"
+    ]
+  },
+  "sources": [
+    {
+      "id": "asrock-b650m-pro-rs-spec",
+      "title": "B650M Pro RS specification",
+      "publisher": "ASRock",
+      "url": "https://www.asrock.com/mb/AMD/B650M%20Pro%20RS/index.asp#Specification",
+      "kind": "vendor",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "specs": [
+    {
+      "key": "socket",
+      "label_en": "Socket",
+      "label_ar": "المقبس",
+      "value": "AM5",
+      "source": "asrock-b650m-pro-rs-spec"
+    },
+    {
+      "key": "chipset",
+      "label_en": "Chipset",
+      "label_ar": "الشريحة",
+      "value": "AMD B650",
+      "source": "asrock-b650m-pro-rs-spec"
+    },
+    {
+      "key": "cpu_support",
+      "label_en": "Supported processors",
+      "label_ar": "المعالجات المدعومة",
+      "value": "AMD Ryzen 9000 / 8000 / 7000 Series",
+      "source": "asrock-b650m-pro-rs-spec"
+    },
+    {
+      "key": "memory_type",
+      "label_en": "Memory type",
+      "label_ar": "نوع الذاكرة",
+      "value": "DDR5, dual channel, AMD EXPO and Intel XMP profiles",
+      "source": "asrock-b650m-pro-rs-spec"
+    },
+    {
+      "key": "memory_speed",
+      "label_en": "Memory speed",
+      "label_ar": "سرعة الذاكرة",
+      "value": "Overclocking profiles up to 7200 MHz and beyond",
+      "source": "asrock-b650m-pro-rs-spec"
+    },
+    {
+      "key": "memory_slots",
+      "label_en": "Memory slots and maximum capacity",
+      "label_ar": "عدد منافذ الذاكرة والسعة القصوى",
+      "value": null,
+      "gap_en": "The specification table was not read in full, so slot count and maximum capacity are not claimed.",
+      "gap_ar": "لم يُقرأ جدول المواصفات بالكامل، لذلك لا يُذكر عدد المنافذ ولا السعة القصوى."
+    },
+    {
+      "key": "pcie",
+      "label_en": "PCIe slots",
+      "label_ar": "منافذ PCIe",
+      "value": "1x PCIe 4.0 x16, 1x PCIe 3.0 x16, 1x M.2 Key E (Wi-Fi)",
+      "source": "asrock-b650m-pro-rs-spec"
+    },
+    {
+      "key": "m2",
+      "label_en": "M.2 slots",
+      "label_ar": "منافذ M.2",
+      "value": "1x Blazing M.2 PCIe Gen5 x4, 1x Hyper M.2 PCIe Gen4 x4, 1x M.2 PCIe Gen4 x2",
+      "source": "asrock-b650m-pro-rs-spec"
+    },
+    {
+      "key": "sata",
+      "label_en": "SATA",
+      "label_ar": "منافذ SATA",
+      "value": "4x SATA3",
+      "source": "asrock-b650m-pro-rs-spec"
+    },
+    {
+      "key": "usb",
+      "label_en": "USB",
+      "label_ar": "منافذ USB",
+      "value": "1x USB 3.2 Gen2 Type-A + Type-C (rear), 1x USB 3.2 Gen1 Type-C (front), 6x USB 3.2 Gen1 Type-A (2 rear, 4 front)",
+      "source": "asrock-b650m-pro-rs-spec"
+    },
+    {
+      "key": "lan",
+      "label_en": "Networking",
+      "label_ar": "الشبكة",
+      "value": "Dragon 2.5 GbE",
+      "source": "asrock-b650m-pro-rs-spec"
+    },
+    {
+      "key": "form_factor",
+      "label_en": "Form factor",
+      "label_ar": "حجم اللوحة",
+      "value": "Micro-ATX",
+      "source": "asrock-b650m-pro-rs-spec"
+    },
+    {
+      "key": "board_photo",
+      "label_en": "Board photo",
+      "label_ar": "صورة اللوحة",
+      "value": "https://www.asrock.com/mb/photo/B650M%20Pro%20RS(M1).png",
+      "source": "asrock-b650m-pro-rs-spec"
+    },
+    {
+      "key": "driver_page",
+      "label_en": "Driver download page",
+      "label_ar": "صفحة تحميل التعريفات",
+      "value": null,
+      "gap_en": "Not confirmed yet: the support/download URL for this board has not been verified.",
+      "gap_ar": "غير مؤكد بعد: رابط صفحة الدعم والتنزيل لهذه اللوحة لم يتم التحقق منه."
+    },
+    {
+      "key": "driver_win11",
+      "label_en": "Latest driver, Windows 11",
+      "label_ar": "أحدث تعريف، ويندوز 11",
+      "value": null,
+      "gap_en": "ASRock's download table is generated per OS and was not read, so no version is claimed.",
+      "gap_ar": "جدول التنزيل على موقع ASRock يُنشأ حسب نظام التشغيل ولم تتم قراءته، لذلك لا يُذكر أي إصدار."
+    },
+    {
+      "key": "box_photo",
+      "label_en": "Retail box photo",
+      "label_ar": "صورة علبة البيع",
+      "value": null,
+      "gap_en": "The ASRock product page shows the board only, not the retail box.",
+      "gap_ar": "صفحة المنتج على موقع ASRock تعرض اللوحة فقط، وليس علبة البيع."
+    }
+  ]
+}
